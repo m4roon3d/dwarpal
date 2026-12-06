@@ -47,4 +47,7 @@
     <string name="dw_schedules">Schedules &amp; situations</string>
     <string name="dw_more_rules">More rules &amp; alerts</string>
     <string name="dw_online">Online lookups</string>
+    <string name="dw_theme_auto">Auto</string>
+    <string name="dw_theme_light">Light</string>
+    <string name="dw_theme_dark">Dark</string>
 </resources>

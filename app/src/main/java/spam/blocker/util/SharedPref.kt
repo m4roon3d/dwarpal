@@ -192,6 +192,9 @@ class spf { // for namespace only
 
         var language by str("language")
 
+        // Dwarpal: 0 = follow system, 1 = light, 2 = dark
+        var themeMode by int("dw_theme_mode", 0)
+
         var isTestIconClicked by bool("testing_icon_clicked")
 
         // ---- Settings below will not be backed up ----

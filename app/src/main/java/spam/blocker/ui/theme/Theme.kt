@@ -44,6 +44,9 @@ private val AppTypography = Typography().let { t ->
     )
 }
 
+// Dwarpal: theme mode, 0 = auto (system), 1 = light, 2 = dark. -1 = not loaded yet.
+val ThemeMode = mutableStateOf(-1)
+
 // Dwarpal: colour of the filled "card" sections, follows the dynamic scheme.
 val CardColor = mutableStateOf(Color(0xff2a2a2e))
 
@@ -94,7 +97,13 @@ fun AppTheme(
     content: @Composable () -> Unit
 ) {
     val ctx = LocalContext.current
-    val dark = isSystemInDarkTheme()
+    if (ThemeMode.value < 0) ThemeMode.value = spam.blocker.util.spf.Global(ctx).themeMode
+    val systemDark = isSystemInDarkTheme()
+    val dark = when (ThemeMode.value) {
+        1 -> false
+        2 -> true
+        else -> systemDark
+    }
     val scheme = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
         if (dark) dynamicDarkColorScheme(ctx) else dynamicLightColorScheme(ctx)
     } else {
