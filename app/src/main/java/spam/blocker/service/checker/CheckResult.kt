@@ -120,7 +120,7 @@ interface ICheckResult {
     fun ResultReason(expanded: Boolean) {
         GreyText(
             text = resultReasonStr(LocalContext.current),
-            fontSize = 16.sp,
+            fontSize = 12.sp,
             maxLines = if (expanded) 3 else 1,
         )
     }

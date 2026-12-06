@@ -22,7 +22,7 @@
     <string name="deleted_filter">(deleted rule)</string>
     <string name="apply_to">Apply to</string>
     <string name="undelete">Undelete</string>
-    <string name="passed_by_default">Passed by default</string>
+    <string name="passed_by_default">No rule matched</string>
     <string name="copy">Copy</string>
     <string name="quick_copy">Quick Copy</string>
     <string name="yes">Yes</string>

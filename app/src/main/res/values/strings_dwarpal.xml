@@ -50,4 +50,6 @@
     <string name="dw_theme_auto">Auto</string>
     <string name="dw_theme_light">Light</string>
     <string name="dw_theme_dark">Dark</string>
+    <string name="dw_allowed">Allowed</string>
+    <string name="dw_blocked">Blocked</string>
 </resources>

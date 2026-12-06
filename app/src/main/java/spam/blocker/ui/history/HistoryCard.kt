@@ -1,5 +1,9 @@
 package spam.blocker.ui.history
 
+import spam.blocker.ui.widgets.Str
+
+import androidx.compose.foundation.background
+
 import androidx.compose.animation.animateContentSize
 import androidx.compose.foundation.Canvas
 import androidx.compose.foundation.layout.Box
@@ -80,14 +84,16 @@ fun HistoryCard(
     val ctx = LocalContext.current
     OutlineCard(
         modifier = M.animateContentSize(),
-        borderColor = if (selected) C.infoBlue else C.background.slightDiff()
+        containerBg = spam.blocker.ui.theme.CardColor.value,
+        borderColor = if (selected) C.infoBlue else androidx.compose.ui.graphics.Color.Transparent,
+        borderWidth = if (selected) 2 else 0,
     ) {
         Box(
             modifier = M
                 .wrapContentSize()
         ) {
             Column(
-                modifier = modifier.padding(8.dp)
+                modifier = modifier.padding(horizontal = 14.dp, vertical = 12.dp)
             ) {
                 val r = remember(record.result, record.reason) { parseCheckResultFromDb(ctx, record.result, record.reason) }
                 val contact = remember(record.peer) { Contacts.findContactByRawNumber(ctx, record.peer) }
@@ -115,7 +121,7 @@ fun HistoryCard(
                         }
                         Text(
                             text = formatTime(ctx, record.time),
-                            fontSize = 14.sp,
+                            fontSize = 12.sp,
                             color = if (timeColors.isNullOrEmpty()) {
                                 C.textGrey
                             } else {
@@ -134,14 +140,14 @@ fun HistoryCard(
                     // 1. avatar (when not expanded)
                     if (!record.expanded) {
                         Avatar(M
-                            .size(ItemHeight.dp)
-                            .clip(RoundedCornerShape((ItemHeight / 2).dp))
+                            .size(40.dp)
+                            .clip(RoundedCornerShape(20.dp))
                         )
                     }
                     // 2. Rule indicator / Number / BlockReason
                     Column(
                         modifier = M
-                            .padding(start = if (!record.expanded) 4.dp else 0.dp)
+                            .padding(start = if (!record.expanded) 10.dp else 0.dp)
                             .weight(1f)
                     ) {
                         // Row 1: Contact Avatar (when expanded) / Rule indicator / Number / SIM / Time
@@ -158,21 +164,22 @@ fun HistoryCard(
                                 IndicatorIcons(indicators)
 
                             // Number
-                            var t = contact?.name ?: record.peer
+                            var t = contact?.name ?: prettyNumber(record.peer)
                             // Display Name (CNAP)
                             if (!record.cnap.isNullOrEmpty()) {
                                 t += " (${record.cnap})"
                             }
                             Text(
                                 text = t,
-                                color = if (record.isBlocked()) C.error else C.success,
-                                fontSize = 18.sp,
+                                color = androidx.compose.material3.MaterialTheme.colorScheme.onSurface,
+                                fontSize = 15.sp,
+                                fontWeight = FontWeight.SemiBold,
+                                maxLines = 1,
+                                overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
                                 modifier = M.weight(1f)
                             )
 
-                            if (record.expanded) {
-                                SimAndTime()
-                            }
+                            SimAndTime()
                         }
 
                         // Row 2: Geolocation | Carrier
@@ -180,10 +187,10 @@ fun HistoryCard(
                             listOfNotNull(
                                 if (showHistoryGeoLocation.value) Util.numberGeoLocation(ctx, record.peer) else null,
                                 if (showHistoryCarrier.value) Util.numberCarrier(ctx, record.peer) else null,
-                            ).joinToString(" | ")
+                            ).joinToString(", ")
                         }
 
-                        if (label.isNotEmpty()) {
+                        if (label.isNotEmpty() && record.expanded) {
                             Text(
                                 text = label,
                                 style = TextStyle(
@@ -245,12 +252,24 @@ fun HistoryCard(
                                     )
                                 }
                             } else { // record not expanded
-                                RowVCenterSpaced(2, modifier = M.weight(1f)) {
+                                RowVCenterSpaced(6, modifier = M.weight(1f).padding(top = 4.dp)) {
+                                    StatusChip(record.isBlocked())
                                     // Show a yellow "!" if anything went wrong during screening, e.g. ApiQuery timed out
                                     if (record.anythingWrongScreening) {
                                         ResIcon16(R.drawable.ic_exclamation, color = C.warning)
                                     }
-                                    r.ResultReason(false)
+                                    androidx.compose.foundation.layout.Box(M.weight(1f, fill = false)) {
+                                        r.ResultReason(false)
+                                    }
+                                    if (label.isNotEmpty()) {
+                                        Text(
+                                            text = "· $label",
+                                            fontSize = 12.sp,
+                                            color = C.textGrey,
+                                            maxLines = 1,
+                                            overflow = androidx.compose.ui.text.style.TextOverflow.Ellipsis,
+                                        )
+                                    }
                                 }
                             }
 
@@ -303,10 +322,7 @@ fun HistoryCard(
                         }
                     }
 
-                    // 3. SIM / Time (only when not expanded)
-                    if (!record.expanded) {
-                        SimAndTime(M.heightIn(ItemHeight.dp))
-                    }
+                    // 3. SIM / Time: now shown on row 1 (Dwarpal)
                 }
 
                 // Report Number / SMS Content
@@ -337,5 +353,34 @@ fun HistoryCard(
                 )
             }
         }
+    }
+}
+
+// ---- Dwarpal helpers ----
+
+@Composable
+private fun StatusChip(blocked: Boolean) {
+    val C = G.palette
+    val color = if (blocked) C.error else C.success
+    Text(
+        text = Str(if (blocked) R.string.dw_blocked else R.string.dw_allowed),
+        color = color,
+        fontSize = 11.sp,
+        fontWeight = FontWeight.SemiBold,
+        modifier = M
+            .clip(RoundedCornerShape(50))
+            .background(color.copy(alpha = 0.14f))
+            .padding(horizontal = 8.dp, vertical = 2.dp)
+    )
+}
+
+// "+919187036970" -> "+91 91870 36970"; anything unparsable is shown as is.
+private fun prettyNumber(raw: String): String {
+    if (!raw.startsWith("+")) return raw
+    return try {
+        val u = com.google.i18n.phonenumbers.PhoneNumberUtil.getInstance()
+        u.format(u.parse(raw, null), com.google.i18n.phonenumbers.PhoneNumberUtil.PhoneNumberFormat.INTERNATIONAL)
+    } catch (_: Exception) {
+        raw
     }
 }
