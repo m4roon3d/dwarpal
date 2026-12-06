@@ -1,5 +1,7 @@
 package spam.blocker.ui.setting
 
+import spam.blocker.ui.widgets.GreyLabel
+
 import android.view.ViewTreeObserver
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -203,213 +205,138 @@ fun SettingScreen() {
                 // global
                 GloballyEnabled()
 
-                // quick settings
+                // ---- Dwarpal layout: Essentials / Your rules / Advanced / App ----
+
+                // Essentials
                 Section(
-                    title = Str(R.string.quick_settings),
+                    title = Str(R.string.dw_essentials),
                     horizontalPadding = 8,
                     filled = true,
-                    isCollapsed = remember { mutableStateOf(spfSections.isQuickSettingsCollapsed) },
-                    onToggle = {
-                        spfSections.isQuickSettingsCollapsed = it
-                    },
-                    content = {
-                        Column {
-                            Contacts()
-                            Stir()
-                            SpamDB()
-                            LocalAI()
-                            RepeatedCall()
-                            Dialed()
-                            Answered()
-                            OffTime()
-                            EmergencySituation()
-                            RecentApps()
-                            MeetingMode()
-
-                            HorizontalDivider(thickness = 1.dp, color = G.palette.background.slightDiff())
-
-                            BlockType()
-                            Notification()
-                            CallerID()
-                        }
-                    },
-                    contentCollapsed = {
-                        FlowRowSpaced(4) {
-                            ContactsSummary()
-                            StirSummary()
-                            SpamDBSummary()
-                            LocalAISummary()
-                            RepeatedCallSummary()
-                            DialedSummary()
-                            AnsweredSummary()
-                            OffTimeSummary()
-                            EmergencySituationSummary()
-                            RecentAppsSummary()
-                            MeetingModeSummary()
-
-                            HorizontalDivider(modifier = M.padding(vertical = 3.dp), thickness = 1.dp, color = G.palette.background.slightDiff())
-
-                            BlockTypeSummary()
-                            NotificationSummary()
-                            CallerIDSummary()
-                        }
+                ) {
+                    Column {
+                        Contacts()
+                        RepeatedCall()
+                        HorizontalDivider(modifier = M.padding(vertical = 4.dp), thickness = 1.dp, color = G.palette.disabled.copy(alpha = 0.2f))
+                        BlockType()
+                        Notification()
+                        CallerID()
                     }
-                )
+                }
 
+                // Your rules
                 Section(
-                    title = Str(R.string.regex_settings),
+                    title = Str(R.string.dw_your_rules),
                     horizontalPadding = 8,
                     filled = true,
-                    isCollapsed = remember { mutableStateOf(spfSections.isRegexSettingsCollapsed) },
-                    onToggle = {
-                        spfSections.isRegexSettingsCollapsed = it
-                    },
-                    content = {
-                        Column {
-                            // NumberRule / ContentRule / QuickCopy
-                            listOf<RegexViewModel>(
-                                G.NumberRuleVM,
-                                G.ContentRuleVM,
-                                G.QuickCopyRuleVM,
-                            ).forEach { vm ->
-                                vm.reloadOptions(ctx)
-                                LaunchedEffect(true) { vm.reloadDbAndOptions(ctx) }
+                ) {
+                    Column {
+                        listOf<RegexViewModel>(
+                            G.NumberRuleVM,
+                            G.ContentRuleVM,
+                        ).forEach { vm ->
+                            vm.reloadOptions(ctx)
+                            LaunchedEffect(true) { vm.reloadDbAndOptions(ctx) }
 
-                                RegexHeader(vm)
-                                AnimatedVisibleV(!vm.listCollapsed.value) {
-                                    Column {
-                                        SearchBox(vm.searchEnabled, vm.filter) {
-                                            vm.reloadDb(ctx)
-                                        }
-                                        RegexList(vm)
+                            RegexHeader(vm)
+                            AnimatedVisibleV(!vm.listCollapsed.value) {
+                                Column {
+                                    SearchBox(vm.searchEnabled, vm.filter) {
+                                        vm.reloadDb(ctx)
                                     }
-                                }
-                            }
-
-                            // Push Alert
-                            LaunchedEffect(true) { PushAlertViewModel.reloadDbAndOptions(ctx) }
-                            PushAlertHeader()
-                            AnimatedVisibleV(!PushAlertViewModel.listCollapsed.value) {
-                                PushAlertList()
-                            }
-
-                            // SMS Alert
-                            SmsAlert()
-
-                            // SMS Bomb
-                            SmsBomb()
-                        }
-                    },
-                    contentCollapsed = {
-                        FlowRowSpaced(4) {
-                            RegexSummary(G.NumberRuleVM)
-                            RegexSummary(G.ContentRuleVM)
-                            RegexSummary(G.QuickCopyRuleVM)
-                            PushAlertSummary(PushAlertViewModel)
-                            SmsAlertSummary()
-                            SmsBombSummary()
-                        }
-                    }
-                )
-
-                // Instant Query
-                Section(
-                    title = Str(R.string.instant_query),
-                    horizontalPadding = 8,
-                    filled = true,
-                    isCollapsed = remember { mutableStateOf(spfSections.isInstantQueryCollapsed) },
-                    onToggle = {
-                        spfSections.isInstantQueryCollapsed = it
-                    },
-                    content = {
-                        Column {
-                            // Api Query list
-                            LaunchedEffect(true) { G.apiQueryVM.reloadDb(ctx) }
-                            ApiHeader(G.apiQueryVM, ApiQueryPresets)
-                            AnimatedVisibleV(!G.apiQueryVM.listCollapsed.value) {
-                                ApiList(G.apiQueryVM)
-                            }
-                        }
-                    },
-                    contentCollapsed = {
-                        ApiSummary(G.apiQueryVM)
-                    }
-                )
-
-                // Report Number
-                Section(
-                    title = Str(R.string.report_number),
-                    horizontalPadding = 8,
-                    filled = true,
-                    isCollapsed = remember { mutableStateOf(spfSections.isReportNumberCollapsed) },
-                    onToggle = {
-                        spfSections.isReportNumberCollapsed = it
-                    },
-                    content = {
-                        Column {
-                            // Api Report list
-                            LaunchedEffect(true) { G.apiReportVM.reloadDb(ctx) }
-                            ApiHeader(G.apiReportVM, ApiReportPresets)
-                            AnimatedVisibleV(!G.apiReportVM.listCollapsed.value) {
-                                ApiList(G.apiReportVM)
-                            }
-                        }
-                    },
-                    contentCollapsed = {
-                        ApiSummary(G.apiReportVM)
-                    }
-                )
-
-                // Automation
-                Section(
-                    title = Str(R.string.automation),
-                    horizontalPadding = 8,
-                    filled = true,
-                    isCollapsed = remember { mutableStateOf(spfSections.isAutomationCollapsed) },
-                    content = {
-                        Column {
-                            // Bot list
-                            LaunchedEffect(true) { G.botVM.reload(ctx) }
-                            BotHeader(G.botVM)
-                            AnimatedVisibleV(!G.botVM.listCollapsed.value) {
-                                BotList()
-                            }
-                        }
-                    },
-                    contentCollapsed = {
-                        BotSummary(G.botVM)
-                    },
-                    onToggle = {
-                        spfSections.isAutomationCollapsed = it
-                    }
-                )
-
-                // Miscellaneous
-                Section(
-                    title = Str(R.string.miscellaneous),
-                    horizontalPadding = 8,
-                    filled = true,
-                    isCollapsed = remember { mutableStateOf(spfSections.isMiscCollapsed) },
-                    onToggle = {
-                        spfSections.isMiscCollapsed = it
-                    },
-                    content = {
-                        Column {
-                            Language()
-                            Theme()
-                            BackupRestore()
-                            SettingRow {
-                                RowVCenterSpaced(8) {
-                                    FAQ()
-                                    About()
+                                    RegexList(vm)
                                 }
                             }
                         }
-                    },
+                    }
+                }
+
+                // Advanced (collapsed by default)
+                val advancedCollapsed = rememberSaveable { mutableStateOf(true) }
+                Section(
+                    title = Str(R.string.dw_advanced),
+                    horizontalPadding = 8,
+                    filled = true,
+                    isCollapsed = advancedCollapsed,
                     contentCollapsed = {
+                        GreyLabel(Str(R.string.dw_advanced_hint))
+                    },
+                ) {
+                    Column {
+                        DwSubheader(Str(R.string.dw_detection))
+                        Stir()
+                        SpamDB()
+                        LocalAI()
+                        Dialed()
+                        Answered()
+
+                        DwSubheader(Str(R.string.dw_schedules))
+                        OffTime()
+                        EmergencySituation()
+                        RecentApps()
+                        MeetingMode()
+
+                        DwSubheader(Str(R.string.dw_more_rules))
+                        G.QuickCopyRuleVM.let { vm ->
+                            vm.reloadOptions(ctx)
+                            LaunchedEffect(true) { vm.reloadDbAndOptions(ctx) }
+                            RegexHeader(vm)
+                            AnimatedVisibleV(!vm.listCollapsed.value) {
+                                Column {
+                                    SearchBox(vm.searchEnabled, vm.filter) {
+                                        vm.reloadDb(ctx)
+                                    }
+                                    RegexList(vm)
+                                }
+                            }
+                        }
+                        LaunchedEffect(true) { PushAlertViewModel.reloadDbAndOptions(ctx) }
+                        PushAlertHeader()
+                        AnimatedVisibleV(!PushAlertViewModel.listCollapsed.value) {
+                            PushAlertList()
+                        }
+                        SmsAlert()
+                        SmsBomb()
+
+                        DwSubheader(Str(R.string.dw_online))
+                        LaunchedEffect(true) { G.apiQueryVM.reloadDb(ctx) }
+                        ApiHeader(G.apiQueryVM, ApiQueryPresets)
+                        AnimatedVisibleV(!G.apiQueryVM.listCollapsed.value) {
+                            ApiList(G.apiQueryVM)
+                        }
+                        LaunchedEffect(true) { G.apiReportVM.reloadDb(ctx) }
+                        ApiHeader(G.apiReportVM, ApiReportPresets)
+                        AnimatedVisibleV(!G.apiReportVM.listCollapsed.value) {
+                            ApiList(G.apiReportVM)
+                        }
+
+                        DwSubheader(Str(R.string.automation))
+                        LaunchedEffect(true) { G.botVM.reload(ctx) }
+                        BotHeader(G.botVM)
+                        AnimatedVisibleV(!G.botVM.listCollapsed.value) {
+                            BotList()
+                        }
+                    }
+                }
+
+                // App
+                Section(
+                    title = Str(R.string.dw_app),
+                    horizontalPadding = 8,
+                    filled = true,
+                ) {
+                    Column {
+                        Language()
+                        Theme()
+                        BackupRestore()
+                        SettingRow {
+                            RowVCenterSpaced(8) {
+                                FAQ()
+                                About()
+                            }
+                        }
                         VersionSummary()
                     }
-                )
+                }
             }
         }
     }
@@ -513,3 +440,17 @@ fun LabeledRow(
     }
 }
 
+
+
+// Dwarpal: small group label inside a card
+@Composable
+private fun DwSubheader(text: String) {
+    androidx.compose.material3.Text(
+        text = text.uppercase(),
+        fontSize = 12.sp,
+        fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
+        letterSpacing = 0.8.sp,
+        color = G.palette.textGrey.copy(alpha = 0.8f),
+        modifier = M.padding(start = 2.dp, top = 14.dp, bottom = 4.dp),
+    )
+}

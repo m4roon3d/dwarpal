@@ -30,8 +30,8 @@ android {
     defaultConfig {
         minSdk = 29
         targetSdk = 36
-        versionCode = 523
-        versionName = "5.21-dwarpal.3"
+        versionCode = 524
+        versionName = "5.21-dwarpal.4"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
     }

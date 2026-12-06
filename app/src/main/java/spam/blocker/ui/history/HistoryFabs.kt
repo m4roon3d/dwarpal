@@ -1,5 +1,12 @@
 package spam.blocker.ui.history
 
+import androidx.compose.foundation.layout.size
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.ui.unit.dp
+import spam.blocker.ui.M
+
 import android.annotation.SuppressLint
 import android.content.Context
 import androidx.compose.foundation.layout.Column
@@ -225,6 +232,7 @@ fun HistoryFabs(
     modifier: Modifier,
     visible: Boolean,
     vm: HistoryViewModel,
+    inHeader: Boolean = false, // Dwarpal: render the single-select actions as small header buttons
 ) {
     val C = G.palette
     val ctx = LocalContext.current
@@ -525,10 +533,11 @@ fun HistoryFabs(
                 if (vm.selectedIds.isNotEmpty()) deleteConfirm.value = true
             }
         } else { // single select
-            Fab(
+            HeaderOrFab(
+                inHeader = inHeader,
                 visible = visible,
                 iconId = R.drawable.ic_settings,
-                bgColor = C.infoBlue
+                color = C.infoBlue
             ) {
                 settingPopupTrigger.value = true
             }
@@ -556,13 +565,45 @@ fun HistoryFabs(
             ) {
                 HtmlText(Str(R.string.confirm_delete_all_records))
             }
-            Fab(
+            HeaderOrFab(
+                inHeader = inHeader,
                 visible = visible,
                 iconId = R.drawable.ic_recycle_bin,
-                bgColor = C.error
+                color = C.error
             ) {
                 deleteConfirm.value = true
             }
         }
+    }
+}
+
+
+// Dwarpal: small round tonal icon button for the screen header, or the regular FAB.
+@Composable
+private fun HeaderOrFab(
+    inHeader: Boolean,
+    visible: Boolean,
+    iconId: Int,
+    color: androidx.compose.ui.graphics.Color,
+    onClick: () -> Unit,
+) {
+    if (inHeader) {
+        androidx.compose.foundation.layout.Box(
+            contentAlignment = androidx.compose.ui.Alignment.Center,
+            modifier = M
+                .size(40.dp)
+                .clip(androidx.compose.foundation.shape.CircleShape)
+                .background(color.copy(alpha = 0.14f))
+                .clickable { onClick() }
+        ) {
+            androidx.compose.material3.Icon(
+                painter = androidx.compose.ui.res.painterResource(iconId),
+                contentDescription = null,
+                tint = color,
+                modifier = M.size(20.dp),
+            )
+        }
+    } else {
+        Fab(visible = visible, iconId = iconId, bgColor = color, onClick = onClick)
     }
 }

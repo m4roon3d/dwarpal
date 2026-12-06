@@ -20,6 +20,11 @@ import androidx.compose.runtime.snapshots.SnapshotStateList
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.background
+import androidx.compose.ui.draw.clip
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.size
 import spam.blocker.G
 import spam.blocker.R
 import spam.blocker.ui.M
@@ -84,15 +89,22 @@ fun HistoryScreen(
 
     FabWrapper(
         fabRow = { positionModifier ->
-            // Two FABs
-            HistoryFabs(
-                visible = fabVisible,
-                vm = vm,
-                modifier = positionModifier,
-            )
+            // Dwarpal: FABs only for multi-select actions; normal actions live in the header
+            if (vm.multiSelect.value) {
+                HistoryFabs(
+                    visible = fabVisible,
+                    vm = vm,
+                    modifier = positionModifier,
+                )
+            }
         }
     ) {
         Column(modifier = M.padding(8.dp, 8.dp, 8.dp, 2.dp)) {
+            if (!vm.multiSelect.value) {
+                DwarpalHeader {
+                    HistoryFabs(visible = true, vm = vm, modifier = M, inHeader = true)
+                }
+            }
             if (vm.multiSelect.value) {
                 GreyText(
                     text = Str(R.string.history_selected_count).format(vm.selectedIds.size),
@@ -107,10 +119,95 @@ fun HistoryScreen(
                     }
                 }
             }
-            HistoryList(
-                lazyState = listState,
-                vm = vm,
+            if (vm.records.isEmpty() && vm.filter.value.isEmpty()) {
+                HistoryEmptyState(isCall = vm.forType == spam.blocker.def.Def.ForNumber)
+            } else {
+                HistoryList(
+                    lazyState = listState,
+                    vm = vm,
+                )
+            }
+        }
+    }
+}
+
+
+// ---- Dwarpal additions ----
+
+@Composable
+private fun DwarpalHeader(actions: @Composable () -> Unit) {
+    val C = G.palette
+    val on = G.globallyEnabled.value
+    val call = on && G.callEnabled.value
+    val sms = on && G.smsEnabled.value
+    val status = when {
+        !on -> Str(R.string.dw_paused)
+        call && sms -> Str(R.string.dw_protecting).format(Str(R.string.dw_calls_and_sms))
+        call -> Str(R.string.dw_protecting).format(Str(R.string.dw_calls))
+        sms -> Str(R.string.dw_protecting).format(Str(R.string.dw_sms))
+        else -> Str(R.string.dw_nothing_on)
+    }
+    val ok = call || sms
+    androidx.compose.foundation.layout.Row(
+        verticalAlignment = androidx.compose.ui.Alignment.CenterVertically,
+        modifier = M.fillMaxWidth().padding(start = 8.dp, end = 4.dp, top = 8.dp, bottom = 12.dp)
+    ) {
+        Column(modifier = M.weight(1f)) {
+            Text(
+                text = Str(R.string.app_name),
+                fontSize = 26.sp,
+                fontWeight = androidx.compose.ui.text.font.FontWeight.Bold,
+                color = androidx.compose.material3.MaterialTheme.colorScheme.onSurface,
+            )
+            RowVCenterSpaced(6, modifier = M.padding(top = 2.dp)) {
+                androidx.compose.foundation.layout.Box(
+                    modifier = M
+                        .size(8.dp)
+                        .clip(androidx.compose.foundation.shape.CircleShape)
+                        .background(if (ok) C.success else C.warning)
+                )
+                Text(text = status, fontSize = 14.sp, color = C.textGrey)
+            }
+        }
+        RowVCenterSpaced(8) { actions() }
+    }
+}
+
+@Composable
+private fun HistoryEmptyState(isCall: Boolean) {
+    val C = G.palette
+    Column(
+        horizontalAlignment = androidx.compose.ui.Alignment.CenterHorizontally,
+        verticalArrangement = androidx.compose.foundation.layout.Arrangement.Center,
+        modifier = M.fillMaxSize().padding(horizontal = 40.dp).padding(bottom = 80.dp)
+    ) {
+        androidx.compose.foundation.layout.Box(
+            contentAlignment = androidx.compose.ui.Alignment.Center,
+            modifier = M
+                .size(96.dp)
+                .clip(androidx.compose.foundation.shape.CircleShape)
+                .background(C.infoBlue.copy(alpha = 0.12f))
+        ) {
+            Icon(
+                painter = painterResource(R.drawable.ic_dwarpal_shield),
+                contentDescription = null,
+                tint = C.infoBlue,
+                modifier = M.size(48.dp),
             )
         }
+        Text(
+            text = Str(if (isCall) R.string.dw_empty_calls_title else R.string.dw_empty_sms_title),
+            fontSize = 19.sp,
+            fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold,
+            color = androidx.compose.material3.MaterialTheme.colorScheme.onSurface,
+            modifier = M.padding(top = 20.dp),
+        )
+        Text(
+            text = Str(R.string.dw_empty_body),
+            fontSize = 14.sp,
+            color = C.textGrey,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+            modifier = M.padding(top = 8.dp),
+        )
     }
 }

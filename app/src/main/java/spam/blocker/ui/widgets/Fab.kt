@@ -33,7 +33,7 @@ fun Fab(
     iconId: Int,
     bgColor: Color,
     iconColor: Color = Color.White,
-    iconSize: Int = 40,
+    iconSize: Int = 24,
     onClick: Lambda,
 ) {
     // Animate show/hide
@@ -44,7 +44,8 @@ fun Fab(
         exit = slideOutVertically(targetOffsetY = { it })
     ) {
         Card(
-            elevation = CardDefaults.elevatedCardElevation(4.dp),
+            elevation = CardDefaults.elevatedCardElevation(3.dp),
+            shape = androidx.compose.foundation.shape.RoundedCornerShape(18.dp),
             colors = CardDefaults.cardColors(
                 containerColor = bgColor
             ),
@@ -55,7 +56,7 @@ fun Fab(
                 }
         ) {
             Box(
-                modifier = Modifier.wrapContentSize().padding(4.dp),
+                modifier = Modifier.wrapContentSize().padding(16.dp),
                 contentAlignment = Alignment.Center
             ) {
                 RowVCenterSpaced(2, modifier = M.wrapContentSize().align(Alignment.Center)) {

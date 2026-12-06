@@ -23,4 +23,28 @@
         Blocked messages remain visible in the history tab, so nothing is lost if a genuine message is caught. Edit the regex to tune it.
     ]]></string>
     <string name="in_scam_sms_regex" translatable="false">(?=.*(?:https?://|www\\.|bit\\.ly|tinyurl|wa\\.me|\\b[a-z0-9-]+\\.(?:in|com|xyz|top|cc|link|info|site|online)/))(?=.*\\b(?:kyc|pan\\s*(?:card)?\\s*(?:update|link|expir)|aadhaa?r\\s*(?:update|link|expir)|account\\s+(?:will\\s+be\\s+)?(?:blocked|suspended|closed|deactivated|frozen)|electricity|power\\s+(?:will\\s+be\\s+)?(?:cut|disconnected)|refund|parcel|customs|courier|reward\\s*points?|redeem|lottery|prize|you\\s+(?:have\\s+)?won|traffic\\s+challan|e-?challan|income\\s+tax|it\\s+refund|update\\s+now|verify\\s+now)\\b).*|.*\\.apk\\b.*|.*digital\\s+arrest.*</string>
+    <string name="dw_protecting">Protecting %1$s</string>
+    <string name="dw_paused">Protection paused</string>
+    <string name="dw_calls">calls</string>
+    <string name="dw_sms">SMS</string>
+    <string name="dw_calls_and_sms">calls and SMS</string>
+    <string name="dw_nothing_on">Calls and SMS are both off</string>
+    <string name="dw_empty_calls_title">No blocked calls yet</string>
+    <string name="dw_empty_sms_title">No filtered messages yet</string>
+    <string name="dw_empty_body">Dwarpal is standing guard. Anything it blocks or lets through will show up here.</string>
+    <string name="dw_protection">Protection</string>
+    <string name="dw_essentials">Essentials</string>
+    <string name="dw_your_rules">Your rules</string>
+    <string name="dw_advanced">Advanced</string>
+    <string name="dw_advanced_hint">Caller databases, AI, alerts, schedules and automation</string>
+    <string name="dw_app">App</string>
+    <string name="dw_allow">Allow</string>
+    <string name="dw_block">Block</string>
+    <string name="help_screening_short">Screens incoming calls and messages</string>
+    <string name="dw_sms_notif_tip">Tip: turn off notifications for your SMS app, so you don\'t get alerted twice.</string>
+    <string name="dw_on">Protection on</string>
+    <string name="dw_detection">Detection</string>
+    <string name="dw_schedules">Schedules &amp; situations</string>
+    <string name="dw_more_rules">More rules &amp; alerts</string>
+    <string name="dw_online">Online lookups</string>
 </resources>

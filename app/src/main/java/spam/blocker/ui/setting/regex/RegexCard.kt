@@ -1,5 +1,13 @@
 package spam.blocker.ui.setting.regex
 
+import spam.blocker.ui.widgets.Str
+
+import androidx.compose.foundation.background
+
+import androidx.compose.ui.draw.alpha
+
+import androidx.compose.ui.draw.clip
+
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.Row
@@ -50,43 +58,56 @@ fun RegexCard(
 
     OutlineCard(containerBg = containerBg, borderColor = borderColor) {
         Row(
-            modifier = modifier.padding(horizontal = 10.dp, vertical = 8.dp)
+            modifier = modifier.padding(horizontal = 14.dp, vertical = 12.dp)
         ) {
             // Regex and Description
             Column(
                 M.weight(1f).padding(end = 4.dp),
                 verticalArrangement = Arrangement.Center
             ) {
-                RowVCenterSpaced(2) {
+                // Dwarpal: name first, regex as a small secondary line, Allow/Block chip
+                val hasDesc = rule.description.isNotEmpty()
+                RowVCenterSpaced(6) {
                     if (rule.simSlot != null) {
                         SimCardIcon(rule.simSlot!!)
                     }
-                    // Regex
-                    Text(
-                        text = rule.colorfulRegexStr(
-                            ctx = LocalContext.current,
-                            forType = forType,
-                        ),
-                        inlineContent = regexModeInlineMap(),
-                        fontWeight = FontWeight.Bold,
-                        fontSize = 18.sp,
-                        modifier = M.padding(top = 2.dp),
-                        maxLines = spf.maxRegexRows,
-                        overflow = TextOverflow.Ellipsis
-                    )
+                    if (forType != Def.ForQuickCopy) {
+                        val chipColor = if (rule.isBlacklist) C.error else C.success
+                        Text(
+                            text = Str(if (rule.isBlacklist) R.string.dw_block else R.string.dw_allow),
+                            color = chipColor,
+                            fontSize = 11.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            modifier = M
+                                .clip(androidx.compose.foundation.shape.RoundedCornerShape(50))
+                                .background(chipColor.copy(alpha = 0.14f))
+                                .padding(horizontal = 8.dp, vertical = 2.dp)
+                        )
+                    }
+                    if (hasDesc) {
+                        Text(
+                            text = rule.description,
+                            fontSize = 16.sp,
+                            fontWeight = FontWeight.SemiBold,
+                            color = androidx.compose.material3.MaterialTheme.colorScheme.onSurface,
+                            maxLines = spf.maxDescRows,
+                            overflow = TextOverflow.Ellipsis,
+                        )
+                    }
                 }
-
-                // Description
-                if (rule.description.isNotEmpty()) {
-                    Text(
-                        text = rule.description,
-                        fontSize = 18.sp,
-                        maxLines = spf.maxDescRows,
-                        overflow = TextOverflow.Ellipsis,
-                        color = C.textGrey,
-                        modifier = M.padding(start = 10.dp),
-                    )
-                }
+                Text(
+                    text = rule.colorfulRegexStr(
+                        ctx = LocalContext.current,
+                        forType = forType,
+                    ),
+                    inlineContent = regexModeInlineMap(),
+                    fontWeight = if (hasDesc) FontWeight.Normal else FontWeight.SemiBold,
+                    fontSize = if (hasDesc) 12.sp else 16.sp,
+                    fontFamily = if (hasDesc) androidx.compose.ui.text.font.FontFamily.Monospace else null,
+                    modifier = M.padding(top = 4.dp).alpha(if (hasDesc) 0.75f else 1f),
+                    maxLines = if (hasDesc) 1 else spf.maxRegexRows,
+                    overflow = TextOverflow.Ellipsis
+                )
             }
 
             // Icons
