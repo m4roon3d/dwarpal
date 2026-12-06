@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">Правило контакту</string>
+    <string name="directory_abbrev">Папка</string>
+    <string name="filename">Ім\'я файлу</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">Днів до закінчення терміну дії</string>
+    <string name="column_mapping">Відповідність стовпців</string>
+
+    <string name="no_config_needed">Налаштування не потрібне</string>
+    <string name="optional">(необов\'язково)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>Тест</b></highlight><br>
+        Ці дії будуть виконані негайно, для перевірки того, чи вони були встановлені правильно,
+        або можливо ви просто хочете вручну запустити цей робочий процес.<br>
+        <br>
+        - <title><b>Новий</b></title><br>
+            Створити нову дію, кілька дій можуть бути з\'єднані разом, щоб виконати складне завдання.<br>
+            Ці зелені або червоні точки між елементами вказують на те, чи можна їх з\'єднати чи ні.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        Налаштування автоматичного резервного копіювання. <br>
+        <br>
+        Підтримує графік ротації, наприклад: <br>
+        &ensp; <sample>Зберігати лише останні сім щоденних резервних копій. </sample>
+        ]]>
+    </string>
+    <string name="everyday">Щодня</string>
+    <string name="daily">Щоденно</string>
+    <string name="weekly">Щотижня</string>
+    <string name="periodically">Періодично</string>
+    <string name="workdays">Робочі дні</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        Формат резервної копії — стиснутий gzip json. <br>
+        <br>
+        Шифрування використовує AES-256-GCM із ключем PBKDF2 (600 000 ітерацій).
+        ]]>
+    </string>
+    <string name="mode">Режим</string>
+    <string-array name="regex_action_add_mode">
+        <item>Створити</item>
+        <item>Замінити</item>
+        <item>Об\'єднати</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>Створити</b></title><br>
+        &ensp; Завжди створювати нове правило регулярного виразу.<br>
+        <br>
+        - <title><b>Замінити</b></title><br>
+        &ensp; Він спробує знайти наявне правило, яке має той самий <b>опис</b>. <br>
+        &ensp;&ensp; - Якщо знайдено, воно буде переписано.<br>
+        &ensp;&ensp; - Якщо не знайдено, буде створено нове правило, аналогічне <b>Створити</b>.<br>
+        <br>
+        - <title><b>Об\'єднати</b></title><br>
+        &ensp;- Якщо правило з таким самим описом існує, нові номери будуть об\'єднані в нього,<br>
+         дублюючі номери будуть автоматично видалені.<br>
+        &ensp;- Якщо не існує, буде створено нове правило, аналогічне <b>Створити</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        Кожне правило дотримується такої логіки: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+
+    <string name="action_enable_workflow">Увімкнути робочий процес</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        Увімкнути або вимкнути цей робочий процес. Прикладом використання може бути перетворення періодичного робочого процесу на одноразовий.
+        ]]>
+    </string>
+    <string name="action_enable_app">Увімкнути програму</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        Увімкнути або вимкнути програму. Прикладом використання може бути тимчасове вимкнення програми та її автоматичне повторне увімкнення через пару годин.
+        ]]>
+    </string>
+</resources>

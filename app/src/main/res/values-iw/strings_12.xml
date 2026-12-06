@@ -1,0 +1,112 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        בדוק את המספר הנכנס באינטרנט בזמן אמת. <br>
+        <br>
+        מספר נקודות קצה של API ייבדקו במקביל, והתוצאה הראשונה שתקבל תשמש וכל תוצאות מאוחרות יותר יתעלמו. <br>
+        <br>
+        לברירת מחדל יש את העדיפות הנמוכה ביותר, משמעות הדבר שהיא תופעל רק לאחר שהשיחה עברה את כל הכללים המקומיים.<br>
+        <br>
+        <priority><b>עדיפות ברירת מחדל: -1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query">שאילתה מיידית</string>
+    <string name="query">שאילתה</string>
+    <string name="negative_identifier">מזהה שלילי</string>
+    <string name="hint_negative_identifier">
+        לדוגמה: (\"valid\":false)
+    </string>
+    <string name="help_negative_identifier">
+        הוא יזוהה כמספר ספאם אם תבנית Regex זו תימצא בתוצאה.
+    </string>
+    <string name="positive_identifier">מזהה חיובי</string>
+    <string name="hint_positive_identifier">
+        לדוגמה: (\"valid\":true)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        הוא יזוהה כמספר שאינו ספאם אם תבנית Regex זו תימצא בתוצאה, זה אופציונלי.<br>
+        <br>
+        בדרך כלל זה <b>מיותר</b>, חלק מספקי ה-API יזהו מספרים לא ידועים כלא ספאם,
+        השתמש בזה רק כאשר ה-API מדויק באמת.
+        ]]>
+    </string>
+    <string name="category_identifier">מזהה קטגוריה</string>
+    <string name="hint_category_identifier">
+        לדוגמה: \"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        חלץ את ה<title>קטגוריה</title> מתוצאת השאילתה כדי להציג אותה בהתראה ובלוג ההיסטוריה. (אופציונלי)<br>
+        <br>
+        לדוגמה, עבור תוצאת שאילתה זו: <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        חלץ אותה באמצעות: <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result">ניתוח תוצאה</string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        נתח את תוצאת השאילתה, המספר יזוהה כספאם אם התוצאה מכילה תבנית Regex מסוימת.<br>
+        <br>
+        ניתן להשתמש ב-Regex נוסף לחילוץ קטגוריית הספאם. (אופציונלי)
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number">פענוח מספר</string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        מספר השיחה הנכנסת יפורק לתגיות שונות:<br>
+        <br>
+        %s
+        <br>
+        תגיות אלה יכולות לשמש בבקשות HTTP הבאות.<br>
+        ]]>
+    </string>
+    <string name="content_filter">מסנן תוכן</string>
+    <string name="help_content_filter">
+        <![CDATA[
+        למרות שכבר סננו תוכן זה באמצעות כללי SMS, אתה יכול להשתמש במסנן נוסף זה לצמצום נוסף.
+        ]]>  
+    </string>
+    <string name="action_parse_incoming_sms">פענוח SMS</string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        תוכן ה-SMS הנכנס יפורק לתגיות הבאות לשימוש בשלבים הבאים: <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; תוכן ה-SMS
+        ]]>
+    </string>
+    <string name="query_api">API לשאילתה</string>
+    <string name="report_api">API לדיווח</string>
+    <string name="number_filter">מסנן מספרים</string>
+    <string name="help_number_filter">
+        <![CDATA[
+        שירותי API מסוימים תומכים רק במספרים בינלאומיים, בעוד שאחרים תומכים רק במספרים מקומיים.<br>
+        <br>
+        Regex זה מסנן מספרים בהתאם, מספרים נכנסים שאינם תואמים ל-Regex זה ידלגו על הבדיקה.<br>
+        <br>
+        - בדוק רק <b>מספרים בינלאומיים</b>:<br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        - בדוק רק <b>מספרים מקומיים</b>:<br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        - בדוק <b>כל מספר</b>:<br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="skip_for_testing">דלג לבדיקה.</string>
+    <string name="allowed_by">מותר על ידי: %s</string>
+    <string name="blocked_by_template">נחסם על ידי: %s</string>
+    <string name="android_ver_lower_than_11">גרסת אנדרואיד נמוכה מ-11, דלג.</string>
+</resources>

@@ -1,0 +1,62 @@
+name: Build APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup JDK
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+
+      - name: Decode keystore
+        env:
+          ENCODED_STRING: ${{ secrets.ANDROID_SIGNING_KEY }}
+        run: |
+          if [ -z "$ENCODED_STRING" ]; then
+            echo "::error::Repository secrets for signing are missing (ANDROID_SIGNING_KEY etc.). See README."
+            exit 1
+          fi
+          echo "$ENCODED_STRING" | base64 -d > ../keystore.jks
+
+      - name: Build release APK
+        env:
+          ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          chmod +x gradlew
+          ./gradlew assembleFdroidRelease --no-daemon
+
+      - name: Prepare release
+        id: meta
+        run: |
+          VERSION=$(grep -oP 'versionName = "\K[^"]+' app/build.gradle.kts)
+          TAG="v${VERSION}-build${GITHUB_RUN_NUMBER}"
+          mv app/build/outputs/apk/fdroid/release/app-fdroid-release.apk "Dwarpal-${VERSION}.apk"
+          echo "version=$VERSION" >> "$GITHUB_OUTPUT"
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: Dwarpal-${{ steps.meta.outputs.version }}
+          path: Dwarpal-*.apk
+
+      - name: Publish GitHub release
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: ${{ steps.meta.outputs.tag }}
+          name: Dwarpal ${{ steps.meta.outputs.version }} (build ${{ github.run_number }})
+          files: Dwarpal-*.apk
+          make_latest: true

@@ -1,0 +1,98 @@
+<resources>
+    <string name="call_screening_not_enabled">Die Anruffilterung ist nicht aktiviert.</string>
+    <string name="sms_screening_not_enabled">Die SMS-Filterung ist nicht aktiviert.</string>
+    <string name="category_mapping">Kategorienzuordnung</string>
+    <string name="help_category_mapping">
+    <![CDATA[
+        Einige APIs geben Zahlen als Ergebnis zurück, wie <b>1</b> für <b>Werbung</b> und <b>2</b> für <b>Betrug</b>. Diese können menschenlesbaren Texten zugeordnet werden.
+    ]]>
+    </string>
+    <string name="category_mapping_placeholder">
+        {\n
+        \"1\": \"Werbung\",\n
+        \"2\": \"Betrug\",\n
+        …\n
+        }
+    </string>
+    <string name="call_throttling">Anrufdrosselung</string>
+    <string name="call_throttling_triggered">Anrufdrosselung ausgelöst</string>
+    <string name="count_limit">Anzahlbegrenzung</string>
+    <string name="duration_in_seconds">Dauer (Sekunden)</string>
+    <string name="help_call_throttling">
+    <![CDATA[
+    Was es bewirkt, ist das Umschalten des Standardverhaltens von <b>standardmäßig erlauben</b> auf <b>standardmäßig blockieren</b>
+      für einen Zeitraum, indem eine temporär aktivierte Regex-Regel verwendet wird, die alle Anrufe blockiert. <br>
+    <br>
+    Eine typische Einrichtung umfasst: <br>
+    &ensp; - Eine Nummern-Regex-Regel, die SMS für eine bestimmte Telefonnummer oder Kontaktgruppe blockiert, sie ist deaktiviert und wird dynamisch aktiviert.<br>
+    &ensp; - Einen <b>Anrufdrosselungs</b>-Workflow. <br>
+    <br>
+    <b>Optionen:</b> <br>
+    <br>
+    - <title><b>Dauer</b></title> <br>
+    Anrufe werden während dieses Zeitraums (in Sekunden) blockiert. <br>
+    <br>
+    - <title><b>Blockierte einschließen</b></title> <br>
+    Diese Funktion wird aktiviert, nachdem ein Anruf blockiert wurde. <br>
+    <br>
+    - <title><b>Beantwortete einschließen</b></title> <br>
+    - <title><b>Minimale Anrufdauer</b></title> <br>
+    Diese Funktion wird aktiviert, nachdem ein Anruf angenommen wurde, aber die Anrufdauer zu kurz ist, da ein solcher
+     Anruf auch als Spam-Anruf betrachtet wird. <br>
+    ]]>
+    </string>
+    <string name="help_call_throttling_template">
+    <![CDATA[
+    Nach dem Blockieren eines Anrufs werden auch nachfolgende Anrufe, die alle Regeln umgehen, für einen bestimmten Zeitraum blockiert. <br>
+    <br>
+    <b>Anwendungsfall:</b> <br>
+    <sample> &ensp; Einige Spammer verwenden Telefonnummern mit gängigen Präfixen, die mit Regex-Regeln blockiert werden können.
+      Nachdem der erste Anruf blockiert wurde, wechseln sie zu zufälligen Telefonnummern, wodurch Anrufe getätigt werden, die möglicherweise alle Regeln umgehen. </sample><br>
+    <br>
+    <warn><b>Hinweis:</b></warn> <br>
+      Dies birgt auch das Risiko, einen gültigen Anruf zu blockieren, es ist ein Kompromiss.<br>
+    <br>
+    Dies erstellt sowohl <b>eine Regex-Regel</b> als auch <b>einen Workflow</b>. Eine detaillierte Erklärung finden Sie im Tooltip der inneren Aktion <b>Anrufdrosselung</b>.<br>
+    ]]>
+    </string>
+    <string name="help_sms_throttling">
+    <![CDATA[
+    Unterdrückt aufeinanderfolgende SMS-Benachrichtigungen von derselben Telefonnummer für einen bestimmten Zeitraum. <br>
+    <br>
+    Eine typische Einrichtung umfasst: <br>
+    &ensp; - Eine Telefonnummern-Regex-Regel, die alle Telefonnummern blockiert, sie ist deaktiviert und wird bei Bedarf aktiviert.<br>
+    &ensp; - Einen <b>SMS-Drosselung</b>-Workflow. <br>
+    <br>
+    <b>Optionen:</b> <br>
+    <br>
+    - <title><b>Dauer</b></title> <br>
+    SMS-Nachrichten werden während dieses Zeitraums (in Sekunden) blockiert. <br>
+    <br>
+    - <title><b>Anzahl-Limit</b></title> <br>
+    Erlaubt die ersten N Benachrichtigungen. <br>
+    <br>
+    - <title><b>Beantwortete einschließen</b></title> <br>
+    - <title><b>Minimale Anrufdauer</b></title> <br>
+    Wenn ein beantworteter Anruf zu kurz ist, wird er ebenfalls als Spam-Anruf betrachtet und aktiviert diese Funktion. <br>
+    ]]>
+    </string>
+    <string name="help_sms_throttling_template">
+    <![CDATA[
+    Aufeinanderfolgende SMS-Benachrichtigungen von derselben Telefonnummer für einen bestimmten Zeitraum stummschalten. <br>
+    <br>
+    <b>Anwendungsfälle:</b> <br>
+    <sample>Die ersten drei Benachrichtigungen von einer Telefonnummer erlauben und den Rest innerhalb einer Minute stummschalten.</sample> <br>
+    <br>
+    Dies erstellt sowohl <b>eine Regex-Regel</b> als auch <b>einen Workflow</b>. Eine detaillierte Erklärung finden Sie im Tooltip der inneren Aktion <b>SMS-Drosselung</b>.<br>
+    ]]>
+    </string>
+    <string name="including_answered">Beantwortete einschließen</string>
+    <string name="including_blocked">Blockierte einschließen</string>
+    <string name="minimal_call_duration">Minimale Anrufdauer</string>
+    <string name="seconds_template">%d Sekunden</string>
+    <string name="sms_throttling">SMS-Drosselung</string>
+    <string name="sms_throttling_triggered">SMS-Drosselung ausgelöst</string>
+    <string name="target_rule_desc">Zielregelbeschreibung</string>
+    <string name="throttled_call">Gedrosselter Anruf</string>
+    <string name="throttled_sms">Gedrosselte SMS</string>
+</resources>

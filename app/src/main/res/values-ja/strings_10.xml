@@ -1,0 +1,55 @@
+<resources>
+    <string name="help_number_rules">
+        <![CDATA[
+        番号ルールは、着信番号とSMS番号の両方に適用されます。<br>
+        <br>
+        <h5><title> - 例</title></h5>
+        いくつかの例は、<a href="https://github.com/aj3423/SpamBlocker/wiki/Regex-Templates">Wikiページ</a>にあります。<br>
+        <br>
+        <h5><title> - 正規表現の最適化</title></h5>
+        正規表現を簡素化するために、
+          <error><b>+</b></error> と <error><b>先頭のゼロ</b></error>
+          はチェック前に削除されます。例：<br>
+        &emsp; 次のすべての形式:<br>
+        &emsp;&emsp; 123456789 &emsp;(通常の番号)<br>
+        &emsp;&emsp; <error><b>+</b></error>123456789 &emsp;(先頭に<error><b>+</b></error>付き)<br>
+        &emsp;&emsp; <error><b>0</b></error>123456789 &emsp;(国内の市外局番のプレフィックス<error><b>0</b></error>付き)<br>
+        &emsp;&emsp; <error><b>00</b></error>123456789 &emsp;(<error><b>0</b></error>が2つ)<br>
+        &emsp; これらは<b>すべて</b>123456789としてチェックされ、<highlight><b>123.*</b></highlight> で一致させることができます<br>
+        この番号の最適化は、正規表現フラグ `Raw Number` で<b>無効</b>にできます。<br>
+        <br>
+        <h5><title> - いくつかの典型的なパターン</title></h5>
+        &ensp; - 任意の番号: <highlight><b>.*</b></highlight> (正規表現 .* は、他のアプリのワイルドカード * と同等です) <br>
+        &ensp; - 正確な番号: <highlight><b>12345</b></highlight> <br>
+        &ensp; - 400で始まる: <highlight><b>400.*</b></highlight> <br>
+        &ensp; - 123で終わる: <highlight><b>.*123</b></highlight> <br>
+        &ensp; - 7桁: <highlight><b>.{7}</b></highlight> <br>
+        &ensp; - 5より短い: <highlight><b>.{0,4}</b></highlight> <br>
+        &ensp; - 10より長い: <highlight><b>.{11,}</b></highlight> <br>
+        &ensp; - 不明/非通知/空の番号: <highlight><b>.{0}</b></highlight> または <highlight><b>^$</b></highlight> <br>
+        &ensp; - パターンのいずれかに一致: <highlight><b>(12.*|.*89)</b></highlight> <br>
+        &ensp; - 400で始まり、先頭に国コード11が付いているかどうか: <highlight><b>(?:11)?400.*</b></highlight> <br>
+        <br>
+        <h5><title> - UI関連</title></h5>
+        ルールを無効にするにはチェックボックスをオフにし、<error><b>左にスワイプして削除</b></error>します。<br>
+        <br>
+        リストは優先度の降順、説明の昇順、パターンの昇順で<b>表示</b>されます。<br>
+        <br>
+        <h5><title> - .csvからルールをインポート</title></h5>
+        `追加` ボタンを長押しして、.csvファイルから番号をインポートします。<br>
+        <br>
+        ]]>
+    </string>
+    <string name="import_csv_columns">
+        <![CDATA[
+         サポートされている列：<br>
+         - <no_translate><b>pattern</b></no_translate>: 正規表現（<b>必須</b>）<br>
+         - <no_translate><b>description</b></no_translate>: 説明<br>
+         - <no_translate><b>priority</b></no_translate>: 優先順位、デフォルト1<br>
+         - <no_translate><b>flags</b></no_translate>: 1（通話に適用）、2（SMSに適用）、3（両方）、デフォルト3<br>
+         - <no_translate><b>isBlacklist</b></no_translate>: ブラックリストまたはホワイトリスト。<no_translate>true</no_translate>または<no_translate>false</no_translate>、デフォルト<no_translate>true</no_translate><br>
+         - <no_translate><b>blockType</b></no_translate>: ブロックの種類。0～2は3つのブロックの種類に対応、デフォルト0<br>
+         - <no_translate><b>importance</b></no_translate>: 通知の種類。0～4は5つの通知の種類に対応、デフォルト2<br>
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">کپی خودکار</string>
+    <string name="help_auto_copy">محتوا به صورت خودکار بدون نیاز به لمس دکمه «کپی» در اعلان، در کلیپ‌بورد کپی می‌شود.</string>
+    <string name="calendar_event">رویداد تقویم</string>
+    <string name="event_title">عنوان رویداد</string>
+    <string name="rule_updated_temporarily">قاعده Regex %s به طور موقت به: %s تغییر یافت.</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        قوانین regex را به طور موقت بر اساس رویدادهای تقویم تغییر دهید، تغییرات به طور موقت و بدون تغییر پیکربندی اعمال می‌شوند. <br>
+        <br>
+        چنین گردش کاری به طور خودکار توسط یک تماس ورودی فعال می‌شود. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">پیش‌فیلتر پیامک</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        این به طور خودکار هنگام دریافت پیامک‌های ورودی، قبل از بررسی، فعال می‌شود.<br>
+        <br>
+        نحوه عملکرد: <br>
+        - اگر شماره پیامک و محتوا مطابقت داشته باشند، گردش کار اجرا می‌شود.<br>
+        - در غیر این صورت، گردش کار خاتمه می‌یابد.<br>
+        <br>
+        مورد استفاده: <br>
+        <sample>
+        &ensp; فعال/غیرفعال کردن برخی قوانین پس از دریافت پیامک‌های \'آماده به کار\' یا \'خارج از شیفت\'. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">پیش‌فیلتر پیامک فعال شد: %s</string>
+    <string name="use_global_testing_instead">به جای آن از آزمایش سراسری استفاده کنید.</string>
+    <string name="missing_permissions">مجوزهای زیر قبلاً اعطا شده بودند اما در حال حاضر موجود نیستند:</string>
+    <string name="grant_permissions">اعطای مجوزها</string>
+    <string name="perm_call_screening">فیلتر تماس</string>
+    <string name="perm_contacts">مخاطبین</string>
+    <string name="perm_receive_sms">دریافت پیامک</string>
+    <string name="perm_receive_mms">دریافت MMS</string>
+    <string name="perm_answer_calls">پاسخ به تماس‌ها</string>
+    <string name="perm_call_logs">گزارش تماس‌ها</string>
+    <string name="perm_phone_state">وضعیت تلفن</string>
+    <string name="perm_read_sms">خواندن پیامک</string>
+    <string name="perm_read_calendar">خواندن تقویم</string>
+    <string name="perm_notification_access">دسترسی به اعلان‌ها</string>
+    <string name="perm_usage_stats">آمار مصرف</string>
+    <string name="perm_battery_unrestricted">باتری بدون محدودیت</string>
+    <string name="include_sms">شامل پیامک</string>
+    <string name="minimal_duration">حداقل مدت زمان</string>
+    <string name="answered_number">پاسخ‌داده</string>
+    <string name="help_answered">
+        <![CDATA[
+        اجازه تماس از شماره‌هایی که قبلاً پاسخ داده شده‌اند.<br>
+        <br>
+        <h6><warn>هشدار</warn></h6>
+        %s<br>
+        <br>
+        <b>گزینه‌ها:</b><br>
+        <br>
+        <h6><title>- در مدت روزها</title></h6>
+        تماس‌هایی که قبل از <highlight>%d روز</highlight> رخ داده‌اند نادیده گرفته می‌شوند.<br>
+        <br>
+        <h6><title>- حداقل مدت زمان</title></h6>
+        تماس‌هایی که کمتر از <highlight>%d ثانیه</highlight> طول کشیده‌اند نادیده گرفته می‌شوند.<br>
+        <br>
+        <priority><b>اولویت: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">این قابلیت را برای سالمندان یا هر کسی که توانایی کمتری در شناسایی تماس‌های کلاهبرداری دارد، فعال نکنید، زیرا این می‌تواند آن‌ها را در معرض تماس‌های کلاهبرداری مکرر قرار دهد.</string>
+    <string name="acknowledged">تایید شد</string>
+    <string name="warning">هشدار</string>
+    <string name="calendar_event_is_triggered">رویداد تقویم %s فعال شد.</string>
+    <string name="rule_updated">قانون رگولار اکسپرشن %s به: %s تغییر یافت.</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        قوانین regex را به طور موقت بر اساس رویدادهای تقویم تغییر دهید. <br>
+        <br>
+        <b>مورد استفاده</b>:<br>
+        &ensp; <sample>یک کارگر شیفتی برای دو روز شیفت روز کار می‌کند،
+          سپس برای دو روز بعدی شیفت شب.<br>
+        &ensp; برخی از قوانین نیاز دارند در طول ساعات کاری مختلف غیرفعال یا فعال شوند.</sample><br>
+        <br>
+        این هم یک قانون regex و هم یک گردش کار ایجاد می‌کند، قانون در طول رویداد تقویم مشخص به صورت خودکار فعال می‌شود. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">این باید با رویداد تقویم مطابقت داشته باشد، که می‌تواند در برنامه تقویم ایجاد شود.</string>
+    <string name="working">در حال کار</string>
+</resources>

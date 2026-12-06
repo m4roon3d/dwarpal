@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">איש קשר</string>
+    <string name="non_contact">שאינו איש קשר</string>
+    <string name="contact_name">שם איש הקשר</string>
+    <string name="help_contacts">
+        <![CDATA[
+        אפשר מספרי אנשי קשר. <br>
+        <br>
+        זה חל על שיחות והודעות SMS. <br>
+        <br>
+        <priority><b>עדיפות ברירת מחדל</b></priority>: <br>
+        &ensp; אפשר: <priority><b>10</b></priority> <br>
+        &ensp; חסום: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">כלול לא מאומתים</string>
+    <string name="unverified">לא מאומת</string>
+    <string name="valid">שיחה תקינה</string>
+    <string name="spoof">שיחת התחזות</string>
+    <string name="help_stir">
+        <![CDATA[
+        חסום שיחות שנכשלות באימות STIR/SHAKEN מכיוון שהן סביר מאוד מזוייפות. <br>
+        <br>
+        דורש <b>Android 11+</b> ו<b>תמיכת ספק</b>. <br>
+        <br>
+        <b>אפשרויות:</b> <br>
+        <br>
+        <title><b>כלול לא מאומתים</b></title> <br>
+        חסום גם שיחות לא מאומתות, משמעותן שהשיחה לא ניתנת לאימות, או שהספק או המכשיר שלך אינם תומכים באימות STIR. <br>
+        <br>
+        <b>מקרה שימוש</b>: <br>
+        <sample>
+          &ensp; במדינות שמחייבות אימות STIR, מספרים לא מאומתים סביר שהם ספאם. <br>
+        </sample>
+        <br>
+        <priority><b>עדיפות ברירת מחדל: 0</b></priority> <br>
+        <br>
+        <b>מקרה שימוש</b> להתאמת העדיפות:<br>
+        <br>
+        1. תמיד אפשר אנשי קשר. <br>
+          &emsp; - אנשי קשר, עדיפות <priority>12</priority> <br>
+        2. חסום שיחות שנכשלות ב‑STIR, גם אם הן חוזרות. <br>
+          &emsp; - STIR, עדיפות <priority>11</priority> <br>
+        3. אפשר שיחות שחוזרות. <br>
+          &emsp; - שיחה חוזרת, עדיפות <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        שדה חובה <b>pattern</b> חסר בקובץ ה-csv, בדוק את תיאור ההסבר המפורט בבועת הטיפ.
+        ]]>
+    </string>
+</resources>

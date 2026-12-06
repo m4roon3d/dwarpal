@@ -1,0 +1,102 @@
+<resources>
+    <string name="http_method">Método</string>
+    <string name="http_post_body">Corpo da Requisição</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Tags suportadas:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Atraso</string>
+    <string name="report_number_require_call_log_permission">
+        Para evitar relatórios incorretos de chamadas repetidas ou números rediscados,
+        o relatório de números requer permissão do registro de chamadas.
+    </string>
+    <string name="exclude_services">Excluir Serviços</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Alguns aplicativos executam serviços em primeiro plano extras, adicione os nomes dos serviços aqui para excluí-los.<br>
+        <br>
+        Para encontrar um nome de serviço:<br>
+        &emsp; 1. Ative o serviço naquele aplicativo.<br>
+        &emsp; 2. Todos os nomes de serviço ativados aparecerão aqui.<br>
+        &emsp; 3. Toque em um nome para adicioná-lo.<br>
+        <br>
+        Você pode adicionar vários nomes, separados por vírgulas.
+        ]]>
+    </string>
+    <string name="running_services">Serviços em execução</string>
+    <string name="report_number">Reportar Número</string>
+    <string name="valid_number">Número Válido</string>
+    <string name="valid_sms">Mensagem de Texto Válido</string>
+    <string name="fraud">Fraude</string>
+    <string name="promotional">Promocional</string>
+    <string name="survey">Pesquisa</string>
+    <string name="reminder">Lembrete</string>
+    <string name="action_category_config">Config. de Categoria</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                Apenas as seguintes categorias são compatíveis:<br>
+                <br>
+                 - <highlight><b>{válido}</b></highlight><br>
+                &ensp; Reportar como número de telefone válido, não como chamada de spam.<br>
+                <br>
+                 - <error><b>{fraude}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{pesquisa}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{outro}</b></error><br>
+                &ensp; O tipo de chamada de spam de fallback, usado quando nenhuma das categorias acima se aplica.<br>
+                <br>
+                Isso gera a tag <title>{category}</title>, que pode ser usada em requisições HTTP posteriores. <br>
+                <br>
+                Por exemplo, corpo POST: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        A categoria %s não está configurada na ação %s, por favor configure-a na configuração da API (se a API suporta esta categoria).
+    </string>
+    <string name="target_text">Texto Alvo</string>
+    <string name="match_found">Correspondência encontrada</string>
+    <string name="match_not_found">Correspondência não encontrada</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        Isso é apenas para testar se esta expressão regular corresponde a um texto, excluindo outras regras.<br>
+        Para testar todas as regras, use o botão de teste flutuante no canto inferior direito.
+        ]]>
+    </string>
+    <string name="allow">Permitir</string>
+    <string name="block">Bloquear</string>
+    <string name="seconds_short">Seg</string>
+    <string name="within_seconds">Dentro de Segundos</string>
+    <string name="sms_alert"><short>Alerta SMS</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Alguns serviços enviarão uma mensagem de texto primeiro para informá-lo de que uma chamada está iminente, geralmente em um minuto.<br>
+        <br>
+        Por exemplo, uma mensagem SMS como:<br>
+        &ensp; <sample>[algum serviço] Estamos ligando para informar …, sinta-se à vontade para atender.</sample><br>
+        <br>
+        Uma expressão regular para essa mensagem seria: <br>
+        &ensp; <highlight><b>.*por favor.*atender.*</b></highlight> <br>
+        <br>
+        A configuração padrão <highlight><b>120 Segundos</b></highlight> significa que todas as chamadas serão
+        permitidas nos próximos dois minutos após receber essa mensagem.<br>
+        <br>
+        Funciona para SMS regulares e SMS flash (SMS classe 0).<br>
+        <br>
+        Funciona sem que a triagem global de SMS esteja ativada.<br>
+        <br>
+        <priority><b>Prioridade: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">O caractere curinga `*` está sendo usado sem um ponto precedente, você quis dizer `.*`?</string>
+    <string name="import_as">Importar Como</string>
+</resources>

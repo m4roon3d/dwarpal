@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        متأسفانه، برنامه خراب شده است. <br>
+        <br>
+        لطفاً محتوای زیر را کپی کنید و این مشکل را در گیت‌هاب گزارش دهید،
+        قبل از گزارش‌دادن هر اطلاعات حساسی را حذف کنید.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>یکشنبه</item>
+        <item>دوشنبه</item>
+        <item>سه شنبه</item>
+        <item>چهارشنبه</item>
+        <item>پنجشنبه</item>
+        <item>جمعه</item>
+        <item>شنبه</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        آیا از حذف <error>همه</error> سوابق مطمئن هستید؟
+        ]]>
+    </string>
+    <string name="expiry">انقضا</string>
+    <string name="days">روز</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        در صورت فعال بودن، محتوای پیامک نیز در پایگاه داده ثبت و در این لیست نمایش داده می‌شود، در غیر این صورت در پایگاه داده ثبت نمی‌شود.
+        ]]>
+    </string>
+
+
+
+    <string name="language">زبان</string>
+    <string name="help_language">
+        <![CDATA[
+            ترجمه‌ها با استفاده از هوش مصنوعی تولید می‌شوند، اصلاحات خوش‌آمد است.
+        ]]>
+    </string>
+    <string name="repeated_call">تماس مکرر</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        اجازه دادن به تماس‌های تکراری. <br>
+        <br>
+        به طور پیش‌فرض، تماس دوم در بازه زمانی <highlight><b>5 دقیقه</b></highlight> مجاز خواهد بود. <br>
+        <br>
+        <b>گزینه‌ها:</b><br>
+        <br>
+        - <title><b>حداکثر فاصله</b></title> <br>
+        فقط تماس‌هایی که در این بازه زمانی باشند به عنوان تکرار در نظر گرفته می‌شوند. <br>
+        <br>
+        - <title><b>حداقل فاصله</b></title> <br>
+        اگر شماره‌ای زودتر از این زمان دوباره تماس بگیرد، نادیده گرفته می‌شود. بات‌های تماس اسپم معمولاً فوراً تماس می‌گیرند، در این صورت این مقدار را افزایش دهید. تنظیم حالت مسدودسازی روی \"بی‌صدا\" (Silence) نیز می‌تواند کمک کند، برای جزئیات راهنمای آن را بررسی کنید. <br>
+        <br>
+        - <title><b>تعداد تکرار</b></title> <br>
+        حداقل تعداد تکرارها. <br>
+        برای مثال: <br>
+        <sample>
+        وقتی روی 2 تنظیم شود، یک تماس باید دو بار تکرار شود. در مجموع، سه تماس لازم است: <br>
+         &ensp; - نادیده گرفتن <br>
+         &ensp; - نادیده گرفتن <br>
+         &ensp; - اجازه دادن <br>
+        </sample>
+        <br>
+        - <title><b>شامل پیامک‌ها</b></title> <br>
+        در صورت فعال بودن، دریافت پیامک از آن شماره نیز شمارش می‌شود. <br>
+        <br>
+        <priority><b>اولویت: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">حداکثر فاصله (دقیقه)</string>
+    <string name="min_interval_sec">حداقل فاصله (ثانیه)</string>
+    <string name="repeat_times">تعداد تکرار</string>
+    <string name="call_repeated_too_soon">تنها %s میلی‌ثانیه از آخرین تماس این شماره گذشته است، حداقل زمان مورد نیاز %s میلی‌ثانیه است، نادیده گرفته شود.</string>
+    <string name="about">درباره</string>
+    <string name="version">نسخه</string>
+    <string name="source_code">کد منبع</string>
+    <string name="dismiss">بستن</string>
+    <string name="warning_running_in_work_profile">
+        ممکن است این برنامه در پروفایل کاری به درستی کار نکند، لطفا آن را در پروفایل اصلی نصب کنید.
+    </string>
+    <string-array name="import_csv_type">
+        <item>وارد کردن .csv به عنوان یک قانون واحد</item>
+        <item>وارد کردن .csv به عنوان قوانین چندگانه</item>
+    </string-array>
+    <string name="open_settings">باز کردن تنظیمات</string>
+    <string name="remove_from_db">حذف از پایگاه داده</string>
+    <string name="copy_number">کپی شماره</string>
+    <string name="add_to_regex_rule">افزودن به قانون Regex</string>
+    <string name="edit_regex_rule">ویرایش قانون Regex</string>
+    <string name="add_to_db">افزودن به پایگاه داده</string>
+</resources>

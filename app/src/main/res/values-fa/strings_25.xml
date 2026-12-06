@@ -1,0 +1,117 @@
+<resources>
+    <string name="report_bug">گزارش</string>
+    <string name="generate_tag">تولید برچسب</string>
+    <string name="bot_preset_phoneblock"><no_translate>🇩🇪 🌐 PhoneBlock</no_translate></string>
+    <string name="help_bot_preset_phoneblock">
+    <![CDATA[
+        شماره‌های اسپم را از %s دانلود کنید و به پایگاه دادهٔ محلی وارد کنید. <br>
+        <br>
+        این جریان کار روزانه اجرا می‌شود؛ در اولین اجرا کل فهرست را دانلود می‌کند، سپس در اجراهای بعدی فقط به‌روزرسانی‌های افزایشی انجام می‌دهد.
+    ]]>
+    </string>
+    <string name="workflow_not_saved">گردش کار ذخیره نشده است، ابتدا آن را ذخیره کنید.</string>
+    <string name="default_value">مقدار پیش‌فرض</string>
+    <string name="save_tag">ذخیره برچسب</string>
+    <string name="help_save_tag">
+    <![CDATA[
+        مقدار یک برچسب را ذخیره کنید تا در اجراهای آیندهٔ گردش کار دوباره استفاده شود. <br>
+        <br>
+        این برچسب به گردش کار مرتبط است و هنگام حذف گردش کار به‌صورت خودکار حذف می‌شود. <br>
+        <br>
+        <b>مورد استفاده</b>: <br>
+        <sample>
+          &ensp; در سناریوهای شامل به‌روزرسانی‌های افزایشی، یک متغیر شبیه‌به‌اشاره‌گر باید ذخیره و در اجراهای متوالی دوباره استفاده شود.
+        </sample>
+    ]]>
+    </string>
+    <string name="load_tag">بارگذاری برچسب</string>
+    <string name="help_load_tag">
+    <![CDATA[
+        برچسبی که قبلاً ذخیره شده بود را بارگذاری کنید.
+    ]]>
+    </string>
+    <string name="tag_is_set_to">برچسب %s به %s تنظیم شد</string>
+    <string name="tag_is_saved_as">برچسب %s به عنوان %s ذخیره شد</string>
+    <string name="set_tag">تنظیم برچسب</string>
+    <string name="help_set_tag">
+    <![CDATA[
+        به‌صورت دستی مقدار برچسب را تنظیم کنید.
+    ]]>
+    </string>
+    <string name="tag_value">مقدار برچسب</string>
+    <string name="help_generate_tag">
+    <![CDATA[
+        محتوا را از مرحله قبلی استخراج کرده و در یک برچسب سفارشی برای استفاده مجدد در مراحل بعدی ذخیره کنید. <br>
+        <br>
+        <b>گزینه‌ها</b> <br>
+        <br>
+        <title><b>نوع تجزیه</b></title> <br>
+        مقدار برچسب را تجزیه می‌کند، از Regex و XPath پشتیبانی می‌کند. <br>
+        <br>
+        <title><b>نام برچسب</b></title> <br>
+        نام برچسبی که قرار است تولید شود. <br>
+        به عنوان مثال، اگر نام برچسب <highlight>my_token</highlight> باشد،
+         می‌توانید از <highlight>{my_token}</highlight> در جستجوهای HTTP بعدی استفاده کنید. <br>
+    ]]>
+    </string>
+    <string name="max"><short>حد</short></string>
+    <string name="exporting_database">
+    <![CDATA[
+        در حال استخراج %s شماره از پایگاه داده، این ممکن است حدود %s ثانیه طول بکشد.
+    ]]>
+    </string>
+    <string name="time_color">رنگ زمان</string>
+    <string name="help_time_color">
+    <![CDATA[
+        برچسب زمان را بر اساس تازگی رکوردها با رنگ‌های مختلف برجسته کنید. <br>
+        <br>
+        <b>مثال استفاده</b>: <br>
+        &ensp; <sample>تماس‌های امروز را در شب با بررسی تمام رکوردها که برچسب زمان آبی دارند، مرور کنید. </sample>
+    ]]>
+    </string>
+    <string name="help_time_color_values">
+    <![CDATA[
+        باید یا <title><no_translate>today</no_translate></title> باشد یا عددی به دنبال <b><no_translate>min</no_translate></b>
+        (مثلاً <title><no_translate>5min</no_translate></title>,
+        <title><no_translate>120min</no_translate></title>)
+    ]]>
+    </string>
+    <string name="invalid_value_see_tooltip">مقدار نامعتبر، برای راهنمایی نکته ابزار را ببینید</string>
+    <string name="faq"><short>پرسش</short></string>
+    <string name="faq_priority">
+    <![CDATA[
+        هر فیلتر دارای مقدار اولویت خود است، همان‌طور که از نام آن پیداست، ترتیب بررسی تماس را تعیین می‌کند. <br>
+        <br>
+        به‌صورت پیش‌فرض، <br>
+        <br>
+        - <highlight>قواعد فهرست سفید</highlight> دارای اولویت <priority>10</priority> <br>
+        &ensp; <sample>مثلاً مخاطبین، تماس‌های تکراری، برنامه‌های اخیر و غیره </sample><br>
+        <br>
+        - <error>قواعد فهرست سیاه</error> دارای اولویت <priority>0</priority> <br>
+        &ensp; <sample>مثلاً STIR، پایگاه‌داده و غیره </sample> <br>
+        <br>
+        هنگامی که هر دو فعال باشند، قواعد فهرست سفید بر قواعد فهرست سیاه ارجحیت دارند چون 10 > 0. <br>
+        <br>
+        برای قواعد regex، می‌توان اولویت را به هر عددی بین <priority>-2147483648</priority>
+          و <priority>2147483647</priority> تنظیم کرد. <br>
+        قواعد مختلف می‌توانند همان اولویت را داشته باشند تا زمانی که از نوع یکسان باشند، اما
+          <warn><b>هرگز همان اولویت را به هر دو قاعده فهرست سفید و فهرست سیاه اختصاص ندهید</b></warn>، این می‌تواند رفتارهای تصادفی ایجاد کند. <br>
+        <br>
+        ویژگی <title>حالت جلسه</title> به‌صورت پیش‌فرض دارای اولویت <priority>20</priority> است،
+          زیرا باید تمام تماس‌ها را در طول جلسه مسدود کند. <br>
+        و <priority>-1</priority> برای <title>پرس‌وجوی فوری</title>,
+          به این معنی که فقط پس از عبور تماس از تمام فیلترهای محلی بررسی می‌شود. <br>
+        <br>
+        <b>موارد استفاده</b> از سفارشی‌سازی اولویت: <br>
+        <br>
+        - <sample>همیشه یک شماره خاص را مسدود کنید، صرف‌نظر از اینکه تکرار شود</sample> <br>
+         &ensp; قاعده‌ای با اولویت > 10 تنظیم کنید تا <title>تماس تکراری</title> را نادیده بگیرد. <br>
+        <br>
+        - <sample>همیشه یک شماره را اجازه دهید</sample> <br>
+         &ensp; مقدار آن را > 20 تنظیم کنید تا <title>حالت جلسه</title> را نادیده بگیرد. <br>
+        <br>
+        - <sample>آزمون یک قاعده regex</sample> <br>
+         &ensp; مقدار آن را 999 تنظیم کنید تا تمام فیلترهای دیگر را نادیده بگیرد، بنابراین نیازی به غیرفعال‌سازی موقت هر یک به‌صورت جداگانه ندارید.
+    ]]>
+    </string>
+</resources>

@@ -1,0 +1,136 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        Limpando a base de datos de historial, eliminando rexistros anteriores á marca temporal: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        Limpando a base de datos de chamadas spam, eliminando %s rexistros anteriores á marca temporal: %s.
+    </string>
+    <string name="resolved_url">URL resolta: %s.</string>
+    <string name="time_cost">Custo de tempo: %s milisegundos.</string>
+    <string name="parsed_n_rules">Analizadas %s regras.</string>
+    <string name="adding_numbers_to_spam_db">Engadindo números á base de datos…</string>
+    <string name="added_n_numbers_to_spam_db">Engadidos %s números á base de datos.</string>
+    <string name="nothing_to_import">A lista de números está baleira, nada que importar.</string>
+    <string name="importing_n_numbers">Importando %s números.</string>
+    <string name="imported_n_rules">Importadas %s regras.</string>
+    <string name="create_rule_with_numbers">Creando regra con %s números.</string>
+    <string name="replace_rule_with_desc">Substituíndo a regra coa descrición: %s.</string>
+    <string name="rule_with_desc_not_found">Regra coa descrición %s non atopada.</string>
+    <string name="merging_rule_with_desc">Fusionando a regra coa descrición: %s.</string>
+    <string name="regex_count_after_merge">Contador regex antes: %s, despois: %s.</string>
+    <string name="replace_number_from_to">Substituíndo o número de %s a %s.</string>
+    <string name="find_rule_with_desc">Atopadas %s regras coa descrición %s.</string>
+    <string name="modify_n_rules">Modificando %s regras.</string>
+    <string name="fail_detect_cc">Fallou a detección do código de país.</string>
+    <string name="identified_as_spam">Identificado como número de teléfono spam, categoría: %s, comentario: %s.</string>
+    <string name="identified_as_valid">Identificado como número de teléfono válido, categoría: %s, comentario: %s.</string>
+    <string name="unidentified_number">Número non identificado.</string>
+    <string name="help_http_url">
+        <![CDATA[
+        Etiquetas soportadas:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="number_not_match_filter">O número %s non coincide co filtro %s, omitido.</string>
+    <string name="content_not_match_filter">O contido non coincide co filtro, omitido.</string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        Deseñado principalmente para a FRITZ!Box alemá, tamén funciona para números de teléfono doutros países.<br>
+        <br>
+        <b>Aspectos destacados</b>: <br>
+        - <highlight>Consultas por hash</highlight> en lugar do número de teléfono real, ofrecendo unha mellor privacidade. <br>
+        - Usa <highlight>detección baseada en rangos</highlight> cando non se atopa o número exacto, ignorando os dous últimos díxitos. <br>
+        <br>
+        Sitio web: <a href="%s">%s</a><br>
+        <br>
+        API: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">O límite de tempo de selección de chamadas é de 5 segundos, cun búfer de %s ms pola imprecisión das funcións de tempo, o límite de tempo total é realmente de %s ms. Os pasos previos custaron %s ms, non queda tempo suficiente, omitir.</string>
+    <string name="action_filter_query_result">Filtrar Spam</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        Xerar unha <translate>lista de números</translate> que conteña o número spam identificado no paso anterior, e listo para ser importado á base de datos.
+        ]]>
+    </string>
+    <string name="canceling_thread">Cancelando fío.</string>
+    <string name="auto_detect_cc_permission">Necesítase o permiso READ_PHONE_STATE para detectar o código de país.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>Desliza cara á esquerda</b></highlight> para eliminalo.<br>
+        <br>
+        A maioría dos elementos da IU tipo tarxeta nesta aplicación están asociados con xestos de deslizamento,
+        algúns dos cales tamén admiten <highlight><b>deslizar cara á dereita</b></highlight>, por exemplo, os rexistros do historial.
+        ]]>
+    </string>
+    <string name="bug_number">Se este é un número válido, por favor, nóteo en GitHub.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; O código de país.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; A parte doméstica.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; O número completo, incluíndo tanto o código de país como a parte doméstica, sen + ou 0s iniciais.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; O número orixinal que pode conter + ou 0s iniciais.<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; Os números dun só díxito encheranse cun cero inicial, por exemplo: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; convértese en <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; Estes valores non se encherán, por exemplo: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; convértese en <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; Estes pódense usar para simular unha programación de rotación, por exemplo: <br>
+        &emsp; <sample>Realizar copias de seguridade diarias e conservar só as sete máis recentes.</sample> <br>
+        <br>
+        <warn><b>Nota:</b></warn><br>
+         Estas etiquetas de tempo admiten operacións aritméticas sinxelas, como
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         e
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; O contido do SMS.<br>
+        ]]>
+    </string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; Escape o contido nos corchetes, usado para contido dentro de comiñas. <br>
+        ]]>
+    </string>
+</resources>

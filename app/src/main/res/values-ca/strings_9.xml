@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">Regla de contacte</string>
+    <string name="directory_abbrev">Dir.</string>
+    <string name="filename">Nom de fitxer</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">Dies de caducitat</string>
+    <string name="column_mapping">Assignació de columnes</string>
+
+    <string name="no_config_needed">No es necessita cap configuració</string>
+    <string name="optional">(opcional)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>Prova</b></highlight><br>
+        Aquestes accions s\'executaran immediatament, per comprovar si s\'han configurat correctament,
+        o potser només vols executar manualment aquest flux de treball.<br>
+        <br>
+        - <title><b>Nou</b></title><br>
+            Crea una nova acció, es poden encadenar diverses accions per completar una tasca complexa.<br>
+            Aquests punts verds o vermells entre elements indiquen si es poden encadenar o no.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        Configuració de la còpia de seguretat automàtica. <br>
+        <br>
+        Admet una programació de rotació, per exemple: <br>
+        &ensp; <sample>Només conserva les últimes set còpies de seguretat diàries. </sample>
+        ]]>
+    </string>
+    <string name="everyday">Cada dia</string>
+    <string name="daily">Diàriament</string>
+    <string name="weekly">Setmanalment</string>
+    <string name="periodically">Periòdicament</string>
+    <string name="workdays">Dies laborables</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        El format de la còpia de seguretat és json comprimit gzip. <br>
+        <br>
+        El xifratge utilitza AES-256-GCM amb una clau PBKDF2 (600.000 iteracions).
+        ]]>
+    </string>
+    <string name="mode">Mode</string>
+    <string-array name="regex_action_add_mode">
+        <item>Crea</item>
+        <item>Substitueix</item>
+        <item>Combina</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>Crea</b></title><br>
+        &ensp; Crea sempre una regla regex nova.<br>
+        <br>
+        - <title><b>Substitueix</b></title><br>
+        &ensp; Intentarà trobar una regla existent que tingui la mateixa <b>descripció</b>. <br>
+        &ensp;&ensp; - Si es troba, se sobreescriurà.<br>
+        &ensp;&ensp; - Si no es troba, es crearà una regla nova, igual que amb l\'opció <b>Crea</b>.<br>
+        <br>
+        - <title><b>Combina</b></title><br>
+        &ensp;- Si existeix una regla amb la mateixa descripció, els nous números s\'hi combinaran,<br>
+         els números duplicats se suprimiran automàticament.<br>
+        &ensp;- Si no existeix, es crearà una regla nova, igual que amb l\'opció <b>Crea</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        Cada regla segueix la lògica següent: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="action_enable_workflow">Activa el flux de treball</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        Activa o desactiva aquest flux de treball. Un cas d\'ús seria fer que un flux de treball periòdic es converteixi en puntual.
+        ]]>
+    </string>
+    <string name="action_enable_app">Activa l\'aplicació</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        Activa o desactiva l\'aplicació. Un cas d\'ús seria desactivar-la temporalment i tornar-la a activar automàticament al cap d\'unes hores.
+        ]]>
+    </string>
+
+</resources>

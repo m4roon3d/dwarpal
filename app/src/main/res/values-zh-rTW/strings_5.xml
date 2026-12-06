@@ -1,0 +1,94 @@
+<resources>
+    <string name="dialed_number"><short>已撥號碼</short></string>
+    <string name="find_apps">尋找應用程式</string>
+    <string name="confirm_delete_all_rule">確定要刪除所有規則嗎？</string>
+    <string name="notification">通知</string>
+    <string name="type">類型</string>
+
+    <plurals name="days">
+        <item quantity="other">%d 天</item>
+    </plurals>
+    <string name="min">分鐘</string>
+    <string name="within_minutes">指定分鐘內</string>
+    <string name="within_days">指定天數內</string>
+    <string name="phone_number">電話號碼</string>
+    <string name="phone_number_abbrev">號碼</string>
+    <string name="sms_content">簡訊內容</string>
+    <string name="regex_flags">正規表示式標記</string>
+    <string name="off_time"><short>放行時段</short></string>
+    <string name="schedule">排程</string>
+    <string name="workday">工作日</string>
+    <string name="weekend">週末</string>
+    <string name="entire_day">全天</string>
+    <string name="block_type">封鎖類型</string>
+    <string name="for_particular_number">指定號碼</string>
+    <string name="help_for_particular_number">啟用時，規則只在號碼和內容都符合時才會生效。</string>
+    <string name="help_hang_up_delay">掛斷來電前的延遲時間（秒）。</string>
+    <string name="help_dialed">
+        <![CDATA[
+        允許來自先前撥出號碼的來電。<br>
+        <br>
+        <b>選項：</b><br>
+        <br>
+        <h6><title>- 時間範圍</title></h6>
+        &ensp; - <minor>所有時間</minor> <br>
+        &emsp; 始終允許已撥號碼。<br>
+        &ensp; - <minor>指定天數內</minor> <br>
+        &emsp; X 天前的來電將被忽略。<br>
+        <br>
+        <h6><title>- 包含簡訊</title></h6>
+        啟用後，傳送簡訊至該號碼也視為已聯絡。<br>
+        <br>
+        <priority><b>優先級：10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        如果清單中的任何應用程式最近有被使用，任何電話都會通過。<br>
+        <br>
+        使用案例：<br>
+        <sample>
+          &ensp; 由於餐廳關閉，PizzaApp 訂單會觸發立即退款電話，如果此處啟用 PizzaApp，該電話將通過。 <br>
+        </sample>
+        <br>
+        預設設定 <highlight><b>5 分鐘</b></highlight> 表示只要任何應用程式在 5 分鐘內有被使用，所有電話都會通過，
+        由「<b>使用</b>」指的是以下任一情況：<highlight>啟動、停用、最小化或被終止</highlight>。<br>
+        <br>
+        僅適用於電話，不適用於簡訊。 <br>
+        <br>
+        <priority><b>優先等級：10</b></priority>
+        ]]>
+    </string>
+    <string-array name="block_type_list">
+        <item>拒絕</item>
+        <item>靜音</item>
+        <item>掛斷</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>拒絕</b></title>： <br>
+         與按下拒絕按鈕相同。它會完全靜音運作，鎖定螢幕不會亮起。<br>
+        <br>
+        - <title><b>靜音</b></title>： <br>
+        通話在您這邊被立即拒絕，但對撥打者來說仍在響鈴，給對方留下您不在的印象。<br>
+        <br>
+        這還可以幫助減少重複的騷擾電話。它延長了通話時間，降低了對方的效率，並可能讓他們放棄再次撥打您的電話。<br>
+        <br>
+        - <title><b>掛斷</b></title>： <br>
+        接聽並掛斷電話，以防止其轉到語音信箱。 <br>
+        <br>
+        當正在通話時收到垃圾電話，它將切換到「拒絕」
+         以避免掛斷正在進行的通話。 <br>
+        <br>
+        <warn>注意</warn> 鎖定螢幕可能會短暫亮起，
+        您也可能會聽到通話結束音（有些手機提供靜音此聲音的選項）。 <br>
+        <br>
+        - <b>延遲</b>： <br>
+        &emsp; 預設情況下，電話掛斷前有 1 秒的延遲，
+        旨在防止因快速斷線而導致電話意外轉到語音信箱。<br>
+        &emsp; 如果您想錄製通話，請安裝通話錄音應用程式並相應地增加延遲時間。
+        ]]>
+    </string>
+    <string name="time_range">時間範圍</string>
+    <string name="all_time">所有時間</string>
+</resources>

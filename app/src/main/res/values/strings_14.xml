@@ -1,0 +1,102 @@
+<resources>
+    <string name="report_number">Report Number</string>
+    <string name="report_number_require_call_log_permission">
+        To prevent misreporting of repeated calls or dialed-back numbers,
+        reporting numbers requires call log permission.
+    </string>
+    <string name="http_method">Method</string>
+    <string name="http_post_body">Post Body</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Tags supported:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Delay</string>
+    <string name="exclude_services">Exclude Services</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Some apps run extra foreground services, add the service names here to exclude them.<br>
+        <br>
+        To find a service name:<br>
+        &emsp; 1. Activate the service in that app.<br>
+        &emsp; 2. All activated service names will appear here.<br>
+        &emsp; 3. Tap a name to add it.<br>
+        <br>
+        You can add multiple names, separated by commas.
+        ]]>
+    </string>
+    <string name="running_services">Running Services</string>
+    <string name="valid_number">Valid Number</string>
+    <string name="valid_sms">Valid SMS</string>
+    <string name="fraud">Fraud</string>
+    <string name="promotional">Promotional</string>
+    <string name="survey">Survey</string>
+    <string name="reminder">Reminder</string>
+    <string name="action_category_config">Category Config</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+        Only the following categories are supported:<br>
+        <br>
+         - <highlight><b>{valid}</b></highlight><br>
+        &ensp; Report as a valid number, not spam.<br>
+        <br>
+         - <error><b>{fraud}</b></error><br>
+         - <error><b>{promotional}</b></error><br>
+         - <error><b>{survey}</b></error><br>
+         - <error><b>{reminder}</b></error><br>
+         - <error><b>{other}</b></error><br>
+        &ensp; The fallback spam type, used when none of the above categories apply.<br>
+        <br>
+        It generates the tag <title>{category}</title> which can be used in subsequent HTTP requests. <br>
+        <br>
+        For example, post body: <br>
+        <sample>
+        { <br>
+          &ensp; \"phone\": \"{number}\", <br>
+          &ensp; \"rating\": \"{category}\" <br>
+        }
+        </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        Category %s is not configured in action %s. Please configure it in API settings (if this API supports the category).
+    </string>
+    <string name="target_text">Target Text</string>
+    <string name="match_found">Match found</string>
+    <string name="match_not_found">Match not found</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        This is only for testing whether this regex matches a text, excluding other rules.<br>
+        To test against all rules, use the floating testing button in the bottom right corner instead.
+        ]]>
+    </string>
+    <string name="allow">Allow</string>
+    <string name="block">Block</string>
+    <string name="seconds_short">Sec</string>
+    <string name="within_seconds">Within Seconds</string>
+    <string name="sms_alert"><short>SMS Alert</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Some services text you first to inform you that a call is imminent, typically within a minute.<br>
+        <br>
+        For example, an SMS message like:<br>
+        &ensp; <sample>[some service] We are calling you to inform …, please feel free to answer.</sample><br>
+        <br>
+        A regex for such message would be: <br>
+        &ensp; <highlight><b><translate>.*please.*answer.*</translate></b></highlight> <br>
+        <br>
+        The default setting <highlight><b>120 Seconds</b></highlight> means all calls will be
+        allowed in the next two minutes after receiving such message.<br>
+        <br>
+        It works for both regular SMS and flash SMS(class 0 SMS).<br>
+        <br>
+        It works without the global SMS screening being enabled. <br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">Wildcard `*` is used without a preceding dot, do you mean `.*` ?</string>
+    <string name="import_as">Import As</string>
+</resources>

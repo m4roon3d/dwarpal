@@ -1,0 +1,100 @@
+<resources>
+    <string name="dialed_number"><short>חויג</short></string>
+    <string name="find_apps">מצא אפליקציות</string>
+
+    <string name="confirm_delete_all_rule">לאשר מחיקת כל הכללים?</string>
+
+    <string name="notification">התראה</string>
+    <string name="type">סוג</string>
+
+    <plurals name="days">
+        <item quantity="one">%d יום</item>
+        <item quantity="two">%d ימים</item>
+        <item quantity="few">%d ימים</item>
+        <item quantity="many">%d ימים</item>
+        <item quantity="other">%d ימים</item>
+    </plurals>
+    <string name="min">דק׳</string>
+    <string name="within_minutes">בתוך דקות</string>
+    <string name="within_days">בתוך ימים</string>
+    <string name="phone_number">מספר טלפון</string>
+    <string name="phone_number_abbrev">מספר</string>
+    <string name="sms_content">תוכן הודעת SMS</string>
+    <string name="regex_flags">דגלי Regex</string>
+    <string name="off_time"><short>כיבוי</short></string>
+    <string name="schedule">לוח זמנים</string>
+    <string name="workday">יום עבודה</string>
+    <string name="weekend">סוף שבוע</string>
+    <string name="entire_day">כל היום</string>
+    <string name="block_type">סוג חסימה</string>
+    <string name="for_particular_number">למספר מסוים</string>
+    <string name="help_for_particular_number">כשאפשרות זו מופעלת, הכלל חל רק כאשר גם המספר וגם התוכן תואמים.</string>
+    <string name="help_hang_up_delay">ההשהיה לפני ניתוק השיחה (בשניות).</string>
+    <string name="help_dialed">
+        <![CDATA[
+        אפשר שיחות ממספרי טלפון שצויינו בעבר.<br>
+        <br>
+        <b>אפשרויות:</b><br>
+        <br>
+        <h6><title>- טווח זמן</title></h6>
+        &ensp; - <minor>כל הזמן</minor> <br>
+        &emsp; אפשר תמיד מספרים שנצטטפו.<br>
+        &ensp; - <minor>בתוך ימים</minor> <br>
+        &emsp; שיחות שקרו לפני X ימים מתעלמים מהן.<br>
+        <br>
+        <h6><title>- כולל SMS</title></h6>
+        כשמופעל, שליחת הודעה למספר זה גם נחשבת.<br>
+        <br>
+        <priority><b>עדיפות: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        כל שיחה תעבור אם אפליקציה כלשהי ברשימה שומשה לאחרונה.<br>
+        <br>
+        מקרה שימוש:<br>
+        <sample>
+          &ensp; הזמנה ב-PizzaApp גורמת לשיחה מיידית של החזר עקב סגירת המסעדה, שיחה זו תעבור אם PizzaApp מופעלת כאן. <br>
+        </sample>
+        <br>
+        ההגדרה ברירת המחדל <highlight><b>5 דקות</b></highlight> משמעותה שכל השיחות יעברו אם אפליקציה כלשהי שומשה בתוך 5 דקות,
+        על ידי \"<b>שומשה</b>\" הכוונה היא לכל אחד מ: <highlight>הופעלה, נוטרלה, ממוזערת, או נסגרה</highlight>.<br>
+        <br>
+        חל על שיחות בלבד, לא על הודעות טקסט. <br>
+        <br>
+        <priority><b>עדיפות: 10</b></priority>
+        ]]>
+    </string>
+    <string-array name="block_type_list">
+        <item>דחייה</item>
+        <item>השתקה</item>
+        <item>ניתוק</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>דחייה</b></title>: <br>
+         זהה ללחיצה על כפתור הדחייה. זה עובד בשקט מוחלט, מסך הנעילה לא יידלק.<br>
+        <br>
+        - <title><b>השתקה</b></title>: <br>
+        השיחה נדחית באופן מיידי בצד שלך אך ממשיכה לצלצל עבור המתקשר, מה שנותן רושם שאינך זמין. <br>
+        <br>
+        זה יכול גם לעזור להפחית שיחות ספאם חוזרות. זה מאריך את משך השיחה, הופך אותן לפחות יעילות ועלול להרתיע את הספאמרים מלהתקשר אליך שוב.<br>
+        <br>
+        - <title><b>ניתוק</b></title>: <br>
+        ענה ונתק את השיחה כדי למנוע ממנה לעבור לתא קולי. <br>
+        <br>
+        כאשר שיחת הספאם מתקבלת במהלך שיחה פעילה, היא תעבור למצב \"דחייה\"
+         כדי למנוע ניתוק של השיחה הפעילה. <br>
+        <br>
+        <warn>הערה</warn> מסך הנעילה עשוי להידלק לזמן קצר,
+        ייתכן שתשמע גם צליל סיום שיחה (חלק מהטלפונים מציעים אפשרות להשתיק צליל זה). <br>
+        <br>
+        - ה<b>שהיה</b>: <br>
+        &emsp; כברירת מחדל, ישנה השהיה של שנייה אחת לפני ניתוק השיחה,
+        כדי למנוע משיחות לעבור בטעות לתא קולי עקב ניתוק מהיר.<br>
+        &emsp; אם ברצונך להקליט שיחות, התקן אפליקציית הקלטת שיחות והגדל את ההשהיה בהתאם.
+        ]]>
+    </string>
+    <string name="time_range">טווח זמן</string>
+    <string name="all_time">כל הזמן</string>
+</resources>

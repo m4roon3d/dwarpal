@@ -1,0 +1,99 @@
+<resources>
+    <string name="dialed_number"><short>رقم الاتصال</short></string>
+    <string name="find_apps">البحث عن تطبيقات</string>
+
+    <string name="confirm_delete_all_rule">تأكيد حذف جميع القواعد؟</string>
+
+    <string name="notification">إشعار</string>
+    <string name="type">النوع</string>
+
+    <plurals name="days">
+        <item quantity="one">%d يوم</item>
+        <item quantity="two">%d يومين</item>
+        <item quantity="few">%d أيام</item>
+        <item quantity="many">%d يومًا</item>
+        <item quantity="other">%d يوم</item>
+    </plurals>
+    <string name="min">دقيقة</string>
+    <string name="within_minutes">خلال دقائق</string>
+    <string name="within_days">خلال أيام</string>
+    <string name="phone_number">رقم الهاتف</string>
+    <string name="phone_number_abbrev">رقم</string>
+    <string name="sms_content">محتوى الرسالة النصية</string>
+    <string name="regex_flags">علامات Regex</string>
+    <string name="off_time"><short>وقت الإيقاف</short></string>
+    <string name="schedule">جدول</string>
+    <string name="workday">يوم عمل</string>
+    <string name="weekend">عطلة نهاية الأسبوع</string>
+    <string name="entire_day">كامل اليوم</string>
+    <string name="block_type">نوع الحظر</string>
+    <string name="for_particular_number">للرقم</string>
+    <string name="help_for_particular_number">عند التمكين، تنطبق القاعدة فقط عندما يتطابق كل من الرقم والمحتوى.</string>
+    <string name="help_hang_up_delay">التأخير قبل قطع المكالمة (بالثواني).</string>
+    <string name="help_dialed">
+        <![CDATA[
+        السماح بالمكالمات من الأرقام التي تم الاتصال بها مسبقًا.<br>
+        <br>
+        <b>الخيارات:</b><br>
+        <br>
+        <h6><title>- نطاق الوقت</title></h6>
+        &ensp; - <minor>طوال الوقت</minor> <br>
+        &emsp; السماح دائمًا بالأرقام التي تم الاتصال بها.<br>
+        &ensp; - <minor>ضمن أيام</minor> <br>
+        &emsp; يتم تجاهل المكالمات التي تمت قبل X أيام.<br>
+        <br>
+        <h6><title>- تضمين الرسائل القصيرة</title></h6>
+        عند التمكين، يُحتسب مراسلة هذا الرقم أيضًا.<br>
+        <br>
+        <priority><b>الأولوية: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        أي مكالمة ستمر إذا تم استخدام أي تطبيق في القائمة مؤخرًا.<br>
+        <br>
+        حالة الاستخدام:<br>
+        <sample>
+          &ensp; طلب من تطبيق PizzaApp يسبب مكالمة استرداد فورية بسبب إغلاق المطعم، هذه المكالمة ستمر إذا كان PizzaApp مفعلاً هنا. <br>
+        </sample>
+        <br>
+        الإعداد الافتراضي <highlight><b>5 دقائق</b></highlight> يعني أن جميع المكالمات ستمر إذا تم استخدام أي من التطبيقات خلال 5 دقائق، وبعبارة \"<b>استخدام</b>\" تعني أي من: <highlight>تفعيل، إلغاء تفعيل، تصغير، أو إغلاق</highlight>.<br>
+        <br>
+        ينطبق فقط على المكالمات، وليس على الرسائل النصية. <br>
+        <br>
+        <priority><b>الأولوية: 10</b></priority>
+        ]]>
+    </string>
+    <string-array name="block_type_list">
+        <item>رفض</item>
+        <item>صامت</item>
+        <item>إنهاء المكالمة</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>رفض</b></title>: <br>
+         نفس تأثير الضغط على زر الرفض. يعمل بصمت تام، ولن يتم تشغيل شاشة القفل.<br>
+        <br>
+        - <title><b>صامت</b></title>: <br>
+        يتم رفض المكالمة فوراً من جانبك ولكنها تستمر في الرنين للمتصل، مما يعطي انطباعاً بأنك غير متاح. <br>
+        <br>
+        يمكن أن يساعد هذا أيضاً في تقليل مكالمات السبام المتكررة. فهو يطيل مدة المكالمة، مما يجعلها أقل كفاءة وقد يثني المتطفلين عن الاتصال بك مرة أخرى.<br>
+        <br>
+        - <title><b>إنهاء المكالمة</b></title>: <br>
+        الرد على المكالمة وإنهائها لمنعها من الانتقال إلى البريد الصوتي. <br>
+        <br>
+        عندما يتم تلقي مكالمة إزعاج أثناء مكالمة جارية، فسيتم التبديل إلى \"رفض\"
+         لتجنب إنهاء المكالمة الجارية. <br>
+        <br>
+        <warn>ملاحظة</warn> قد يتم تشغيل شاشة القفل لفترة وجيزة،
+        قد تسمع أيضًا نغمة إنهاء المكالمة (توفر بعض الهواتف خيارًا لكتم هذا الصوت). <br>
+        <br>
+        - الـ <b>تأخير</b>: <br>
+        &emsp; افتراضيًا، يوجد تأخير لمدة ثانية واحدة قبل إنهاء المكالمة،
+        لمنع المكالمات من الانتقال عن طريق الخطأ إلى البريد الصوتي بسبب الانفصال السريع.<br>
+        &emsp; إذا كنت ترغب في تسجيل المكالمات، قم بتثبيت تطبيق تسجيل مكالمات وزد التأخير وفقًا لذلك.
+        ]]>
+    </string>
+    <string name="time_range">نطاق الوقت</string>
+    <string name="all_time">طوال الوقت</string>
+</resources>

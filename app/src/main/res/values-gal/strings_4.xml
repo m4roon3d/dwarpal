@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Cando está activado, todas as chamadas (mensaxes) serán permitidas durante este período de tempo. Normalmente non hai chamadas de spam pola noite. <br>
+        <br>
+        Se a hora de inicio é maior que a hora de fin, por exemplo, 20:00 -> 07:00, significa o período das 20:00 da noite ás 07:00 da mañá seguinte. <br>
+        <br>
+        <priority><b>Prioridade: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Estas bandeiras cambian o comportamento de coincidencia da expresión regular. <br>
+            <br>
+
+            <title><b>Número sen formato</b></title>: <br>
+            &ensp; Cando está activado, o número non se optimizará, o <highlight><b>+</b></highlight>
+            e os <highlight><b>ceros iniciais</b></highlight> permanecerán, útil para diferenciar números domésticos.<br>
+            <br>
+
+            <title><b>Ignorar Código de País</b></title>: <br>
+            &ensp; Cando está activado, o <error>+</error> inicial e o <error>código de país</error>
+             serán eliminados dun número internacional.<br>
+            <br>
+            Por exemplo, tanto <error>+33</error><highlight>12345</highlight> como
+            <error>+44</error><highlight>12345</highlight> converteranse en <highlight>12345</highlight>,
+            isto permite usar unha expresión regular máis sinxela `123.*` en lugar de `(33|44)*123.*` para coincidir con números internacionais.<br>
+            <br>
+
+            <title><b>Sensible ás Maiúsculas/Minúsculas</b></title>:<br>
+            &ensp; Por defecto, a coincidencia da expresión regular non distingue maiúsculas/minúsculas, unha <highlight><b>a</b></highlight>
+              coincidiría tanto con <highlight><b>a</b></highlight> coma con <highlight><b>A</b></highlight>. <br>
+            &ensp; Activa isto para que sexa sensible ás maiúsculas/minúsculas. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Número sen formato</item>
+        <item>Ignorar Código de País</item>
+        <item>Sensible ás Maiúsculas/Minúsculas</item>
+    </string-array>
+    <string name="disable_number_optimization">Esta optimización pode desactivarse usando a opción da regex \"Número Sen Formato\", toque a icona da bandeira á dereita para activala.</string>
+</resources>

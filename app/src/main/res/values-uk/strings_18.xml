@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">Автокопіювання</string>
+    <string name="help_auto_copy">Автоматично копіювати вміст до буфера обміну без необхідності натискати кнопку «Копіювати» у сповіщенні.</string>
+    <string name="calendar_event">Подія календаря</string>
+    <string name="event_title">Назва події</string>
+    <string name="rule_updated_temporarily">Правило регулярного виразу %s тимчасово змінено на: %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        Тимчасово змінюйте правила регулярних виразів на основі подій календаря, зміни застосовуються тимчасово без зміни конфігурації. <br>
+        <br>
+        Такий робочий процес буде автоматично спрацьовувати при вхідному дзвінку. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">Пре-фільтрація SMS</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        Це буде автоматично запускатися при вхідних SMS-повідомленнях до їх перевірки.<br>
+        <br>
+        Як це працює: <br>
+        - Якщо номер телефону SMS та вміст збігаються, робочий процес буде виконано.<br>
+        - Інакше робочий процес буде завершено.<br>
+        <br>
+        Приклад використання: <br>
+        <sample>
+        &ensp; Перемикати деякі правила після отримання SMS про чергування або про закінчення чергування. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">Пре-фільтрація SMS спрацювала: %s</string>
+    <string name="use_global_testing_instead">Використовуйте замість цього глобальне тестування.</string>
+    <string name="missing_permissions">Наступні дозволи були раніше надані, але наразі відсутні:</string>
+    <string name="grant_permissions">Надати дозволи</string>
+    <string name="perm_call_screening">Фільтрація дзвінків</string>
+    <string name="perm_contacts">Контакти</string>
+    <string name="perm_receive_sms">Отримання SMS</string>
+    <string name="perm_receive_mms">Отримання MMS</string>
+    <string name="perm_answer_calls">Відповідь на дзвінки</string>
+    <string name="perm_call_logs">Журнали дзвінків</string>
+    <string name="perm_phone_state">Стан телефону</string>
+    <string name="perm_read_sms">Читати SMS</string>
+    <string name="perm_read_calendar">Читати календар</string>
+    <string name="perm_notification_access">Доступ до сповіщень</string>
+    <string name="perm_usage_stats">Статистика використання</string>
+    <string name="perm_battery_unrestricted">Батарея без обмежень</string>
+    <string name="include_sms">Включити SMS</string>
+    <string name="minimal_duration">Мінімальна тривалість</string>
+    <string name="answered_number">Відповідений номер</string>
+    <string name="help_answered">
+        <![CDATA[
+        Дозволити дзвінки з номерів, на які раніше відповідали.<br>
+        <br>
+        <h6><warn>Увага</warn></h6>
+        %s<br>
+        <br>
+        <b>Параметри:</b><br>
+        <br>
+        <h6><title>- Протягом днів</title></h6>
+        Дзвінки, що відбулися раніше, ніж <highlight>%d днів</highlight>, ігноруються.<br>
+        <br>
+        <h6><title>- Мінімальна тривалість</title></h6>
+        Дзвінки тривалістю менше <highlight>%d секунд</highlight> ігноруються.<br>
+        <br>
+        <priority><b>Пріоритет: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">Не вмикайте цю функцію для людей похилого віку або тих, хто менш здатен ідентифікувати шахрайські дзвінки, оскільки це може наразити їх на повторні шахрайські дзвінки.</string>
+    <string name="acknowledged">Підтверджено</string>
+    <string name="warning">Попередження</string>
+    <string name="calendar_event_is_triggered">Подія календаря %s спрацювала.</string>
+    <string name="rule_updated">Правило регулярного виразу %s змінено на: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        Тимчасово змінюйте правила регулярних виразів на основі подій календаря. <br>
+        <br>
+        <b>Приклад використання</b>:<br>
+        &ensp; <sample>Працівник зі змінним графіком працює денну зміну два дні,
+          потім нічну зміну наступні два.<br>
+        &ensp; Деякі правила потрібно відключити або увімкнути під час різного робочого часу.</sample><br>
+        <br>
+        Це створить як правило регулярного виразу, так і робочий процес; правило буде увімкнено на ходу під час конкретної події календаря. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">Це має відповідати події календаря, яку можна створити у програмі Календар.</string>
+    <string name="working">Робота</string>
+</resources>

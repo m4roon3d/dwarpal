@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Kişiler</string>
+    <string name="non_contact">Rehberde Olmayan</string>
+    <string name="contact_name">Kişi Adı</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Kişi numaralarına izin ver. <br>
+        <br>
+        Hem aramalara hem de SMS mesajlarına uygulanır. <br>
+        <br>
+        <priority><b>Varsayılan Öncelik</b></priority>: <br>
+        &ensp; İzin: <priority><b>10</b></priority> <br>
+        &ensp; Engelle: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Doğrulanmamışı Dahil Et</string>
+    <string name="unverified">Doğrulanmamış</string>
+    <string name="valid">Geçerli Arama</string>
+    <string name="spoof">Sahte Arama</string>
+    <string name="help_stir">
+        <![CDATA[
+        STIR/SHAKEN doğrulamasını geçemeyen aramaları engelleyin, çünkü bunlar büyük olasılıkla sahte. <br>
+        <br>
+        Gerektirir <b>Android 11+</b> ve <b>operatör desteği</b>. <br>
+        <br>
+        <b>Seçenekler:</b> <br>
+        <br>
+        <title><b>Doğrulanmamışları Dahil Et</b></title> <br>
+        Ayrıca doğrulanmamış aramaları engelleyin; bu, aramanın doğrulanamadığı veya operatörünüzün ya da cihazınızın STIR doğrulamasını desteklemediği anlamına gelir. <br>
+        <br>
+        <b>Kullanım Durumu</b>: <br>
+        <sample>
+          &ensp; STIR doğrulamasını zorunlu kılan ülkelerde, doğrulanmamış numaralar büyük olasılıkla spam\'dir. <br>
+        </sample>
+        <br>
+        <priority><b>Varsayılan Öncelik: 0</b></priority> <br>
+        <br>
+        Önceliği özelleştirmek için bir <b>kullanım durumu</b>:<br>
+        <br>
+        1. Kişileri her zaman izin ver. <br>
+          &emsp; - Kişiler, öncelik <priority>12</priority> <br>
+        2. STIR\'i geçemeyen aramaları engelle, tekrarlansa bile. <br>
+          &emsp; - STIR, öncelik <priority>11</priority> <br>
+        3. Tekrarlanan aramalara izin ver. <br>
+          &emsp; - Tekrarlanan Arama, öncelik <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        .csv dosyasında gerekli alan <b>şekil</b> eksik, ayrıntılı açıklama için balon ipucunu kontrol edin.
+        ]]>
+    </string>
+</resources>

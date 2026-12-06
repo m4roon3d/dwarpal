@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">جهات الاتصال</string>
+    <string name="non_contact">جهات غير مسجلة</string>
+    <string name="contact_name">اسم جهة الاتصال</string>
+    <string name="help_contacts">
+        <![CDATA[
+        السماح بأرقام جهات الاتصال. <br>
+        <br>
+        ينطبق على كل من المكالمات ورسائل SMS. <br>
+        <br>
+        <priority><b>الأولوية الافتراضية</b></priority>: <br>
+        &ensp; السماح: <priority><b>10</b></priority> <br>
+        &ensp; الحظر: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">تضمين غير المتحقق منه</string>
+    <string name="unverified">غير مُتحقق منه</string>
+    <string name="valid">مكالمة صحيحة</string>
+    <string name="spoof">مكالمة احتيالية</string>
+    <string name="help_stir">
+        <![CDATA[
+        احظر المكالمات التي تفشل في توثيق STIR/SHAKEN لأنها على الأرجح مزيفة. <br>
+        <br>
+        يتطلب <b>Android 11+</b> و<b>دعم المشغل</b>. <br>
+        <br>
+        <b>الخيارات:</b> <br>
+        <br>
+        <title><b>تضمين غير موثوق</b></title> <br>
+        احظر أيضًا المكالمات غير الموثوقة، مما يعني أن المكالمة لا يمكن التحقق منها، أو أن المشغل أو جهازك لا يدعم توثيق STIR. <br>
+        <br>
+        <b>حالة الاستخدام</b>: <br>
+        <sample>
+          &ensp; في البلدان التي تفرض توثيق STIR، الأرقام غير الموثوقة غالبًا ما تكون مكالمات غير مرغوب فيها. <br>
+        </sample>
+        <br>
+        <priority><b>الأولوية الافتراضية: 0</b></priority> <br>
+        <br>
+        حالة استخدام لتخصيص الأولوية:<br>
+        <br>
+        1. السماح دائمًا بجهات الاتصال. <br>
+          &emsp; - جهات الاتصال، الأولوية <priority>12</priority> <br>
+        2. حظر المكالمات التي تفشل STIR، حتى لو تكررت. <br>
+          &emsp; - STIR، الأولوية <priority>11</priority> <br>
+        3. السماح بالمكالمات المتكررة. <br>
+          &emsp; - المكالمة المتكررة، الأولوية <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        الحقل المطلوب <b>pattern</b> مفقود في ملف .csv، تحقق من تلميح البالون للحصول على شرح مفصل.
+        ]]>
+    </string>
+</resources>

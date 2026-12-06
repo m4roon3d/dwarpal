@@ -1,0 +1,76 @@
+<resources>
+    <string name="emergency">Emergency</string>
+    <string name="emergency_situation">Emergency Situation</string>
+    <string name="help_emergency_situation">
+        <![CDATA[
+        After dialing an emergency number, allow all incoming calls for a period of time.<br>
+        <br>
+        <h5><title>- Duration</title></h5>
+        The default setting <highlight><b>120 Min</b></highlight> means all calls will be allowed
+        in the next 120 minutes after dialing an emergency number.<br>
+        <br>
+        <h5><title>- Additional Numbers</title></h5>
+        Dialing any number in this list will also trigger this feature.<br>
+        <br>
+        No need to explicitly add numbers like 911 here, because Android includes a built-in
+        emergency number list for each country (e.g., police, fire, ambulance).<br>
+        <br>
+        Separate numbers with commas, such as:<br>
+        &ensp; <sample>111, 222, 3333</sample><br>
+        <br>
+        <h5><title>- Reset</title></h5>
+        Press this button to reset this feature if it was triggered by mistake or during testing.<br>
+        <br>
+        <h5><title>- Test</title></h5>
+        Simulate an outgoing call to test if that number is an emergency number.<br>
+        <br>
+        <priority><b>Default Priority: Max</b></priority> <br>
+        <warn>Note</warn> <br>
+        If you want to always block calls that fail STIR attestation or match specific rules,
+          lower this priority and increase theirs accordingly.
+        ]]>
+    </string>
+    <string name="reset">Reset</string>
+    <string name="status">Status</string>
+    <string name="inactive">Inactive</string>
+    <string name="confirm_to_reset">Confirm to reset?</string>
+
+    <string name="additional_numbers">Additional Numbers</string>
+    <string name="call_to_number">To Number</string>
+    <string name="call_to">Call To</string>
+    <string name="push_alert">Push Alert</string>
+    <string name="help_push_alert">
+        <![CDATA[
+        After receiving specific notifications, allow all incoming calls for a set period.<br>
+        <br>
+        A typical use case:<br>
+        &ensp; When there is a notification like:<br>
+        &emsp; Title: <sample><translate>Order Update:</translate></sample><br>
+        &emsp; Body: <sample><translate>Your order has been taken by driver …</translate></sample><br>
+        &ensp; The driver may then call you to confirm details.<br>
+        <br>
+        <b>Permissions required:</b> <br>
+        1. Battery optimization (unrestricted or optimized)<br>
+        2. Notification Access<br>
+        <br>
+        Options:<br>
+        <br>
+        <h6><title>- App</title></h6>
+        It will only check notifications from this app.<br>
+        <br>
+        <h6><title>- Notification Content</title></h6>
+        This regex matches against <b>both the notification title and body</b>.<br>
+        An example for the above use case:<br>
+        &emsp; <highlight><translate>order update.*taken by driver.*</translate></highlight><br>
+        <br>
+        <h6><title>- Duration</title></h6>
+        Calls will be allowed during this period, specified in minutes.<br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+    <string name="notification_content">Notification Content</string>
+    <string name="app">App</string>
+    <string name="choose">Choose</string>
+    <string name="usage_statistics">Usage Statistics</string>
+</resources>

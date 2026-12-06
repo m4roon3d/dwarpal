@@ -1,0 +1,59 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        مطمئن شوید که <error><b>اعلان برنامه پیامک را خاموش کنید</b></error> در تنظیمات سیستم
+         تا از اعلان‌های دوگانه جلوگیری کنید. <br>
+        <br>
+        اگر برنامه پیامک مجوز اعلان را اجباری می‌کند، می‌توانید آن را اعطا شده نگه دارید
+         و در عوض، همه <b>کانال‌های اعلان</b> را خاموش کنید.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        برای پیامک، این برنامه اعلان‌های پیامک را مدیریت می‌کند، فقط آنها را فیلتر می‌کند، پیام‌های ناخواسته
+         همچنان در برنامه پیامک وجود خواهند داشت. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>نام تماس‌گیرنده</b></title>:<br>
+        &ensp; عبارت منظم با نام نمایشی تماس‌گیرنده (CNAP) مطابقت داده می‌شود. <br>
+        <br>
+        در گزارش تاریخچه تماس، نام تماس‌گیرنده در صورت وجود، پس از شماره تلفن در پرانتز ظاهر می‌شود، مانند: <br>
+        &ensp; <sample>12345 (نام نمایشی)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">نام تماس‌گیرنده</string>
+    <string name="caller_name_rule">قانون نام تماس‌گیرنده</string>
+    <string name="filter">فیلتر</string>
+    <string name="geolocation">موقعیت جغرافیایی</string>
+    <string name="geolocation_rule">قانون موقعیت جغرافیایی</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>موقعیت جغرافیایی</b></title>:<br>
+        &ensp; عبارت منظم با موقعیت جغرافیایی شماره مطابقت می‌کند. <br>
+        <br>
+        &ensp; این بر کتابخانهٔ گوگل <a href="https://github.com/google/libphonenumber">libphonenumber</a> وابسته است، پایگاه‌داده‌ای آفلاین که اطلاعات جغرافیایی شماره‌های تلفن را فراهم می‌کند. <br>
+        <br>
+        برای مثال: <br>
+        &ensp; شماره‌های مربوط به <no_translate><sample>San Francisco, CA</sample></no_translate> را با regex <no_translate><error>san fr.*</error></no_translate> مسدود کنید. <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">نمایش/مخفی</string>
+    <string name="allowed_records">رکوردهای مجاز</string>
+    <string name="blocked_records">رکوردهای مسدود شده</string>
+    <string name="non_local_number">شماره غیرمحلی</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        تماس‌های غیرمحلی را مسدود کنید. تماس‌های محلی در اینجا صراحتاً مجاز نیستند؛ قوانین دیگر آن‌ها را مدیریت می‌کنند یا به‌طور پیش‌فرض مجازند. <br>
+        <br>
+        <sample>Milan</sample> را با منطقهٔ واقعی خود جایگزین کنید. <br>
+        <br>
+        نحو <error>(?!Milan$).*</error> به معنای: <br>
+        &ensp; هر متنی که <error>Milan</error> نیست را مطابقت می‌دهد.
+        ]]>
+    </string>
+</resources>

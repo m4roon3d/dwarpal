@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">Pre-filtrat de trucades</string>
+    <string name="pre_call_screening_is_triggered">S\'ha activat el pre-filtrat de trucades: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Preprocessa el número entrant abans que sigui verificat per les regles, fent possible modificar les regles al moment.<br>
+        <br>
+        Aquest flux de treball s\'activarà automàticament amb una trucada entrant.<br>
+        <br>
+        Cas d\'ús: <br>
+        <sample>
+          &ensp; Eliminar caràcters addicionals del número de telèfon abans de la detecció,
+          ja que alguns operadors admeten números duals en una sola targeta SIM. <br>
+        </sample>
+        <br>
+        Una configuració típica:<br>
+        - Pre-filtrat de trucades <br>
+        - Modificar número
+        ]]>
+    </string>
+    <string name="action_modify_number">Modificar Número</string>
+    <string name="modify_number_template">El número entrant %s ha estat modificat a %s.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Modifica el número de trucada entrant abans que sigui comprovat per les regles.<br>
+        <br>
+        <title><b>Un cas d\'ús</b>:</title><br>
+        &ensp; Alguns operadors de xarxa mòbil admeten números duals per a la mateixa targeta SIM, afegint dígits inicials addicionals al número secundari.<br>
+        &ensp;   Per exemple: 3312345679 pot convertir-se en <sample>123</sample>3312345679. <br>
+        &ensp; El <sample>123</sample> inicial s\'ha d\'eliminar abans de ser comprovat. <br>
+        <br>
+        <title><b>Una configuració típica:</b></title> <br>
+        - <b>Abans del filtrat de trucades</b> <br>
+        - <b>Substituir Número</b> <br>
+        &emsp; de: <sample>^123</sample> <br>
+        &emsp; a: <sample>deixar buit</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">Blocat</string>
+    <string name="allowed">Permès</string>
+    <string name="help_notification">
+        <![CDATA[
+        Els canals de notificació integrats: <br>
+        <br>
+        <title><b>Cap</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; Cap notificació. <br>
+        <br>
+        <title><b>Baixa</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Apareix a la barra d\'estat i a la cortina de notificacions. <br>
+        <br>
+        <title><b>Mitjana</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Apareix a la barra d\'estat i a la cortina de notificacions amb un so. <br>
+        <br>
+        <title><b>Alta</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Apareix a la barra d\'estat, a la cortina de notificacions i com a finestra emergent amb un so. <br>
+        <br>
+        <title><b>Alta (silenciada)</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; És similar a <b>Alta</b> però silencia el so. <br>
+        &ensp; És ideal per a <highlight><b>Xat SMS</b></highlight> actiu on els sons continus podrien ser molestos. <br>
+          Es considera <highlight><b>Xat SMS</b></highlight> actiu quan la pantalla està desbloquejada i l\'aplicació d\'SMS està oberta en primer pla. <br>
+        ]]>
+    </string>
+    <string name="none">Cap</string>
+    <string name="low">Baixa</string>
+    <string name="high">Alta</string>
+    <string name="sms_chat">Xat SMS</string>
+    <string name="call_channel">Canal de trucades</string>
+    <string name="sms_channel">Canal de SMS</string>
+    <string name="channel_id">ID de canal</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        Aquest ID apareixerà a la configuració del sistema com a canal de notificació. <br>
+        <br>
+        Un cop creat, l\'ID no es pot editar.
+        ]]>
+    </string>
+    <string name="channel_importance">Importància</string>
+    <string name="channel_group">Grup de canals</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        Quan es deixa buit, les notificacions s\'agrupen automàticament en tres categories:<br>
+        <br>
+        - Trucada spam <br>
+        - SMS spam <br>
+        - SMS vàlids <br>
+        <br>
+        Si s\'especifica un grup, s\'agruparan per separat.
+        ]]>
+    </string>
+    <string name="mute">Silenciar</string>
+    <string name="sound">So</string>
+    <string name="help_sound">
+        <![CDATA[
+        El so només es pot establir en crear un canal nou;
+         un cop creat, només es pot modificar a la configuració del sistema. <br>
+        <br>
+        <b>So personalitzat</b><br>
+        Alguns telèfons permeten la importació directa de tons de trucada personalitzats mitjançant l\'aplicació.
+        Per a altres, importa a través de la configuració del sistema i després selecciona\'l a l\'aplicació. <br>
+        ]]>
+    </string>
+    <string name="default_">Predeterminat</string>
+    <string name="select_notification_sound">Selecciona el so de notificació</string>
+    <string name="unknown">Desconegut</string>
+    <string name="icon_color">Color de la icona</string>
+    <string name="confirm_to_delete">Confirma per esborrar?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Crea un canal de notificació nou. <br>
+        <br>
+        <highlight><b>Fes una pulsació llarga</b></highlight> sobre un canal de notificació en aquesta llista desplegable per editar-lo.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        Aquest canal és utilitzat actualment per les següents regles. <br>
+        <br>
+        %s<br>
+        <br>
+        Assegura\'t d\'actualitzar-les després d\'eliminar aquest canal. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        El canal de notificació es silenciarà per força, fins i tot si està configurat com a alta importància.
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">Color del LED</string>
+    <string name="help_led_color">
+        <![CDATA[
+        El color de la llum només es pot establir en crear un canal nou;
+         un cop creat, només es pot modificar a la configuració del sistema. <br>
+        ]]>
+    </string>
+    <string name="icon">Icona</string>
+    <string name="automatic">Automàtic</string>
+    <string name="medium">Mitjana</string>
+    <string name="high_muted">Alta (silenciada)</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        La importància només es pot establir en crear un canal nou;
+         un cop creat, només es pot modificar a la configuració del sistema. <br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">Toca el text ARGB per editar-lo manualment.</string>
+</resources>

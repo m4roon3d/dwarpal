@@ -1,0 +1,102 @@
+<resources>
+    <string name="report_number">Laporkan Nomor</string>
+    <string name="report_number_require_call_log_permission">
+        Untuk mencegah kesalahan pelaporan dari panggilan berulang atau nomor yang dihubungi kembali,
+        pelaporan nomor memerlukan izin log panggilan.
+    </string>
+    <string name="http_method">Metode</string>
+    <string name="http_post_body">Post Body</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Tag yang didukung:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Penundaan</string>
+    <string name="exclude_services">Kecualikan Layanan</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Beberapa aplikasi menjalankan layanan latar depan tambahan, tambahkan nama layanan di sini untuk mengecualikannya.<br>
+        <br>
+        Untuk menemukan nama layanan:<br>
+        &emsp; 1. Mengaktifkan layanan di aplikasi tersebut.<br>
+        &emsp; 2. Semua nama layanan yang diaktifkan akan muncul di sini.<br>
+        &emsp; 3. Ketuk nama untuk menambahkannya.<br>
+        <br>
+        Anda dapat menambahkan beberapa nama, dipisahkan dengan koma.
+        ]]>
+    </string>
+    <string name="running_services">Layanan yang Berjalan</string>
+    <string name="valid_number">Nomor Sah</string>
+    <string name="valid_sms">Pesan Teks Sah</string>
+    <string name="fraud">Penipuan</string>
+    <string name="promotional">Promosi</string>
+    <string name="survey">Survei</string>
+    <string name="reminder">Pengingat</string>
+    <string name="action_category_config">Konfigurasi Kategori</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                Hanya kategori berikut yang didukung:<br>
+                <br>
+                 - <highlight><b>{sah}</b></highlight><br>
+                &ensp; Laporkan sebagai nomor telepon yang valid, bukan panggilan spam.<br>
+                <br>
+                 - <error><b>{penipuan}</b></error><br>
+                 - <error><b>{promosi}</b></error><br>
+                 - <error><b>{survei}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{lainnya}</b></error><br>
+                &ensp; Jenis panggilan spam cadangan, digunakan ketika tidak ada kategori di atas yang berlaku.<br>
+                <br>
+                Ini menghasilkan tag <title>{category}</title> yang dapat digunakan dalam permintaan HTTP berikutnya. <br>
+                <br>
+                Misalnya, isi permintaan POST: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        Kategori %s tidak dikonfigurasi dalam tindakan %s, silakan konfigurasikan dalam konfigurasi API (jika API mendukung kategori ini).
+    </string>
+    <string name="target_text">Teks Target</string>
+    <string name="match_found">Kecocokan ditemukan</string>
+    <string name="match_not_found">Kecocokan tidak ditemukan</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        Ini hanya untuk menguji apakah regex ini cocok dengan teks, tidak termasuk aturan lain.<br>
+        Untuk menguji semua aturan, gunakan tombol pengujian mengambang di sudut kanan bawah sebagai gantinya.
+        ]]>
+    </string>
+    <string name="allow">Izinkan</string>
+    <string name="block">Blokir</string>
+    <string name="seconds_short">Dtk</string>
+    <string name="within_seconds">Dalam hitungan detik</string>
+    <string name="sms_alert"><short>Prt. SMS</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Beberapa layanan akan mengirim SMS terlebih dahulu untuk memberi tahu Anda bahwa panggilan akan segera datang, biasanya dalam waktu satu menit.<br>
+        <br>
+        Misalnya, pesan SMS seperti:<br>
+        &ensp; <sample>[beberapa layanan] Kami menghubungi Anda untuk menginformasikan ...,  mohon menjawab.</sample><br>
+        <br>
+        Regex untuk pesan tersebut adalah: <br>
+        &ensp; <highlight><b><translate>.*mohon.*menjawab.*</translate></b></highlight> <br>
+        <br>
+        Pengaturan default <highlight><b>120 Detik</b></highlight> berarti semua panggilan akan
+        diizinkan dalam dua menit berikutnya setelah menerima pesan tersebut.<br>
+        <br>
+        Dapat digunakan untuk SMS biasa dan SMS kilat (SMS kelas 0).<br>
+        <br>
+        Ini berfungsi tanpa perlu mengaktifkan penyaringan SMS global.<br>
+        <br>
+        <priority><b>Prioritas: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">Wildcard `*` digunakan tanpa titik yang mendahului titik sebelumnya, Apakah maksud Anda `.*` ?</string>
+    <string name="import_as">Impor Sebagai</string>
+</resources>

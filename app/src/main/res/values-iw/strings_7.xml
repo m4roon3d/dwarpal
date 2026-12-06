@@ -1,0 +1,49 @@
+<resources>
+    <string name="start_time">שעת התחלה</string>
+    <string name="end_time">שעת סיום</string>
+    <string name="regex_mode">מצב Regex</string>
+    <string name="contact_group">קבוצת אנשי קשר</string>
+    <string name="text_too_long">הטקסט חורג מ-%s תווים, העריכה מושבתת מסיבות ביצועים. כדי להגדיל את הגבול:</string>
+    <string name="increase_text_limit">לחיצה ארוכה על כלל -> הגדרות -> גבול תיבת טקסט</string>
+    <string name="system"><short>מערכת</short></string>
+    <string name="theme">ערכת נושא</string>
+    <string-array name="rule_dropdown_menu">
+        <item>ייצוא</item>
+        <item>חפש כלל</item>
+        <item>שכפל כלל</item>
+        <item>מחק כלל</item>
+        <item>מחק כללים כפולים</item>
+        <item>מחק את כל הכללים (%d)</item>
+    </string-array>
+    <string name="confirm_delete_duplicated_rule">אשר מחיקת %d כללים כפולים?</string>
+    <string name="duration">משך זמן</string>
+    <string name="help_recent_apps_individual_duration">
+        <![CDATA[
+        משך זמן פרטני לכל אפליקציה, כשריק, יחזור למשך הזמן הגלובלי.
+        ]]>
+    </string>
+    <string name="help_regex_mode_phone_number">
+        <![CDATA[
+        <title><b>מספר טלפון</b></title>:<br>
+        &ensp; מצב ברירת המחדל, הביטוי הרגולרי יתאים למספר הטלפון.<br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact">
+        <![CDATA[
+        <title><b>אנשי קשר</b></title>:<br>
+        &ensp; הביטוי הרגולרי יתאים לשם איש הקשר המשויך למספר הנכנס.<br>
+        &ensp;  - מקרה שימוש:<br>
+        &emsp; <sample>חסום את כל מי שאינו איש קשר בסוף השבוע באמצעות הביטוי הרגולרי `.*`.</sample><br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact_group">
+        <![CDATA[
+        <title><b>קבוצת אנשי קשר</b></title>:<br>
+        &ensp; הביטוי הרגולרי יתאים לשם קבוצת אנשי הקשר המשויכת למספר הנכנס,
+                 וישפיע על כל אנשי הקשר בקבוצה זו, כך שאינך צריך להוסיף אותם בנפרד,
+                 ואין צורך לעדכן אותו גם כאשר יש שינויים בכוח אדם.<br>
+        &ensp;  - מקרה שימוש:<br>
+        &emsp; <sample>חסום את כל העמיתים לעבודה בסוף השבוע על ידי חסימת קבוצת אנשי הקשר \"עבודה\".</sample> <br>
+        ]]>
+    </string>
+</resources>

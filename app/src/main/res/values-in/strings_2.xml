@@ -1,0 +1,55 @@
+<resources>
+    <string name="contact">Kontak</string>
+    <string name="non_contact">Non Kontak</string>
+    <string name="contact_name">Nama Kontak</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Izinkan nomor kontak. <br>
+        <br>
+        Berlaku untuk panggilan dan pesan SMS. <br>
+        <br>
+        <priority><b>Prioritas Default</b></priority>: <br>
+        &ensp; Izinkan: <priority><b>10</b></priority> <br>
+        &ensp; Blokir: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Sertakan Belum Terverifikasi</string>
+    <string name="unverified">Tidak diverifikasi</string>
+    <string name="valid">Panggilan yang sah</string>
+    <string name="spoof">Panggilan palsu</string>
+    <string name="help_stir">
+        <![CDATA[
+        Blokir panggilan yang gagal attestasi STIR/SHAKEN karena sangat mungkin dipalsukan. <br>
+        <br>
+        Memerlukan <b>Android 11+</b> dan <b>dukungan operator</b>. <br>
+        <br>
+        <b>Opsi:</b> <br>
+        <br>
+        <title><b>Termasuk Tidak Terverifikasi</b></title> <br>
+        Juga blokir panggilan tidak terverifikasi, yang berarti panggilan tidak dapat divalidasi, atau,
+          operator atau perangkat Anda tidak mendukung attestasi STIR. <br>
+        <br>
+        <b>Kasus penggunaan</b>: <br>
+        <sample>
+          &ensp; Untuk negara yang menerapkan attestasi STIR, nomor tidak terverifikasi kemungkinan merupakan spam. <br>
+        </sample>
+        <br>
+        <priority><b>Prioritas Default: 0</b></priority> <br>
+        <br>
+        <b>Kasus penggunaan</b> untuk menyesuaikan prioritas:<br>
+        <br>
+        1. Selalu izinkan kontak. <br>
+          &emsp; - Kontak, prioritas <priority>12</priority> <br>
+        2. Blokir panggilan yang gagal STIR, bahkan jika mereka berulang. <br>
+          &emsp; - STIR, prioritas <priority>11</priority> <br>
+        3. Izinkan panggilan yang berulang. <br>
+          &emsp; - Panggilan Berulang, prioritas <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Kolom yang harus diisi tidak ada <b>pattern</b> di dalam berkas .csv, periksa keterangan alat pada balon untuk penjelasan rinci.
+        ]]>
+    </string>
+</resources>

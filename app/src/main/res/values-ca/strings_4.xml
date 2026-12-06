@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Quan està activat, totes les trucades (missatges) es permetran durant aquest període de temps. Normalment no hi ha trucades de correu brossa a la nit. <br>
+        <br>
+        Si l\'hora d\'inici és posterior a l\'hora de finalització, per exemple, 20:00 -> 07:00, significa el període des de les 20:00 del vespre fins a les 07:00 del matí següent. <br>
+        <br>
+        <priority><b>Prioritat: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Aquestes banderes canvien el comportament de coincidència de l\'expressió regular. <br>
+            <br>
+
+            <title><b>Número en brut</b></title>: <br>
+            &ensp; Quan estigui activat, el número no s\'optimitzarà, la <highlight><b>+</b></highlight>
+            i els <highlight><b>zeros inicials</b></highlight> romandran, útil per diferenciar números nacionals.<br>
+            <br>
+
+            <title><b>Ignora el codi de país</b></title>: <br>
+            &ensp; Quan estigui activat, el <error>+</error> inicial i el <error>codi de país</error>
+             s\'eliminaran d\'un número internacional.<br>
+            <br>
+            Per exemple, tant <error>+33</error><highlight>12345</highlight> com
+            <error>+44</error><highlight>12345</highlight> es convertiran en <highlight>12345</highlight>,
+            això et permet utilitzar una expressió regular més senzilla `123.*` en lloc de `(33|44)*123.*` per fer coincidir números internacionals.<br>
+            <br>
+
+            <title><b>Sensible a majúscules i minúscules</b></title>:<br>
+            &ensp; Per defecte, la coincidència de l\'expressió regular no distingeix majúscules i minúscules, <highlight><b>a</b></highlight>
+              coincidiria tant amb <highlight><b>a</b></highlight> com amb <highlight><b>A</b></highlight>. <br>
+            &ensp; Habilita-ho per fer-ho sensible a majúscules i minúscules. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Número en brut</item>
+        <item>Ignora el codi de país</item>
+        <item>Sensible a majúscules i minúscules</item>
+    </string-array>
+    <string name="disable_number_optimization">Aquesta optimització es pot desactivar utilitzant la bandera d\'expressió regular \"Número sense processar\", toca la icona de la bandera a la dreta per activar-la.</string>
+</resources>

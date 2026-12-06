@@ -1,0 +1,182 @@
+<resources>
+    <string name="auto_report">گزارش خودکار</string>
+    <string name="manual_report">گزارش دستی</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    اگر شماره به دلایل زیر مسدود شود، به صورت خودکار گزارش شود: <br>
+    <br>
+    &ensp; - <error>شماره‌های ناشناس</error>  <br>
+    &ensp; - <error>تأییدیه STIR/SHAKEN</error> <br>
+    &ensp; - <error>عبارت باقاعده شماره تلفن</error> <br>
+    <br>
+    این بر گزارش‌دهی دستی تأثیری ندارد.
+    ]]>
+    </string>
+    <string name="action_parse_csv">تجزیه CSV</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        بایت‌های داده CSV را به لیستی از شماره‌ها تجزیه کنید. <br>
+        <br>
+        ستون حاوی شماره‌ها <b>باید</b> <title><b><no_translate>pattern</no_translate></b></title> نام‌گذاری شود. <br>
+        <br>
+        برای فایل‌های CSV شخص ثالث با نام‌های سربرگ متفاوت، آنها را با استفاده از <b>نگاشت ستون</b> به
+        <title><b><no_translate>pattern</no_translate></b></title> نگاشت کنید. <br>
+        <br>
+        برای مثال: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>توجه</b></warn> <br>
+        برای تجزیه فایل‌های متنی ساده بدون سربرگ ستون، به جای آن از <b>استخراج عبارت باقاعده</b> استفاده کنید.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        بایت‌های داده XML را با استفاده از <title>xpath</title> تجزیه کرده و لیستی از شماره‌ها تولید کنید.
+        ]]>
+    </string>
+    <string name="action_parse_xml">تجزیه XML</string>
+    <string name="action_regex_extract">استخراج عبارت باقاعده</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        یک الگوی عبارت باقاعده را در متن جستجو کنید، تمام رخدادها را بیابید و لیستی از شماره‌ها تولید کنید. <br>
+        <br>
+        این قابلیت همچنین می‌تواند برای تجزیه فایل‌های متنی ساده با یک شماره در هر خط استفاده شود. <br>
+        <br>
+        برای مثال، تجزیه متن: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        با عبارت باقاعده: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        یک درخواست HTTP ارسال کنید و پاسخ را به صورت بایت‌های داده دریافت کنید.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        تنظیمات فعلی را به صورت بایت‌های داده صادر کنید.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        تنظیمات را از بایت‌های داده اعمال کنید.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        بایت‌های داده را از یک فایل بخوانید.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        بایت‌های داده را در یک فایل بنویسید.
+        ]]>
+    </string>
+    <string name="action_find_rules">یافتن قوانین</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        یک یا چند قانون عبارت منظم را پیدا می‌کند که با یک توضیح خاص مطابقت دارند.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        ویژگی‌های یک یا چند قانون را اصلاح می‌کند. <br>
+        <br>
+        بسته به نوع راه‌انداز گردش کار، قوانین می‌توانند به طور دائمی یا موقت اصلاح شوند. <br>
+        <br>
+        ویژگی‌های قابل اصلاح: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; عبارت باقاعده <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; توضیحات <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; اولویت <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: مسدود کردن، <no_translate>false</no_translate>: اجازه دادن <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; اعمال به: <br>
+        &ensp; 1: تماس، 2: پیامک، 3: هر دو، 0: غیرفعال <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; رشته شناسه کانال اعلان<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: رد کردن، 1: بی‌صدا کردن، 2: قطع کردن <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… یا <no_translate>null</no_translate> برای هر سیم کارت.
+        ]]>
+    </string>
+    <string name="action_modify_rules">تغییر قوانین</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        لیستی از شماره‌ها را به پایگاه داده اسپم اضافه کنید.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        یک قانون عبارت باقاعده جدید ایجاد کنید. <br>
+        <br>
+        برای مثال: <br>
+        <sample>
+        &ensp; پس از تجزیه CSV، همه شماره‌ها را در یک قانون عبارت باقاعده واحد ترکیب کنید.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        چند قانون عبارت باقاعده ایجاد کنید. <br>
+        <br>
+        برای مثال: <br>
+        &ensp; برای هر خط در فایل CSV یک قانون عبارت باقاعده جداگانه ایجاد کنید.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        الگوهای عددی را از منابع شخص ثالث به فرمت عبارت باقاعده نرمال‌سازی کنید. <br>
+        <br>
+        برای مثال، برای نگاشت <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        به <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        دو عمل <b>جایگزینی شماره</b> اضافه کنید: <br>
+        &ensp; - جایگزینی `<error>(\\+)</error>` با ``<br>
+        &ensp; - جایگزینی `<error>(#)</error>` با `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">جایگزینی شماره</string>
+    <string name="action_import_as_regex_rule">وارد کردن به‌عنوان یک قانون Regex</string>
+    <string name="action_import_as_multiple_regex_rules">وارد کردن به‌عنوان چند قانون Regex</string>
+    <string name="duration_in_minutes">مدت زمان (دقیقه)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        برای اجرای دستی این گردش کار، روی دکمه <highlight>تست</highlight> ضربه بزنید.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        اجرای وظایف را بر اساس برنامه‌های زمانی خودکار کنید. <br>
+        <br>
+        موارد استفاده: <br>
+        &ensp; - <sample>هر روز شماره‌های اسپم را از ثبت‌نام FTC-DNC دانلود کنید.</sample> <br>
+        <br>
+        &ensp; - <sample>هر روز به صورت خودکار پشتیبان‌گیری کنید و فقط ۷ پشتیبان آخر را نگه دارید.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">راه انداز</string>
+    <string name="delay_in_seconds">تأخیر (ثانیه)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        این ویژگی به طور موقت آهنگ زنگ پیش‌فرض سیستم را قبل از شروع زنگ زدن تغییر می‌دهد و
+         سپس پس از <highlight>%d ثانیه</highlight> آن را بازمی‌گرداند، زمانی که انتظار می‌رود زنگ زدن شروع شده باشد. <br>
+        <br>
+        برخی از تلفن‌ها ویژگی‌هایی مانند <b>اول لرزش، سپس زنگ زدن</b> را ارائه می‌دهند که ممکن است زنگ زدن را مثلاً 6 ثانیه به تأخیر بیندازد.
+         در این صورت، این تأخیر را بر این اساس افزایش دهید.
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,73 @@
+<resources>
+    <string name="emergency">Acil Durum</string>
+    <string name="emergency_situation">Acil Durum</string>
+    <string name="help_emergency_situation">
+        <![CDATA[
+        Acil bir numara çevirdikten sonra, belirli bir süre boyunca tüm gelen çağrılara izin verin.<br>
+        <br>
+        <h5><title>- Süre</title></h5>
+        Varsayılan ayar <highlight><b>120 Dakika</b></highlight>, acil bir numara çevirdikten sonraki 120 dakika içinde tüm çağrılara izin verileceği anlamına gelir.<br>
+        <br>
+        <h5><title>- Ek Numaralar</title></h5>
+        Bu listedeki herhangi bir numarayı çevirmek de bu özelliği tetikleyecektir.<br>
+        <br>
+        Buraya 911 gibi numaraları açıkça eklemeye gerek yoktur, çünkü Android her ülke için yerleşik bir acil durum numarası listesi içerir (örneğin: polis, itfaiye, ambulans).<br>
+        <br>
+        Numaraları virgüllerle ayırın, örneğin:<br>
+        &ensp; <sample>111, 222, 3333</sample><br>
+        <br>
+        <h5><title>- Sıfırla</title></h5>
+        Yanlışlıkla veya test sırasında tetiklenmişse, bu özelliği sıfırlamak için bu düğmeye basın.<br>
+        <br>
+        <h5><title>- Test</title></h5>
+        Bu numaranın acil durum numarası olup olmadığını test etmek için giden bir aramayı simüle edin.<br>
+        <br>
+        <priority><b>Varsayılan Öncelik: Maks</b></priority> <br>
+        <warn>Not</warn> <br>
+        STIR doğrulamasını geçemeyen veya belirli kurallarla eşleşen çağrıları her zaman engellemek istiyorsanız, bu önceliği düşürün ve onlarınkini buna göre yükseltin.
+        ]]>
+    </string>
+    <string name="reset">Sıfırla</string>
+    <string name="status">Durum</string>
+    <string name="inactive">Etkin Değil</string>
+    <string name="confirm_to_reset">Sıfırlamayı onayla?</string>
+
+    <string name="additional_numbers">Ek Numaralar</string>
+    <string name="call_to_number">Numaraya Çağrı</string>
+    <string name="call_to">Ara</string>
+    <string name="push_alert">Bildirim Uyarısı</string>
+    <string name="help_push_alert">
+        <![CDATA[
+        Belirli bildirimleri aldıktan sonra, belirli bir süre boyunca tüm gelen çağrılara izin verin.<br>
+        <br>
+        Tipik bir kullanım senaryosu:<br>
+        &ensp; Şuna benzer bir bildirim olduğunda:<br>
+        &emsp; Başlık: <sample>Sipariş Güncellemesi:</sample><br>
+        &emsp; İçerik: <sample>Siparişiniz sürücü tarafından alındı…</sample><br>
+        &ensp; Sürücü daha sonra ayrıntıları doğrulamak için sizi arayabilir.<br>
+        <br>
+        <b>Gerekli izinler:</b> <br>
+        1. Pil optimizasyonu (kısıtlanmamış veya optimize edilmiş)<br>
+        2. Bildirim Erişimi<br>
+        <br>
+        Seçenekler:<br>
+        <br>
+        <h6><title>- Uygulama</title></h6>
+        Sadece bu uygulamadan gelen bildirimleri kontrol edecektir.<br>
+        <br>
+        <h6><title>- Bildirim İçeriği</title></h6>
+        Bu regex <b>hem bildirim başlığı hem de içeriği</b> ile eşleşecektir.<br>
+        Yukarıdaki kullanım senaryosu için bir örnek:<br>
+        &emsp; <highlight>sipariş güncellemesi.*sürücü tarafından alındı.*</highlight><br>
+        <br>
+        <h6><title>- Süre</title></h6>
+        Aramalara bu süre boyunca, dakikalar cinsinden belirtilen şekilde izin verilecektir.<br>
+        <br>
+        <priority><b>Öncelik: 10</b></priority>
+        ]]>
+    </string>
+    <string name="notification_content">Bildirim İçeriği</string>
+    <string name="app">Uygulama</string>
+    <string name="choose">Seç</string>
+    <string name="usage_statistics">Kullanım İstatistikleri</string>
+</resources>

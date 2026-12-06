@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        Make sure to <error><b>turn off the SMS app\'s notification</b></error> in system settings
+         to avoid double notifications. <br>
+        <br>
+        If the SMS app enforces notification permission, you can keep it granted
+         and turn off all <b>notification channels</b> instead.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        For SMS, this app takes over SMS notifications, it only filters them, spam messages
+         will still be present in the SMS app. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="caller_name">Caller Name</string>
+    <string name="caller_name_rule">Caller Name Rule</string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>Caller Name</b></title>:<br>
+        &ensp; The regex matches against the caller display name(CNAP). <br>
+        <br>
+        In the call history log, the caller name will appear after the phone number in parentheses if it exists, like: <br>
+        &ensp; <sample>12345 (Display Name)</sample> <br>
+        ]]>
+    </string>
+    <string name="filter">Filter</string>
+    <string name="geolocation">Geolocation</string>
+    <string name="geolocation_rule">Geolocation Rule</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>Geolocation</b></title>:<br>
+        &ensp; The regex matches against the number\'s geolocation. <br>
+        <br>
+        &ensp; This relies on Google\'s library <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         an offline database that provides geographical information for phone numbers. <br>
+        <br>
+        For example: <br>
+        &ensp; Block numbers from <no_translate><sample>San Francisco, CA</sample></no_translate> with regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">Show/Hide</string>
+    <string name="allowed_records">Allowed Records</string>
+    <string name="blocked_records">Blocked Records</string>
+    <string name="non_local_number">Non-local Number</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        Block non-local calls. Local calls aren\'t explicitly allowed here, they are handled by other rules or allowed by default.<br>
+        <br>
+        Replace <sample>Milan</sample> with your actual region. <br>
+        <br>
+        The syntax <error>(?!Milan$).*</error> means: <br>
+        &ensp; Match any text that is not <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

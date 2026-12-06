@@ -1,0 +1,140 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        Очистка истории БД, удаление записей до метки времени: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        Очистка базы спама, удаление %s записей до метки времени: %s.
+    </string>
+    <string name="resolved_url">Разрешенный адрес ресурса: %s.</string>
+    <string name="time_cost">Время выполнения: %s миллисекунд.</string>
+    <string name="parsed_n_rules">Обработано %s правил.</string>
+    <string name="adding_numbers_to_spam_db">Добавление номеров в базу данных…</string>
+    <string name="added_n_numbers_to_spam_db">Добавлено %s номеров в базу данных.</string>
+    <string name="nothing_to_import">Список номеров пуст, импортировать нечего.</string>
+    <string name="importing_n_numbers">Импорт %s номеров.</string>
+    <string name="imported_n_rules">Импортировано %s правил.</string>
+    <string name="create_rule_with_numbers">Создание правила с %s номерами.</string>
+    <string name="replace_rule_with_desc">Замена правила с описанием: %s.</string>
+    <string name="rule_with_desc_not_found">Правило с описанием %s не найдено.</string>
+    <string name="merging_rule_with_desc">Объединение правила с описанием: %s.</string>
+    <string name="regex_count_after_merge">Количество регулярных выражений до: %s, после: %s.</string>
+    <string name="replace_number_from_to">Замена номера с %s на %s.</string>
+    <string name="find_rule_with_desc">Найдено %s правил с описанием %s.</string>
+    <string name="modify_n_rules">Изменение %s правил.</string>
+    <string name="number_not_match_filter">Номер %s не соответствует фильтру %s, пропуск.</string>
+    <string name="content_not_match_filter">Содержимое не соответствует фильтру, пропуск.</string>
+    <string name="fail_detect_cc">Не удалось определить код страны.</string>
+    <string name="identified_as_spam">Определено как спам-номер, категория: %s, комментарий: %s.</string>
+    <string name="identified_as_valid">Определено как действительный номер, категория: %s, комментарий: %s.</string>
+    <string name="unidentified_number">Неизвестный номер.</string>
+    <string name="auto_detect_cc_permission">Для определения кода страны требуется разрешение READ_PHONE_STATE.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; Код страны.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; Внутренняя часть номера.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; Полный номер, включая код страны и внутреннюю часть, без ведущих + или 0.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; Исходный номер, который может содержать ведущие + или 0.<br>
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; Содержание SMS.<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; Однозначное число будет дополнено ведущим нулем, например: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; становится <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; Эти значения не будут дополняться, например: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; становится <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; Их можно использовать для имитации графика ротации, например: <br>
+        &emsp; <sample>Выполнять ежедневное резервное копирование и сохранять только семь последних резервных копий.</sample> <br>
+        <br>
+        <warn><b>Примечание:</b></warn><br>
+         Эти теги времени поддерживают простые арифметические операции, такие как
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         и
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="help_http_url">
+        <![CDATA[
+        Поддерживаемые теги:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        В первую очередь предназначен для немецкого FRITZ!Box, но также работает для номеров из других стран.<br>
+        <br>
+        <b>Основное</b>: <br>
+        - <highlight>Запросы по хэшу</highlight> вместо фактического номера телефона, что обеспечивает лучшую конфиденциальность. <br>
+        - Использует <highlight>обнаружение на основе диапазона</highlight>, когда точный номер не найден, игнорируя последние две цифры. <br>
+        <br>
+        Веб-сайт: <a href="%s">%s</a><br>
+        <br>
+        API: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">
+        Лимит времени проверки вызова составляет 5 секунд, с буфером %s мс 
+        для неточности функций времени, общий лимит времени составляет %s мс. 
+        Предыдущие шаги заняли %s мс, времени не достаточно, пропуск.
+    </string>
+    <string name="action_filter_query_result">Фильтр спама</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        Создать <u>список номеров</u>, содержащий спам-номера, определенные на предыдущем шаге, и готовые к импорту в базу данных.
+        ]]>
+    </string>
+    <string name="canceling_thread">Отмена потока.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>Смахните влево</b></highlight> для удаления.<br>
+        <br>
+        Большинство элементов интерфейса в стиле карточек в этом приложении связаны с жестами смахивания,
+        некоторые из которых также поддерживают <highlight><b>смахивание вправо</b></highlight>, например, записи истории.
+        ]]>
+    </string>
+    <string name="bug_number">Если это надёжный номер, пожалуйста, сообщите об этом на GitHub.</string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; Экранировать содержимое в скобках, используемое для контента внутри кавычек. <br>
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,57 @@
+<resources>
+    <string name="help_sms_content_filter">
+        <![CDATA[
+        Bu kurallar SMS içeriğine uygulanır.<br>
+        <br>
+        <title><b> - Bazı tipik Desenler</b></title>:<br>
+        &ensp; - \"doğrulama\" içeriyorsa: <highlight><b>.*doğrulama.*</b></highlight><br>
+        &ensp; - Kelimelerden herhangi birini içeriyorsa: <highlight><b>.*(polis|hastane|doğrulama).*</b></highlight>
+        ]]>
+    </string>
+    <string name="help_quick_copy">
+        <![CDATA[
+        SMS mesajlarından veya telefon numaralarından içerik kopyalamanın hızlı bir yolu, doğrulama kodlarını veya gelen numaraları almayı kolaylaştırır.<br>
+        <br>
+        Eşleştiğinde, bildirimde <title><b>Kopyala: 123456</b></title> gibi bir seçenek görünecektir.<br>
+        <br>
+        Doğrulama kodlarını çıkarmak için örnek bir kural:<br>
+        &emsp; Yakalama grubu kullanarak:<br>
+        &emsp;&emsp; <highlight><b>code.*?(\\d+) </b></highlight><br>
+        &emsp; Kurallara bakan başka bir yaklaşım:<br>
+        &emsp;&emsp; <highlight><b>(?&lt;=code.{0,3})\\d+</b></highlight>
+        ]]>
+    </string>
+    <string name="help_apply_to_call_sms">
+        <![CDATA[
+        Bu kuralı Arama, SMS veya her ikisi için etkinleştir.<br>
+        Bu onay kutularını işaretini kaldırarak kuralı silmeden devre dışı bırakın.
+        ]]>
+    </string>
+    <string name="help_apply_to_number_and_message">
+        <![CDATA[
+        <title><b>Numara</b></title> kontrol edildiğinde, bu kural gelen numaradan içerik çıkaracaktır.
+        Örneğin, telefon numarasını kopyalamak için <b>(.*)</b> kullanın.<br>
+        <br>
+        <title><b>İçerik</b></title> kontrol edildiğinde, bu kural SMS mesajı gövdesinden doğrulama kodları gibi
+        içerik çıkaracaktır.
+        ]]>
+    </string>
+    <string name="help_apply_to_passed_and_blocked">
+        <![CDATA[
+        <highlight><b>Geçti</b></highlight> kontrol edildiğinde, bu kural geçmiş çağrılara ve mesajlara uygulanacaktır.<br>
+        <br>
+        <error><b>Engellendi</b></error> kontrol edildiğinde, bu kural engellenen çağrılara ve mesajlara uygulanacaktır.
+        ]]>
+    </string>
+    <string name="title_rule_testing">Kural Testi</string>
+    <string name="help_test_rules">
+        <![CDATA[
+        Bu, kuralların beklendiği gibi ayarlandığını kontrol etmeye yardımcı olur.<br>
+        <br>
+        Bu sadece bir simülasyondur ve gerçekten gelen bir arama (veya metin mesajı) açmayacaktır.<br>
+        <br>
+        Sonuç burada ve bildirimle birlikte geçmiş kaydında gösterilmektedir.
+        ]]>
+    </string>
+
+</resources>

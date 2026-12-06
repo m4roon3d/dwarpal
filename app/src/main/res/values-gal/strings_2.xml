@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Contactos</string>
+    <string name="non_contact">Non contactos</string>
+    <string name="contact_name">Nome do contacto</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Permitir números de contacto. <br>
+        <br>
+        Aplica tanto a chamadas como a mensaxes SMS. <br>
+        <br>
+        <priority><b>Prioridade predeterminada</b></priority>: <br>
+        &ensp; Permitir: <priority><b>10</b></priority> <br>
+        &ensp; Bloquear: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Incluír Sen Verificar</string>
+    <string name="unverified">Non verificado</string>
+    <string name="valid">Chamada válida</string>
+    <string name="spoof">Chamada fraudulenta</string>
+    <string name="help_stir">
+        <![CDATA[
+        Bloquea chamadas que fallan na atestación STIR/SHAKEN porque son moi probablemente falsificadas. <br>
+        <br>
+        Require Android 11+ e soporte do operador. <br>
+        <br>
+        <b>Opcións:</b> <br>
+        <br>
+        <title><b>Incluír non verificados</b></title> <br>
+        Tamén bloquea chamadas non verificadas, o que significa que a chamada non pode validarse, ou, o operador ou o teu dispositivo non admiten a atestación STIR. <br>
+        <br>
+        <b>Caso de uso</b>: <br>
+        <sample>
+          &ensp; Para os países que imponen a atestación STIR, os numbers non verificados son probablemente spam. <br>
+        </sample>
+        <br>
+        <priority><b>Prioridade predeterminada: 0</b></priority> <br>
+        <br>
+        Un <b>caso de uso</b> para personalizar a prioridade:<br>
+        <br>
+        1. Permitir sempre os contactos. <br>
+          &emsp; - Contactos, prioridade <priority>12</priority> <br>
+        2. Bloquear chamadas que fallan STIR, incluso se se repiten. <br>
+          &emsp; - STIR, prioridade <priority>11</priority> <br>
+        3. Permitir chamadas que se repiten. <br>
+          &emsp; - Chamada repetida, prioridade <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Falta o campo obrigatorio <b>pattern</b> no ficheiro .csv, consulta o consello do globo para unha explicación detallada.
+        ]]>
+    </string>
+</resources>

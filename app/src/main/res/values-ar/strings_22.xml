@@ -1,0 +1,180 @@
+<resources>
+    <string name="auto_report">الإبلاغ التلقائي</string>
+    <string name="manual_report">الإبلاغ اليدوي</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    الإبلاغ التلقائي عن الرقم إذا تم حظره للأسباب التالية: <br>
+    <br>
+    &ensp; - <error>الأرقام غير الموجودة في جهات الاتصال</error>  <br>
+    &ensp; - <error>مصادقة STIR/SHAKEN</error> <br>
+    &ensp; - <error>نمط الرقم</error> <br>
+    <br>
+    هذا لا يؤثر على الإبلاغ اليدوي.
+    ]]>
+    </string>
+    <string name="action_parse_csv">تحليل CSV</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        تحليل بايتات بيانات CSV إلى قائمة أرقام. <br>
+        <br>
+        يجب أن يكون العمود الذي يحتوي على الأرقام <b>مسمى</b> <title><b><no_translate>pattern</no_translate></b></title>. <br>
+        <br>
+        لملفات CSV من جهات خارجية ذات أسماء رؤوس مختلفة، قم بتعيينها إلى
+        <title><b><no_translate>pattern</no_translate></b></title> باستخدام <b>تعيين الأعمدة</b>. <br>
+        <br>
+        على سبيل المثال: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>ملاحظة</b></warn> <br>
+        لتحليل ملفات النص العادي بدون رؤوس أعمدة، استخدم <b>استخراج تعبير منتظم</b> بدلاً من ذلك.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        تحليل بايتات بيانات XML باستخدام <title>xpath</title> وتوليد قائمة أرقام.
+        ]]>
+    </string>
+    <string name="action_parse_xml">تحليل XML</string>
+    <string name="action_regex_extract">استخراج تعبير منتظم</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        البحث عن نمط تعبير منتظم في النص، وإيجاد جميع التكرارات وتوليد قائمة أرقام. <br>
+        <br>
+        يمكن استخدام هذا أيضًا لتحليل ملفات النص العادي التي تحتوي على رقم واحد لكل سطر. <br>
+        <br>
+        على سبيل المثال، تحليل النص: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        باستخدام التعبير المنتظم: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        إرسال طلب HTTP واسترداد الاستجابة كبايتات بيانات.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        تصدير الإعدادات الحالية كبايتات بيانات.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        تطبيق الإعدادات من بايتات البيانات.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        قراءة بايتات البيانات من ملف.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        كتابة بايتات البيانات إلى ملف.
+        ]]>
+    </string>
+    <string name="action_find_rules">البحث عن القواعد</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        البحث عن قاعدة أو قواعد تعبيرات عادية متعددة تتطابق مع وصف معين.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        تعديل سمات قاعدة واحدة أو أكثر. <br>
+        <br>
+        اعتمادًا على نوع مشغل سير العمل، يمكن تعديل القواعد بشكل دائم أو مؤقت. <br>
+        <br>
+        السمات القابلة للتعديل: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; التعبير النمطي <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; الوصف <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; الأولوية <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: حظر, <no_translate>false</no_translate>: سماح <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; تنطبق على: <br>
+        &ensp; 1: مكالمة, 2: رسالة نصية (SMS), 3: كلاهما, 0: تعطيل <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; سلسلة معرف قناة الإشعارات<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: رفض, 1: صامت, 2: إنهاء المكالمة <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… أو <no_translate>null</no_translate> لأي شريحة SIM.
+        ]]>
+    </string>
+    <string name="action_modify_rules">تعديل القواعد</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        إضافة قائمة أرقام إلى قاعدة بيانات المكالمات المزعجة.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        توليد قاعدة تعبير منتظم جديدة. <br>
+        <br>
+        على سبيل المثال: <br>
+        <sample>
+        &ensp; بعد تحليل ملف CSV، ادمج جميع الأرقام في قاعدة تعبير منتظم واحدة.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        توليد قواعد تعبير منتظم متعددة. <br>
+        <br>
+        على سبيل المثال: <br>
+        &ensp; أنشئ قاعدة تعبير منتظم منفصلة لكل سطر في ملف CSV.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        تطبيع الأنماط الرقمية من مصادر خارجية إلى تنسيق التعبير المنتظم. <br>
+        <br>
+        على سبيل المثال، لتعيين <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        إلى <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        أضف عمليتين لـ <b>استبدال الرقم</b>: <br>
+        &ensp; - استبدل `<error>(\\+)</error>` بـ ``<br>
+        &ensp; - استبدل `<error>(#)</error>` بـ `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">استبدال الرقم</string>
+    <string name="action_import_as_regex_rule">استيراد كقاعدة Regex واحدة</string>
+    <string name="action_import_as_multiple_regex_rules">استيراد كقواعد Regex متعددة</string>
+    <string name="duration_in_minutes">المدة (بالدقائق)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        اضغط على زر <highlight>الاختبار</highlight> لتشغيل سير العمل هذا يدويًا.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        أتمتة تشغيل المهام في جداول زمنية محددة. <br>
+        <br>
+        حالات الاستخدام: <br>
+        &ensp; - <sample>تنزيل أرقام المكالمات المزعجة من سجل FTC-DNC يوميًا.</sample> <br>
+        <br>
+        &ensp; - <sample>النسخ الاحتياطي التلقائي يوميًا والاحتفاظ بآخر 7 نسخ احتياطية فقط.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">المشغل</string>
+    <string name="delay_in_seconds">تأخير (ثواني)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        تقوم هذه الميزة بتغيير نغمة الرنين الافتراضية للنظام مؤقتًا قبل بدء الرنين ثم إعادتها بعد <highlight>%d ثانية</highlight>، وهو الوقت الذي يُتوقع أن يكون الرنين قد بدأ فيه. <br>
+        <br>
+        توفر بعض الهواتف ميزات مثل <b>اهتزاز أولاً ثم رنين</b> والتي قد تؤخر الرنين بمقدار 6 ثوانٍ على سبيل المثال. في هذه الحالة، قم بزيادة هذا التأخير وفقًا لذلك.
+        ]]>
+    </string>
+</resources>

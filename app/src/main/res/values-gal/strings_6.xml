@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Sentímolo, a aplicación bloqueouse. <br>
+        <br>
+        Por favor, copia o contido abaixo e informa deste problema en GitHub,
+        elimina calquera información sensible antes de informar.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Dom</item>
+        <item>Lun</item>
+        <item>Mar</item>
+        <item>Mér</item>
+        <item>Xov</item>
+        <item>Ven</item>
+        <item>Sáb</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        Confirmar eliminar <error>todos</error> os rexistros?
+        ]]>
+    </string>
+    <string name="expiry">Caducidade</string>
+    <string name="days">Días</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Cando está habilitado, o contido do SMS tamén se rexistrará na base de datos e se mostrará nesta lista, non se rexistrará na base de datos cando estea desactivado.
+        ]]>
+    </string>
+
+
+
+    <string name="language">Lingua</string>
+    <string name="help_language">
+        <![CDATA[
+            As traducións son xeradas mediante IA, as correccións son benvidas.
+        ]]>
+    </string>
+    <string name="repeated_call">Chamada repetida</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Permitir chamadas repetidas. <br>
+        <br>
+        Por defecto, permírase a segunda chamada nun prazo de <highlight><b>5 minutos</b></highlight>. <br>
+        <br>
+        <b>Opcións:</b><br>
+        <br>
+        - <title><b>Intervalo Máx.</b></title> <br>
+        Só as chamadas dentro deste intervalo considéranse repeticións. <br>
+        <br>
+        - <title><b>Intervalo Mín.</b></title> <br>
+        Se un número chama de novo antes deste tempo, será ignorado. Os bots de chamadas spam adoitan volver a chamar instantaneamente; nesse caso, aumente este valor. Configurar o modo de bloqueo en \"Silencio\" tamén pode axudar, consulte a súa descrición emergente para máis detalles. <br>
+        <br>
+        - <title><b>Veces de Repetición</b></title> <br>
+        O número mínimo de repeticións. <br>
+        Por exemplo: <br>
+        <sample>
+        Cando se establece en 2, unha chamada debe repetirse dúas veces. En total, fan falta tres chamadas: <br>
+         &ensp; - ignorar <br>
+         &ensp; - ignorar <br>
+         &ensp; - permitir <br>
+        </sample>
+        <br>
+        - <title><b>Incluír SMS</b></title> <br>
+        Cando está activado, recibir mensaxes SMS dese número tamén conta. <br>
+        <br>
+        <priority><b>Prioridade: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Intervalo máximo (min)</string>
+    <string name="min_interval_sec">Intervalo mínimo (seg)</string>
+    <string name="repeat_times">Veces de repetición</string>
+    <string name="call_repeated_too_soon">Só %s milisegundos dende a última chamada deste número, o mínimo requirido son %s milisegundos, ignorar.</string>
+    <string name="about">Acerca de</string>
+    <string name="version">Versión</string>
+    <string name="source_code">Código fonte</string>
+    <string name="dismiss">Descartar</string>
+    <string name="warning_running_in_work_profile">
+        Esta aplicación pode non funcionar correctamente dentro do perfil de traballo, instalaa no perfil principal en vez diso.
+    </string>
+    <string-array name="import_csv_type">
+        <item>Importar .csv como unha única regra</item>
+        <item>Importar .csv como varias regras</item>
+    </string-array>
+    <string name="open_settings">Abrir configuración</string>
+    <string name="remove_from_db">Eliminar da base</string>
+    <string name="copy_number">Copiar número</string>
+    <string name="add_to_regex_rule">Engadir á regra regex</string>
+    <string name="edit_regex_rule">Editar regra regex</string>
+    <string name="add_to_db">Engadir á base</string>
+</resources>

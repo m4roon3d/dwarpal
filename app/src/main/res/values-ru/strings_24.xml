@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        Обязательно <error><b>отключите уведомления приложения SMS</b></error> в системных настройках,
+         чтобы избежать двойных уведомлений. <br>
+        <br>
+        Если приложение SMS требует разрешение на уведомления, вы можете оставить его предоставленным
+         и отключить все <b>каналы уведомлений</b>.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        Для SMS это приложение перехватывает уведомления SMS, оно только фильтрует их, спам-сообщения
+         по-прежнему будут присутствовать в приложении SMS. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>Имя звонящего</b></title>:<br>
+        &ensp; Регулярное выражение будет применяться к отображаемому имени звонящего (CNAP). <br>
+        <br>
+        В журнале истории вызовов имя звонящего будет отображаться после номера телефона в скобках, если оно существует, например: <br>
+        &ensp; <sample>12345 (Отображаемое имя)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">Имя звонящего</string>
+    <string name="caller_name_rule">Правило для имени звонящего</string>
+    <string name="filter">Фильтр</string>
+    <string name="geolocation">Геолокация</string>
+    <string name="geolocation_rule">Правило геолокации</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>Геолокация</b></title>:<br>
+        &ensp; Регулярное выражение будет сопоставлять геолокацию номера. <br>
+        <br>
+        &ensp; Это использует библиотеку Google <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         автономную базу данных, предоставляющую географическую информацию о номерах телефонов. <br>
+        <br>
+        Например: <br>
+        &ensp; Блокируйте номера из <no_translate><sample>San Francisco, CA</sample></no_translate> с помощью regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">Показать/Скрыть</string>
+    <string name="allowed_records">Разрешённые записи</string>
+    <string name="blocked_records">Заблокированные записи</string>
+    <string name="non_local_number">Нелокальный номер</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        Блокировать нелокальные вызовы. Локальные вызовы здесь не разрешаются явно: они обрабатываются другими правилами или разрешены по умолчанию. <br>
+        <br>
+        Замените <sample>Milan</sample> вашим фактическим регионом. <br>
+        <br>
+        Синтаксис <error>(?!Milan$).*</error> означает: <br>
+        &ensp; Совпадение любого текста, который не является <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,181 @@
+<resources>
+    <string name="auto_report">Автоотчет</string>
+    <string name="manual_report">Ручной отчет</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    Автоматически сообщать о номере, если он заблокирован по следующим причинам: <br>
+    <br>
+    &ensp; - <error>Неконтакты</error>  <br>
+    &ensp; - <error>STIR/SHAKEN</error> аттестация <br>
+    &ensp; - <error>Регулярное выражение номера</error> <br>
+    <br>
+    Это не влияет на ручную отчетность.
+    ]]>
+    </string>
+    <string name="action_parse_csv">Разобрать CSV</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        Разобрать байты данных CSV в список номеров. <br>
+        <br>
+        Столбец, содержащий номера, <b>должен</b> быть назван <title><b><no_translate>pattern</no_translate></b></title>. <br>
+        <br>
+        Для сторонних CSV-файлов с другими названиями заголовков сопоставьте их с
+        <title><b><no_translate>pattern</no_translate></b></title> используя <b>Сопоставление столбцов</b>. <br>
+        <br>
+        Например: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>Примечание</b></warn> <br>
+        Для разбора простых текстовых файлов без заголовков столбцов используйте вместо этого <b>Извлечение по регулярному выражению</b>.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        Разобрать байты данных XML, используя <title>xpath</title>, и сгенерировать список номеров.
+        ]]>
+    </string>
+    <string name="action_parse_xml">Разобрать XML</string>
+    <string name="action_regex_extract">Извлечение по регулярному выражению</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        Искать шаблон регулярного выражения в тексте, находить все вхождения и генерировать список номеров. <br>
+        <br>
+        Это также можно использовать для разбора простых текстовых файлов с одним номером на строку. <br>
+        <br>
+        Например, разобрать текст: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        с регулярным выражением: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        Отправить HTTP-запрос и получить ответ в виде байтов данных.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        Экспортировать текущие настройки в виде байтов данных.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        Применить настройки из байтов данных.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        Читать байты данных из файла.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        Записать байты данных в файл.
+        ]]>
+    </string>
+    <string name="action_find_rules">Найти правила</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        Найти одно или несколько правил регулярных выражений, соответствующих определенному описанию.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        Изменить атрибуты одного или нескольких правил. <br>
+        <br>
+        В зависимости от типа триггера рабочего процесса правила могут быть изменены постоянно или временно. <br>
+        <br>
+        Изменяемые атрибуты: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; Регулярное выражение <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; Описание <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; Приоритет <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: Блокировать, <no_translate>false</no_translate>: разрешить <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; Применить к: <br>
+        &ensp; 1: звонок, 2: SMS, 3: оба, 0: отключить <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; Строка ID канала уведомлений<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: отклонить, 1: бесшумно, 2: отбой <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… Или <no_translate>null</no_translate> для любой SIM-карты.
+        ]]>
+    </string>
+    <string name="action_modify_rules">Изменить правила</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        Добавить список номеров в базу данных спама.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        Сгенерировать новое правило регулярного выражения. <br>
+        <br>
+        Например: <br>
+        <sample>
+        &ensp; После разбора CSV объедините все номера в одно правило регулярного выражения.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        Сгенерировать несколько правил регулярного выражения. <br>
+        <br>
+        Например: <br>
+        &ensp; Сгенерируйте отдельное правило регулярного выражения для каждой строки в файле CSV.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        Нормализовать числовые шаблоны из сторонних источников в формат регулярных выражений. <br>
+        <br>
+        Например, чтобы сопоставить <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        с <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        Добавьте два действия <b>Заменить номер</b>: <br>
+        &ensp; - Заменить `<error>(\\+)</error>` на ``<br>
+        &ensp; - Заменить `<error>(#)</error>` на `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">Заменить номер</string>
+    <string name="action_import_as_regex_rule">Импорт как одно правило рег. выражения</string>
+    <string name="action_import_as_multiple_regex_rules">Импорт как несколько правил рег. выражения</string>
+    <string name="duration_in_minutes">Продолжительность (минуты)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        Нажмите кнопку <highlight>Тест</highlight>, чтобы вручную запустить этот рабочий процесс.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        Автоматизируйте выполнение задач по расписанию. <br>
+        <br>
+        Варианты использования: <br>
+        &ensp; - <sample>Ежедневно загружайте номера спам-звонков из реестра FTC-DNC.</sample> <br>
+        <br>
+        &ensp; - <sample>Ежедневное автоматическое резервное копирование и хранение только последних 7 копий.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">Триггер</string>
+    <string name="delay_in_seconds">Задержка (секунды)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        Эта функция временно изменяет системный рингтон по умолчанию до начала звонка, а затем возвращает его обратно через <highlight>%d секунд</highlight>, к этому моменту ожидается, что звонок уже начался. <br>
+        <br>
+        Некоторые телефоны предлагают такие функции, как <b>Сначала вибрация, затем звонок</b>, которые могут отложить звонок, например, на 6 секунд.
+         В этом случае увеличьте эту задержку соответствующим образом.
+        ]]>
+    </string>
+</resources>

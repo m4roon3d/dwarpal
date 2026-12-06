@@ -1,0 +1,75 @@
+<resources>
+    <string name="emergency">Emergència</string>
+    <string name="emergency_situation">Situació d\'emergència</string>
+    <string name="help_emergency_situation">
+        <![CDATA[
+        Després de marcar un número d\'emergència, permet totes les trucades entrants durant un temps.<br>
+        <br>
+        <h5><title>- Durada</title></h5>
+        La configuració predeterminada <highlight><b>120 Min</b></highlight> significa que es permetran totes les trucades
+        en els propers 120 minuts després de marcar un número d\'emergència.<br>
+        <br>
+        <h5><title>- Números addicionals</title></h5>
+        Marcar qualsevol número d\'aquesta llista també activarà aquesta funció.<br>
+        <br>
+        No cal afegir explícitament números com el 911 aquí, perquè Android inclou un número d\'emergència integrat
+        llista per a cada país (per exemple: policia, bombers, ambulància).<br>
+        <br>
+        Separeu els números amb comes, com ara:<br>
+        &ensp; <sample>111, 222, 3333</sample><br>
+        <br>
+        <h5><title>- Restablir</title></h5>
+        Premeu aquest botó per restablir aquesta funció si s\'ha activat per error o durant les proves.<br>
+        <br>
+        <h5><title>- Prova</title></h5>
+        Simuleu una trucada sortint per provar si aquest número és un número d\'emergència.<br>
+        <br>
+        <priority><b>Prioritat predeterminada: Màxima</b></priority> <br>
+        <warn>Nota</warn> <br>
+        Si voleu bloquejar sempre les trucades que no superin la validació STIR o coincideixin amb regles específiques, reduïu aquesta prioritat i augmenteu la seva en conseqüència.
+        ]]>
+    </string>
+    <string name="reset">Restablir</string>
+    <string name="status">Estat</string>
+    <string name="inactive">Inactiu</string>
+    <string name="confirm_to_reset">Confirma restablir?</string>
+
+    <string name="additional_numbers">Números addicionals</string>
+    <string name="call_to_number">Al número</string>
+    <string name="call_to">Trucar a</string>
+    <string name="push_alert">Alerta de notificació</string>
+    <string name="help_push_alert">
+        <![CDATA[
+        Després de rebre notificacions específiques, permet totes les trucades entrants durant un període determinat.<br>
+        <br>
+        Un cas d\'ús típic:<br>
+        &ensp; Quan hi ha una notificació com ara:<br>
+        &emsp; Títol: <sample>Actualització de la comanda:</sample><br>
+        &emsp; Cos: <sample>La teva comanda ha estat recollida pel conductor…</sample><br>
+        &ensp; El conductor podria trucar-te per confirmar els detalls.<br>
+        <br>
+        <b>Permisos requerits:</b> <br>
+        1. Optimització de la bateria (sense restriccions o optimitzada)<br>
+        2. Accés a notificacions<br>
+        <br>
+        Opcions:<br>
+        <br>
+        <h6><title>- Aplicació</title></h6>
+        Només comprovarà les notificacions d\'aquesta aplicació.<br>
+        <br>
+        <h6><title>- Contingut de la notificació</title></h6>
+        Aquesta expressió regular coincidirà amb <b>el títol i el cos de la notificació</b>.<br>
+        Un exemple per al cas d\'ús anterior:<br>
+        &emsp; <highlight>actualització comanda.*recollida per conductor.*</highlight><br>
+        <br>
+        <h6><title>- Durada</title></h6>
+        Les trucades es permetran durant aquest període, especificat en minuts.<br>
+        <br>
+        <priority><b>Prioritat: 10</b></priority>
+        ]]>
+    </string>
+    <string name="notification_content">Contingut de la notificació</string>
+    <string name="app">Aplicació</string>
+    <string name="choose">Tria</string>
+    <string name="usage_statistics">Estadístiques d\'ús</string>
+</resources>

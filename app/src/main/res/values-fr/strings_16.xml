@@ -1,0 +1,52 @@
+<resources>
+    <string name="help_report_number">
+        <![CDATA[
+        Les API configurées ici seront utilisées pour le signalement automatique et le signalement manuel.<br>
+        <br>
+        <h6><title>- Confidentialité</title></h6>
+        Les points d\'accès de l\'API verront votre :<br>
+        <br>
+         &ensp; - Adresse IP<br>
+         &ensp; - Empreintes TLS et TCP (ce qui peut révéler votre version d\'Android)<br>
+         &ensp; - Le numéro de téléphone signalé (incluant votre indicatif de pays)<br>
+        <br>
+        Rien d\'autre ne sera signalé.<br>
+        <br>
+        <h6><title>- Signalement manuel</title></h6>
+		Si une API est activée ici, touchez un numéro de téléphone dans l\'historique des appels, il y aura un bouton de signalement.<br>
+		<br>
+		Le numéro de téléphone sera signalé à <b>toutes</b> les API.<br>
+		<br>
+        <h6><title>- Signalement automatique</title></h6>
+		<minor><b>Délai de signalement</b></minor><br>
+		&ensp; - Le <b>SMS</b> est toujours signalé automatiquement immédiatement. <br>
+        &ensp; - Lorsqu\'un <b>appel</b> est bloqué, il y aura un délai d\'<b>une heure</b> avant qu\'il ne soit signalé.
+        Si le numéro de téléphone est autorisé plus tard en raison de répétitions, d\'un rappel ou d\'un ajout aux contacts
+        dans ce délai, il est considéré comme non-spam et le signalement sera annulé.<br>
+        <br>
+		<minor><b>Type de signalement</b></minor><br>
+		1. Il <error><b>ne signalera pas</b></error> :<br>
+        <br>
+        - <error>Enregistrements autorisés</error><br>
+        - <error>Tests</error><br>
+        Et les enregistrements bloqués par :<br>
+        - <error>Base de données</error><br>
+        - <error>Mode réunion</error><br>
+        - <error>Requête instantanée</error> (pour éviter que le numéro de téléphone du point d\'accès de l\'API ne soit divulgué à d\'autres concurrents)<br>
+        <br>
+		2. Il <highlight><b>signalera</b></highlight> les enregistrements bloqués par :<br>
+        <br>
+        - <highlight>Non-contact</highlight><br>
+        - <highlight>Attestation STIR</highlight><br>
+        - <highlight>Regex</highlight><br>
+        <br>
+		3. Une exception :<br>
+		<br>
+        Lorsqu\'un appel est bloqué par <highlight>Base de données</highlight> et que le numéro de téléphone a été ajouté initialement par une requête API,
+         il sera signalé à cette API pour augmenter son score d\'évaluation. <br>
+        <br>
+         Par exemple, si le numéro de téléphone a été ajouté par
+          une requête API de <u>check.com</u>, il ne sera signalé qu\'à <u>check.com</u>, et non à <u>others.com</u>. <br>
+        ]]>
+    </string>
+</resources>

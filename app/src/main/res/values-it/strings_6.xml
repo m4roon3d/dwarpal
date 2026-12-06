@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Ci dispiace, l\'app è andata in crash. <br>
+        <br>
+        Per favore copia il contenuto qui sotto e segnala questo problema su GitHub,
+        rimuovi qualsiasi informazione sensibile prima di segnalare.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Dom</item>
+        <item>Lun</item>
+        <item>Mar</item>
+        <item>Mer</item>
+        <item>Gio</item>
+        <item>Ven</item>
+        <item>Sab</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        Confermi di voler eliminare <error>tutte</error> le registrazioni?
+        ]]>
+    </string>
+    <string name="expiry">Scadenza</string>
+    <string name="days">Giorni</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Se abilitato, il contenuto degli SMS verrà anche registrato nel database e visualizzato in questo elenco, non verrà registrato nel database se disabilitato.
+        ]]>
+    </string>
+
+
+
+    <string name="language">Lingua</string>
+    <string name="help_language">
+        <![CDATA[
+            Le traduzioni sono generate usando l\'IA, le correzioni sono benvenute.
+        ]]>
+    </string>
+    <string name="repeated_call">Chiamata ripetuta</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Consenti chiamate ripetute. <br>
+        <br>
+        Per impostazione predefinita, la seconda chiamata entro <highlight><b>5 minuti</b></highlight> sarà consentita. <br>
+        <br>
+        <b>Opzioni:</b><br>
+        <br>
+        - <title><b>Intervallo Max</b></title> <br>
+        Solo le chiamate entro questo intervallo di tempo sono considerate ripetizioni. <br>
+        <br>
+        - <title><b>Intervallo Min</b></title> <br>
+        Se un numero chiama di nuovo prima di questo tempo, verrà ignorato. I bot di chiamate spam solitamente richiamano istantaneamente, in tal caso, aumenta questo valore. Impostare la modalità di blocco su \"Silenzioso\" può anche aiutare, controlla il relativo tooltip per i dettagli. <br>
+        <br>
+        - <title><b>Numero di Ripetizioni</b></title> <br>
+        Il numero minimo di ripetizioni. <br>
+        Per esempio: <br>
+        <sample>
+        Quando impostato a 2, una chiamata deve ripetersi due volte. In totale, sono necessarie tre chiamate: <br>
+         &ensp; - ignora <br>
+         &ensp; - ignora <br>
+         &ensp; - consenti <br>
+        </sample>
+        <br>
+        - <title><b>Includi SMS</b></title> <br>
+        Quando attivato, anche la ricezione di messaggi SMS da quel numero conta. <br>
+        <br>
+        <priority><b>Priorità: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Intervallo max (min)</string>
+    <string name="min_interval_sec">Intervallo min (sec)</string>
+    <string name="repeat_times">Numero di ripetizioni</string>
+    <string name="call_repeated_too_soon">Solo %s millisecondi dall\'ultima chiamata di questo numero, il minimo richiesto è di %s millisecondi, ignora.</string>
+    <string name="about">Informazioni</string>
+    <string name="version">Versione</string>
+    <string name="source_code">Codice sorgente</string>
+    <string name="dismiss">Chiudi</string>
+    <string name="warning_running_in_work_profile">
+        Questa app potrebbe non funzionare correttamente all\'interno del profilo di lavoro, installala invece nel profilo principale.
+    </string>
+    <string-array name="import_csv_type">
+        <item>Importa .csv come singola regola</item>
+        <item>Importa .csv come più regole</item>
+    </string-array>
+    <string name="open_settings">Apri Impostazioni</string>
+    <string name="remove_from_db">Rimuovi dal database</string>
+    <string name="copy_number">Copia numero</string>
+    <string name="add_to_regex_rule">Aggiungi a regola regex</string>
+    <string name="edit_regex_rule">Modifica regola regex</string>
+    <string name="add_to_db">Aggiungi al database</string>
+</resources>

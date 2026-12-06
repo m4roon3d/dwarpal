@@ -1,0 +1,111 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        リアルタイムで着信番号をオンラインで照会します。 <br>
+        <br>
+        複数のAPIエンドポイントが同時に照会され、最初に受信した結果が使用され、後続の結果は無視されます。 <br>
+        <br>
+        デフォルトでは最低優先度となり、ローカルルールをすべて通過した後にのみトリガーされます。<br>
+        <br>
+        <priority><b>デフォルト優先度: -1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query">瞬時照会</string>
+    <string name="negative_identifier">ネガティブ識別子</string>
+    <string name="hint_negative_identifier">
+        例: (\"valid\":false)
+    </string>
+    <string name="help_negative_identifier">
+        この正規表現パターンが結果に見つかった場合、迷惑電話番号として識別されます。
+    </string>
+    <string name="positive_identifier">ポジティブ識別子</string>
+    <string name="hint_positive_identifier">
+        例: (\"valid\":true)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        この正規表現パターンが結果に見つかった場合、迷惑電話ではないと識別されます。これはオプションです。<br>
+        <br>
+        通常は<b>不要</b>です。一部のAPIプロバイダーは不明な番号を迷惑電話ではないと識別します。APIが非常に正確な場合にのみ使用してください。
+        ]]>
+    </string>
+    <string name="category_identifier">カテゴリ識別子</string>
+    <string name="hint_category_identifier">
+        例: \"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        照会結果から<title>カテゴリ</title>を抽出して、通知と履歴ログに表示します。(オプション)<br>
+        <br>
+        例として、この照会結果の場合: <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        次のパターンで抽出します: <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result">結果を解析</string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        照会結果を解析します。結果に特定の正規表現パターンが含まれている場合、番号は迷惑電話として識別されます。<br>
+        <br>
+        迷惑電話のカテゴリを抽出するために、追加の正規表現を使用できます。（オプション）
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number">番号を解析</string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        着信番号はさまざまなタグに解析されます。<br>
+        <br>
+        %s
+        <br>
+        これらのタグは後続のHTTPリクエストで使用できます。<br>
+        ]]>
+    </string>
+    <string name="query_api">照会API</string>
+    <string name="number_filter">番号フィルター</string>
+    <string name="help_number_filter">
+        <![CDATA[
+        一部のAPIサービスは国際番号のみをサポートし、一部は国内番号のみをサポートします。<br>
+        <br>
+        この正規表現は番号をそれに応じてフィルタリングします。この正規表現に一致しない着信番号は、チェックがスキップされます。<br>
+        <br>
+        - <b>国際番号</b>のみチェックします。<br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        - <b>国内番号</b>のみチェックします。<br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        - <b>任意の番号</b>をチェックします。<br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="content_filter">コンテンツフィルター</string>
+    <string name="help_content_filter">
+        <![CDATA[
+        SMSルールで既にこのコンテンツをフィルターした上で、さらに絞り込むための追加フィルターを使用することができます。
+        ]]>  
+    </string>
+    <string name="skip_for_testing">テストのためスキップ。</string>
+    <string name="allowed_by">許可: %s</string>
+    <string name="blocked_by_template">ブロック: %s</string>
+    <string name="android_ver_lower_than_11">Androidバージョンが11より低いため、スキップ。</string>
+    <string name="query">照会</string>
+    <string name="report_api">報告API</string>
+    <string name="action_parse_incoming_sms">SMSを解析</string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        受信したSMSの内容は、次のタグに解析され、後続のステップで使用されます: <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; SMSの内容
+        ]]>
+    </string>
+</resources>

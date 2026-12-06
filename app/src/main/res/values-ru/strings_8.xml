@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">База данных</string>
+    <string name="total">Всего</string>
+    <string name="replace_from">От</string>
+    <string name="replace_to">До</string>
+    <string name="regex_pattern">Рег. выражение</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Номера в этой базе данных будут заблокированы.<br>
+        <br>
+        Вы можете интегрировать любую публичную базу данных или даже несколько баз данных, а также импортировать номера из локальных файлов.<br>
+        <br>
+        Проверьте раздел \"Автоматизация\" ниже, чтобы запланировать задачу автоматического импорта.<br>
+        <br>
+        Это применяется как к звонкам, так и к SMS-сообщениям.<br>
+        <br>
+        <priority><b>Приоритет по умолчанию: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Номера спама в базе данных истекут через N дней, просроченные записи будут удалены автоматически.<br>
+        <br>
+        Когда эта функция отключена, номера никогда не будут удаляться автоматически.
+        ]]>
+    </string>
+    <string name="customize">Настроить</string>
+    <string name="workflow">Рабочий процесс</string>
+    <string name="workflows">Рабочие процессы</string>
+    <string name="automation">Автоматизация</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Рабочие процессы можно использовать для автоматического выполнения задач, они могут быть запущены по расписанию или по событиям. <br>
+        <br>
+        Есть предустановки для быстрой настройки, вы также можете создать его с нуля или импортировать из JSON-файла, которым поделились другие пользователи.<br>
+        <br>
+        Совет:<br>
+        <b>Нажмите и удерживайте</b> рабочий процесс, чтобы открыть контекстное меню. Рабочие процессы на основе времени также будут показывать журнал последнего выполнения и время следующего запуска.
+        ]]>
+    </string>
+    <string name="manual">Вручную</string>
+
+    <string name="bot_preset_auto_backup">Автоматическое резервное копирование</string>
+
+    <string name="action_prune_history_record">Очистить историю</string>
+    <string name="action_http_request">HTTP-запрос</string>
+    <string name="action_prune_database">Очистить базу данных</string>
+    <string name="action_backup_export">Экспорт резервной копии</string>
+    <string name="action_backup_import">Импорт резервной копии</string>
+    <string name="action_read_file">Чтение файла</string>
+    <string name="action_write_file">Запись в файл</string>
+    <string name="action_import_to_spam_db">Импорт в базу данных спама</string>
+    <string name="action_modify_rules_placeholder">
+        Строка JSON, например:\n
+        {\n
+        \"flags\": 0, // Отключить правило\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+
+    <string name="help_action_prune_database">Удалить просроченные номера из базы данных спама.</string>
+    <string name="help_action_prune_history_records">Удалить просроченные записи истории.</string>
+</resources>

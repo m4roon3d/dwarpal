@@ -1,0 +1,47 @@
+<resources>
+    <string name="start_time">Startzeit</string>
+    <string name="end_time">Endzeit</string>
+    <string name="regex_mode">Regex-Modus</string>
+    <string name="contact_group">Kontaktgruppe</string>
+    <string name="text_too_long">Text überschreitet %s Zeichen, die Bearbeitung ist aus Performancegründen deaktiviert. Um das Limit zu erhöhen:</string>
+    <string name="increase_text_limit">Regel gedrückt halten -> Einstellungen -> Textfeldlimit</string>
+    <string name="system"><short>System</short></string>
+    <string name="theme">Thema</string>
+    <string-array name="rule_dropdown_menu">
+        <item>Exportieren</item>
+        <item>Regel suchen</item>
+        <item>Regel klonen</item>
+        <item>Regel löschen</item>
+        <item>Doppelte Regeln löschen</item>
+        <item>Alle (%d) Regeln löschen</item>
+    </string-array>
+    <string name="confirm_delete_duplicated_rule">Soll %d doppelte Regeln gelöscht werden?</string>
+    <string name="duration">Dauer</string>
+    <string name="help_recent_apps_individual_duration">
+        <![CDATA[
+        Individuelle Dauer für jede App. Wenn leer, wird die globale Dauer verwendet.
+        ]]>
+    </string>
+    <string name="help_regex_mode_phone_number">
+        <![CDATA[
+        <title><b>Telefonnummer</b></title>:<br>
+        &ensp; Der Standardmodus, der Regex wird mit der Telefonnummer abgeglichen.<br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact">
+        <![CDATA[
+        <title><b>Kontakte</b></title>:<br>
+        &ensp; Der Regex wird mit dem Kontaktnamen abgeglichen, der der eingehenden Nummer zugeordnet ist.<br>
+        &ensp;  - Anwendungsfall:<br>
+        &emsp; <sample>Alle Nicht-Kontakte am Wochenende mit Regex `.*` blockieren. </sample><br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact_group">
+        <![CDATA[
+        <title><b>Kontaktgruppe</b></title>:<br>
+        &ensp; Der Regex wird mit dem Namen der Kontaktgruppe abgeglichen, der der eingehenden Nummer zugeordnet ist, wodurch alle Kontakte in dieser Gruppe betroffen sind, sodass Sie sie nicht einzeln hinzufügen müssen und es auch bei Personaländerungen nicht aktualisiert werden muss.<br>
+        &ensp;  - Anwendungsfall:<br>
+        &emsp; <sample>Alle Kollegen am Wochenende blockieren, indem die Kontaktgruppe \"Arbeit\" blockiert wird. </sample> <br>
+        ]]>
+    </string>
+</resources>

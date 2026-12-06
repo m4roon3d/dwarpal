@@ -1,0 +1,111 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        Interrogez le numéro entrant en ligne en temps réel. <br>
+        <br>
+        Plusieurs points de terminaison API seront interrogés simultanément, le premier résultat reçu sera utilisé et tous les résultats ultérieurs seront ignorés. <br>
+        <br>
+        Il a la priorité la plus basse par défaut, ce qui signifie qu\'il ne sera déclenché qu\'après que l\'appel ait passé toutes les règles locales.<br>
+        <br>
+        <priority><b>Priorité par défaut : -1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query">Requête instantanée</string>
+    <string name="negative_identifier">Identificateur négatif</string>
+    <string name="hint_negative_identifier">
+        Ex. : (\"valide\":faux)
+    </string>
+    <string name="help_negative_identifier">
+        Le numéro sera identifié comme spam si ce modèle regex est trouvé dans le résultat.
+    </string>
+    <string name="positive_identifier">Identificateur positif</string>
+    <string name="hint_positive_identifier">
+        Ex. : (\"valide\":vrai)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        Le numéro sera identifié comme non-spam si ce motif d’expression régulière est trouvé dans le résultat. Ceci est facultatif.<br>
+        <br>
+        En général, ceci est <b>inutile</b>. Certains fournisseurs d’API identifieront les numéros inconnus comme non-spam. Utilisez ceci uniquement si l’API est vraiment précise.
+        ]]>
+    </string>
+    <string name="category_identifier">Identificateur de catégorie</string>
+    <string name="hint_category_identifier">
+        Ex. : \"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        Extrayez la <title>catégorie</title> du résultat de la requête pour l\'afficher dans la notification et le journal d\'historique. (facultatif)<br>
+        <br>
+        Par exemple, pour ce résultat de requête : <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        Extrayez-la avec : <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result">Analyser le résultat</string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        Analyser le résultat de la requête ; le numéro sera identifié comme indésirable si le résultat contient un motif d’expression régulière particulier.<br>
+        <br>
+        Une expression régulière supplémentaire peut être utilisée pour extraire la catégorie d’appel indésirable. (facultatif)
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number">Analyser le numéro</string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        Le numéro de l’appel entrant sera analysé en différentes balises :<br>
+        <br>
+        %s
+        <br>
+        Ces balises peuvent être utilisées dans les requêtes HTTP suivantes.<br>
+        ]]>
+    </string>
+    <string name="query_api">API de requête</string>
+    <string name="number_filter">Filtre de numéros</string>
+    <string name="help_number_filter">
+        <![CDATA[
+        Certains services API prennent uniquement en charge les numéros internationaux, tandis que d’autres prennent uniquement en charge les numéros nationaux.<br>
+        <br>
+        Cette expression régulière filtre les numéros en conséquence ; les numéros entrants qui ne correspondent pas à cette expression régulière seront ignorés.<br>
+        <br>
+        - Vérifier uniquement les <b>numéros internationaux</b> :<br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        - Vérifier uniquement les <b>numéros nationaux</b> :<br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        - Vérifier <b>tous les numéros</b> :<br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="content_filter">Filtre de contenu</string>
+    <string name="help_content_filter">
+        <![CDATA[
+        Bien que les règles SMS aient déjà filtré ce contenu, vous pouvez utiliser ce filtre supplémentaire pour le restreindre davantage.
+        ]]>  
+    </string>
+    <string name="skip_for_testing">Ignorer pour les tests.</string>
+    <string name="allowed_by">Autorisé par : %s</string>
+    <string name="blocked_by_template">Bloqué par : %s</string>
+    <string name="android_ver_lower_than_11">Version Android inférieure à 11, ignorer.</string>
+    <string name="query">Requête</string>
+    <string name="report_api">API de rapport</string>
+    <string name="action_parse_incoming_sms">Analyser le SMS</string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        Le contenu du SMS entrant sera analysé dans les balises suivantes pour une utilisation dans les étapes suivantes : <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; Le contenu du SMS
+        ]]>
+    </string>
+</resources>

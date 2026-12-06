@@ -1,0 +1,104 @@
+<resources>
+    <string name="last_log">Son Günlük</string>
+    <string name="executed_at">Çalıştırıldı:</string>
+    <string name="not_executed_yet">Henüz çalıştırılmadı</string>
+    <string name="help_show_rule_indicator">
+        <![CDATA[
+        Numaranın spam veritabanında olup olmadığını veya eşleşen bir regex kuralı olup olmadığını belirtmek için numaranın önünde simgeleri gösterin. <br>
+        <br>
+        Hızlıca bakarak, geçmiş kayıtlarının kurallar tarafından kapsanıp kapsanmadığını zahmetsizce doğrulayabilir, böylece her birini tek tek test etmenize gerek kalmaz. <br>
+        <br>
+        <b>Örnekler:</b> <br>
+        <br>
+        <img src=\'ic_history_indicator_1\'/> <br>
+        &ensp; - İlk yeşil numara simgesi, bu telefon numarasının bir numara kuralı tarafından izin verileceğini belirtir. <br>
+        &ensp; - İkinci kırmızı SMS simgesi, bu SMS içeriğinin bir içerik kuralı tarafından engelleneceğini belirtir. <br>
+        &ensp; - Üçüncü kırmızı veritabanı simgesi, bu telefon numarasının spam telefon numarası veritabanında bulunduğunu belirtir. <br>
+        <br>
+        Bu simgeler <priority><b>önceliğe</b></priority> göre sıralanır, <b>ilk</b> simge genel sonucu gösterir. Bu telefon numarası kuralı daha yüksek bir önceliğe sahiptir, SMS mesajına nihayetinde bu kural tarafından izin verilecektir.<br>
+        <br>
+        <img src=\'ic_history_indicator_2\'/> <br>
+        &ensp; - Bir içerik kuralı tarafından izin verilecektir. <br>
+        &ensp; - Bir numara kuralı tarafından engellenecektir. <br>
+        &ensp; - spam telefon numarası veritabanında bulunur. <br>
+        <br>
+        <b>İlk</b> simge, mesajın nihayetinde içerik kuralı tarafından izin verileceğini belirtir.<br>
+        <br>
+        <img src=\'ic_history_indicator_3\'/> <br>
+        Hiçbir numara kuralı eşleşmiyor, sadece SMS kuralı ve veritabanı. Ve bir SMS kuralı tarafından engellenecek.<br>
+        <br>
+        <br>
+        <warn>Not</warn> <br>
+        Kuralları her zaman numara rengine (<img src=\'ic_history_indicator_4\'/>) değil, baştaki simgelere göre ayarlayın.
+        Numara rengi yalnızca geçmiş engelleme/tarama sonucunu yansıtır ve asla değişmez.
+        ]]>
+    </string>
+    <string name="rule_indicator">Kural Göstergesi</string>
+    <string name="help_enable_for_mms">
+        <![CDATA[
+        MMS mesajları genellikle spam\'dir, gerçekten kullanmadığınız sürece etkinleştirilmesi gereksizdir.<br>
+        <br>
+        <warn>Not:</warn><br>
+        Grup mesajları SMS değil, MMS\'dir.<br>
+        <br>
+        MMS, SMS olarak ele alınacaktır, yalnızca metin içeriği işlenecektir,
+        resim ve ses gibi diğer multimedya içerikleri yoksayılır.<br>
+        <br>
+        İki izin gereklidir: RECEIVE_MMS ve READ_SMS
+        ]]>
+    </string>
+    <string name="sms_bomb"><short>SMS Bombası</short></string>
+    <string name="help_sms_bomb">
+        <![CDATA[
+        SMS Bombardımanı Koruması.<br>
+        <br>
+        Özellikle OTP (Tek Kullanımlık Şifre) doğrulamalarından oluşan büyük, sürekli SMS mesajı akınlarını önleyin.<br>
+        <br>
+        Örneğin, aşağıdaki gibi SMS mesajları:<br>
+        &ensp; <sample>OTP\'niz: 1234.</sample><br>
+        &ensp; <sample>Doğrulama kodunuz: 1234.</sample><br>
+        &ensp; <sample>1234 doğrulama kodunuzdur.</sample><br>
+        <br>
+        <h5><title>- İçerik regex</title></h5>
+        Bu özellik yalnızca bu regex ile eşleşen mesajlara uygulanır, tipik bir regex şöyle olacaktır: <br>
+        <error>.*(otp|code).*</error><br>
+        <br>
+        <h5><title>- Aralık</title></h5>
+        Bu zaman aralığında sonraki bir OTP mesajı gelirse, bombardıman saldırısının bir parçası olarak kabul edilir ve engellenir.<br>
+        (varsayılan: 30 saniye)<br>
+        <br>
+        Bu, ilk mesaj hariç, sonraki tüm bombaları engelleyecektir.<br>
+        <br>
+        <h5><title>- Kilit ekranı koruması</title></h5>
+        İlk mesaj dahil olmak üzere, kilit ekranı modundaki tüm bombaları engellemek için bunu etkinleştirin. <br>
+        <br>
+        Genellikle, bir doğrulama kodu beklerken ekranınızın kilidi açılmış olmalıdır.
+        Bu tür mesajlar cihaz kilit ekranı modundayken gelirse, büyük olasılıkla bomba mesajlardır.<br>
+        <br>
+        <priority><b>Öncelik: 20</b></priority>
+        ]]>
+    </string>
+    <string name="lockscreen_protection">Kilit ekranı koruması</string>
+    <string name="help_history_logging">
+        <![CDATA[
+            Devre dışı bırakıldığında, aramalar ve SMS mesajları kaydedilmeyecek ve burada görüntülenmeyecek.
+        ]]>
+    </string>
+    <string name="enable_history_logging">Kaydet</string>
+    <string name="never_expire"><short>Asla Sona Ermez</short></string>
+    <string name="help_rcs_message">
+        <![CDATA[
+            RCS desteklenmiyor.<br>
+            <br>
+            Standart bir protokol olmasına rağmen, RCS her mesajlaşma uygulaması tarafından farklı şekilde uygulanmaktadır.<br>
+            <br>
+            Bir çözüm, SMS\'e geçmektir.
+        ]]>
+    </string>
+    <string name="help_history_expiry">
+        <![CDATA[
+                Etkinleştirildiğinde, geçmiş kayıtları N gün sonra otomatik olarak silinir. <br>
+                Temizleme görevi her gün 00:00\'da çalışır.
+        ]]>
+    </string>
+</resources>

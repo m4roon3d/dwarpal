@@ -1,0 +1,131 @@
+<resources>
+    <string name="workflow_actions">פעולות</string>
+    <string name="work_state_template">מצב: %s</string>
+    <string name="stop_reason_template">סיבת עצירה: %s</string>
+    <string name="any">כלשהו</string>
+    <string name="sim_card">כרטיס סים</string>
+    <string name="sim_slot_template">סים %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        החל כלל זה על כל כרטיסי ה-SIM או רק על כרטיס ה-SIM הנבחר. <br>
+        <br>
+        אין צורך לשנות זאת אם אתה משתמש רק בכרטיס SIM אחד או שאינך צריך להבחין בין מספר כרטיסי SIM. <br>
+        <br>
+        דורש אנדרואיד 12 ומעלה.
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        אין צורך לשנות זאת אם אתה משתמש רק בכרטיס SIM אחד או שאינך צריך להבחין בין מספר כרטיסי SIM. <br>
+        <br>
+        כאשר מוגדר כ\"כלשהו\", כל הכללים ייבדקו, וכל הגדרות ה-SIM הספציפיות לכלל יתעלמו. <br>
+        כאשר SIM נבחר, השיחה/הודעת ה-SMS תדמה על ה-SIM הנבחר. <br>
+        <br>
+        דורש אנדרואיד 12 ומעלה.
+        ]]>
+    </string>
+    <string name="missing_permission">הרשאת ה-%s נדרשת אך לא ניתנה.</string>
+    <string name="copy_verification_code_regex">קוד.*?(\\d+)</string>
+    <string name="foreign_number">מספר זר</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        אפשר הודעות SMS המכילות \"קוד אימות\" או \"קוד תיקוף\".
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        חלץ את הספרות שאחרי המילה \"קוד\". <br>
+        <br>
+        ביטוי רגולרי זה לא צריך להיות מחמיר במיוחד מכיוון שההודעה כבר סוננה על ידי כללי ה-SMS.
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        חסום את כל השיחות הבינלאומיות למעט אלו ממדינתך באמצעות ביטוי רגולרי <error><b>\\+(?!39).*</b></error>, שיחות שעוברות כלל זה לא יאושרו מיד, הן ייבדקו על ידי כללים אחרים. <br>
+        <br>
+        <warn>שנה</warn> את <b>39</b> לקידומת המדינה שלך. <br>
+        <br>
+<b>פירוט הביטוי הרגולרי</b> <br>
+        &ensp; - דגל הביטוי הרגולרי <b>Raw Number</b> שומר על ה-<b>+</b> המוביל, אחרת, הוא יוסר לפני הבדיקה. <br>
+        &ensp; - <error><b>\\+(?!39)</b></error> תואם כל מספר שמתחיל ב-<b>+</b> שלאחריו לא מופיע <b>39</b> (מספרים זרים). <br>
+        <br>
+        <b>טיפ</b><br>
+        אם מקבלת שיחות בינלאומיות ממעסיקים, הגדל את סדר העדיפות של קשרים למעלה מ-20 כדי להעלים כלל זה.
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        ידוע גם כ<b>מספר לא ידוע</b> או <b>מספר ריק</b>, אלו מחרוזות ריקות שניתן להתאים על ידי אחת מהאפשרויות הבאות: <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; שדה ביטוי רגולרי <error>ריק</error>. <br>
+        <br>
+        <priority>העדיפות</priority> מוגדרת ל-<priority>20</priority> כדי לעקוף תכונות אחרות כמו <b>שיחה חוזרת</b>, כך שהן תמיד נחסמות גם אם הן חוזרות.
+        ]]>
+    </string>
+    <string name="verification_code">קוד אימות</string>
+    <string name="verification_code_regex">.*(אימות|תיקוף).*קוד.*</string>
+    <string name="private_number">מספר פרטי</string>
+    <string name="always">תמיד</string>
+    <string name="sim_icon">אייקון SIM</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        דורש את הרשאת \"מצב טלפון\". <br>
+        <br>
+        <b>אוטומטי</b> <br>
+        &ensp; הצג אייקוני SIM רק כאשר נעשה שימוש במספר כרטיסי SIM. <br>
+        <br>
+        <b>תמיד</b> <br>
+        &ensp; הצג תמיד אייקוני SIM.
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        מתג זה נועד להשבתה מהירה של האפליקציה, שימושי כאשר אתה ממתין לשיחה או הודעה מסוימת. <br>
+        <br>
+        ניתן גם להחליף אותו מתוך <minor><b>הגדרות מהירות נפתחות</b></minor>. <br>
+        <br>
+        סינון שיחות ו-SMS צריך להיות מופעל בנפרד למטה, והם פועלים רק כאשר זה מופעל.
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">סינון</string>
+    <string name="custom_tile">אריח מותאם אישית</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        החלף במהירות כללים באמצעות אריח ההגדרות המהירות <title><b>מותאם אישית</b></title>. בעוד שהאריח הגלובלי מפעיל/מכבה את כל האפליקציה,
+         אריח מותאם אישית זה יכול להתמקד בכללים ספציפיים. <br>
+        <br>
+        הגדרה זו מציגה כיצד להפעיל/לכבות במהירות חסימת לא-אנשי קשר: <br>
+        <sample>
+        &ensp; חסום מספרים לא מוכרים כברירת מחדל,
+         אך אפשר אותם זמנית תוך שמירה על סינונם על ידי מסננים כמו STIR ו-API.<br>
+        </sample>
+        <br>
+        הגדרה זו כוללת גם כלל ביטוי רגולרי וגם זרימת עבודה. כאשר האריח הוא: <br>
+        &ensp; - <highlight><b>מופעל</b></highlight> <br>
+        &emsp;  זרימת עבודה זו תתבצע לפני סינון שיחות, היא תאפשר את כלל הביטוי הרגולרי. <br>
+        <br>
+        &ensp; - <sample><b>כבוי</b></sample> <br>
+        &emsp;  זרימת עבודה זו לעולם לא תפעל, הכלל לעולם לא יעבוד. <br>
+        <br>
+        בקיצור, <b>כאשר האריח מופעל, הכלל מופעל, ולהיפך</b>.
+        ]]>
+    </string>
+    <string name="detected_sim_count">זוהו רק %s כרטיסי SIM.</string>
+    <string name="requires_min_android_ver">דורש אנדרואיד %s ומעלה.</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        אפשר אנשי קשר ב-SIM 2 וחסום כל דבר אחר. <br>
+        <br>
+        דורש אנדרואיד 12 ומעלה. <br>
+        <br>
+        זה יוסיף שני כללים עבור SIM 2: <br>
+        &ensp; - אפשר אנשי קשר, <priority>עדיפות 12</priority>. <br>
+        &ensp; - חסום כל דבר אחר, <priority>עדיפות 11</priority>. זה עוקף הגדרות כמו שיחה חוזרת, כך שהן תמיד ייחסמו גם אם הן חוזרות.
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">לא אנשי קשר של SIM 2</string>
+    <string name="sim_2_contacts">אנשי קשר של SIM 2</string>
+</resources>

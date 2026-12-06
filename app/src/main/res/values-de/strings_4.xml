@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Wenn aktiviert, werden alle Anrufe (Nachrichten) während dieses Zeitraums zugelassen. Normalerweise gibt es nachts keine Spam-Anrufe. <br>
+        <br>
+        Wenn die Startzeit größer ist als die Endzeit, z. B. 20:00 -> 07:00, bedeutet dies den Zeitraum von 20:00 Uhr abends bis 07:00 Uhr am nächsten Morgen. <br>
+        <br>
+        <priority><b>Priorität: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Diese Flags ändern das Übereinstimmungsverhalten des Regex. <br>
+            <br>
+
+            <title><b>Rohe Nummer</b></title>: <br>
+            &ensp; Wenn aktiviert, wird die Nummer nicht optimiert, <highlight><b>+</b></highlight>
+            und <highlight><b>führende Nullen</b></highlight> bleiben erhalten, nützlich zur Unterscheidung nationaler Nummern.<br>
+            <br>
+
+            <title><b>Ländervorwahl ignorieren</b></title>: <br>
+            &ensp; Wenn aktiviert, werden das führende <error>+</error> und die <error>Ländervorwahl</error>
+             von einer internationalen Nummer entfernt.<br>
+            <br>
+            Zum Beispiel werden sowohl <error>+33</error><highlight>12345</highlight> als auch
+            <error>+44</error><highlight>12345</highlight> zu <highlight>12345</highlight>,
+            dies ermöglicht die Verwendung eines einfacheren Regex `123.*` anstelle von `(33|44)*123.*`, um internationale Nummern abzugleichen.<br>
+            <br>
+
+            <title><b>Groß-/Kleinschreibung beachten</b></title>:<br>
+            &ensp; Standardmäßig ist der Regex-Abgleich nicht zwischen Groß- und Kleinschreibung zu unterscheiden, <highlight><b>a</b></highlight>
+              würde sowohl auf <highlight><b>a</b></highlight> als auch auf <highlight><b>A</b></highlight> passen. <br>
+            &ensp; Aktivieren Sie dies, um die Groß-/Kleinschreibung zu beachten. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Rohe Nummer</item>
+        <item>Ländervorwahl ignorieren</item>
+        <item>Groß-/Kleinschreibung beachten</item>
+    </string-array>
+    <string name="disable_number_optimization">Diese Optimierung kann mit dem Regex-Flag „Rohe Nummer“ deaktiviert werden. Tippen Sie auf das Flag-Symbol rechts, um es zu aktivieren.</string>
+</resources>

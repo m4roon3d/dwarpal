@@ -1,0 +1,75 @@
+<resources>
+    <string name="emergency">حالة طوارئ</string>
+    <string name="emergency_situation">حالة طوارئ</string>
+    <string name="help_emergency_situation">
+        <![CDATA[
+        بعد الاتصال برقم طوارئ، اسمح بجميع المكالمات الواردة لفترة من الوقت.<br>
+        <br>
+        <h5><title>- المدة</title></h5>
+        الإعداد الافتراضي <highlight><b>120 دقيقة</b></highlight> يعني السماح بجميع المكالمات
+        في الـ 120 دقيقة التالية بعد الاتصال برقم طوارئ.<br>
+        <br>
+        <h5><title>- أرقام إضافية</title></h5>
+        سيؤدي الاتصال بأي رقم في هذه القائمة أيضًا إلى تشغيل هذه الميزة.<br>
+        <br>
+        لا حاجة لإضافة أرقام مثل 911 هنا بشكل صريح، لأن Android يتضمن قائمة أرقام طوارئ مدمجة
+        لكل بلد (مثل: الشرطة، والإطفاء، والإسعاف).<br>
+        <br>
+        افصل بين الأرقام بفواصل، مثل:<br>
+        &ensp; <sample>111, 222, 3333</sample><br>
+        <br>
+        <h5><title>- إعادة تعيين</title></h5>
+        اضغط على هذا الزر لإعادة تعيين هذه الميزة إذا تم تشغيلها عن طريق الخطأ أو أثناء الاختبار.<br>
+        <br>
+        <h5><title>- اختبار</title></h5>
+        قم بمحاكاة مكالمة صادرة لاختبار ما إذا كان هذا الرقم هو رقم طوارئ.<br>
+        <br>
+        <priority><b>الأولوية الافتراضية: قصوى</b></priority> <br>
+        <warn>ملاحظة</warn> <br>
+        إذا كنت تريد دائمًا حظر المكالمات التي تفشل في مصادقة STIR أو تطابق قواعد محددة، فاخفض هذه الأولوية وارفع أولويات تلك القواعد وفقًا لذلك.
+        ]]>
+    </string>
+    <string name="reset"><translate>إعادة تعيين</translate></string>
+    <string name="status"><translate>الحالة</translate></string>
+    <string name="inactive"><translate>غير نشط</translate></string>
+    <string name="confirm_to_reset"><translate>تأكيد إعادة التعيين؟</translate></string>
+
+    <string name="additional_numbers"><translate>أرقام إضافية</translate></string>
+    <string name="call_to_number"><translate>للرقم</translate></string>
+    <string name="call_to"><translate>اتصل بـ</translate></string>
+    <string name="push_alert">تنبيهات الدفع</string>
+    <string name="help_push_alert">
+        <![CDATA[
+        بعد تلقي إشعارات محددة، اسمح بجميع المكالمات الواردة لفترة محددة.<br>
+        <br>
+        حالة استخدام نموذجية:<br>
+        &ensp; عند وجود إشعار مثل:<br>
+        &emsp; العنوان: <sample>تحديث الطلب:</sample><br>
+        &emsp; النص: <sample>تم استلام طلبك من قبل السائق ...</sample><br>
+        &ensp; قد يتصل بك السائق بعد ذلك لتأكيد التفاصيل.<br>
+        <br>
+        <b>الأذونات المطلوبة:</b> <br>
+        1. تحسين البطارية (غير مقيد أو محسن)<br>
+        2. الوصول إلى الإشعارات<br>
+        <br>
+        خيارات:<br>
+        <br>
+        <h6><title>- التطبيق</title></h6>
+        سوف تتحقق من الإشعارات من هذا التطبيق فقط.<br>
+        <br>
+        <h6><title>- محتوى الإشعار</title></h6>
+        سيُطابق هذا التعبير النمطي <b>كلاً من عنوان الإشعار ونصه</b>.<br>
+        مثال لحالة الاستخدام أعلاه:<br>
+        &emsp; <highlight>تحديث الطلب.*استلمه السائق.*</highlight><br>
+        <br>
+        <h6><title>- المدة</title></h6>
+        سيُسمح بالمكالمات خلال هذه الفترة، المحددة بالدقائق.<br>
+        <br>
+        <priority><b>الأولوية: 10</b></priority>
+        ]]>
+    </string>
+    <string name="notification_content">محتوى الإشعار</string>
+    <string name="app">التطبيق</string>
+    <string name="choose">اختيار</string>
+    <string name="usage_statistics">إحصائيات الاستخدام</string>
+</resources>

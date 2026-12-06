@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">Vor-Anruffilterung</string>
+    <string name="pre_call_screening_is_triggered">Vor-Anruffilterung wird ausgelöst: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Verarbeitet die eingehende Nummer, bevor sie von den Regeln überprüft wird, was es ermöglicht, Regeln spontan zu ändern.<br>
+        <br>
+        Ein solcher Workflow wird automatisch durch einen eingehenden Anruf ausgelöst.<br>
+        <br>
+        Anwendungsfall: <br>
+        <sample>
+          &ensp; Entfernt zusätzliche führende Zeichen aus der Telefonnummer vor der Überprüfung,
+          da einige Anbieter Dual-Nummern auf einer einzigen SIM-Karte unterstützen. <br>
+        </sample>
+        <br>
+        Eine typische Einrichtung:<br>
+        - Vor-Anruffilterung <br>
+        - Nummer ändern
+        ]]>
+    </string>
+    <string name="action_modify_number">Nummer ändern</string>
+    <string name="modify_number_template">Die eingehende Nummer %s wird zu %s geändert.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Ändern Sie die eingehende Anrufnummer, bevor sie von den Regeln überprüft wird.<br>
+        <br>
+        <title><b>Ein Anwendungsfall</b>:</title><br>
+        &ensp; Einige Mobilfunkanbieter unterstützen Dual-Nummern für dieselbe SIM-Karte; sie fügen der sekundären Nummer zusätzliche führende Ziffern hinzu.<br>
+        &ensp;   Zum Beispiel: 3312345679 kann zu <sample>123</sample>3312345679 werden. <br>
+        &ensp; Die führende <sample>123</sample> muss entfernt werden, bevor sie überprüft wird. <br>
+        <br>
+        <title><b>Ein typischer Aufbau:</b></title> <br>
+        - <b>Vor der Anruffilterung</b> <br>
+        - <b>Nummer ersetzen</b> <br>
+        &emsp; von: <sample>^123</sample> <br>
+        &emsp; zu: <sample>leer lassen</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">Blockiert</string>
+    <string name="allowed">Zugelassen</string>
+    <string name="help_notification">
+        <![CDATA[
+        Die integrierten Benachrichtigungskanäle: <br>
+        <br>
+        <title><b>Keine</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; Überhaupt keine Benachrichtigung. <br>
+        <br>
+        <title><b>Niedrig</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Erscheint in der Statusleiste und im Benachrichtigungsbereich. <br>
+        <br>
+        <title><b>Mittel</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Erscheint in der Statusleiste und im Benachrichtigungsbereich mit Ton. <br>
+        <br>
+        <title><b>Hoch</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Erscheint in der Statusleiste, im Benachrichtigungsbereich und als Heads-up-Pop-up mit Ton. <br>
+        <br>
+        <title><b>Hoch (stummgeschaltet)</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Es ist ähnlich wie <b>Hoch</b>, aber ohne Ton. <br>
+        &ensp; Es ist ideal für aktive <highlight><b>SMS-Chats</b></highlight>, wo kontinuierliche Töne störend sein könnten. <br>
+          Als aktiver <highlight><b>SMS-Chat</b></highlight> gilt es, wenn der Bildschirm entsperrt ist und die SMS-App im Vordergrund geöffnet ist. <br>
+        ]]>
+    </string>
+    <string name="none">Keine</string>
+    <string name="low">Niedrig</string>
+    <string name="high">Hoch</string>
+    <string name="sms_chat">SMS-Chat</string>
+    <string name="call_channel">Anrufkanal</string>
+    <string name="sms_channel">SMS-Kanal</string>
+    <string name="channel_id">Kanal-ID</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        Diese ID wird in den Systemeinstellungen als Benachrichtigungskanal angezeigt. <br>
+        <br>
+        Einmal erstellt, kann die ID nicht bearbeitet werden.
+        ]]>
+    </string>
+    <string name="channel_importance">Wichtigkeit</string>
+    <string name="channel_group">Kanalgruppe</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        Wenn leer gelassen, werden Benachrichtigungen automatisch in drei Kategorien gruppiert:<br>
+        <br>
+        - Spam-Anruf <br>
+        - Spam-SMS <br>
+        - Gültige SMS <br>
+        <br>
+        Wenn eine Gruppe angegeben wird, werden sie separat gruppiert.
+        ]]>
+    </string>
+    <string name="mute">Stummschalten</string>
+    <string name="sound">Ton</string>
+    <string name="help_sound">
+        <![CDATA[
+        Der Ton kann nur beim Erstellen eines neuen Kanals festgelegt werden;
+         einmal erstellt, kann er nur in den Systemeinstellungen geändert werden. <br>
+        <br>
+        <b>Benutzerdefinierter Ton</b><br>
+        Einige Telefone ermöglichen den direkten Import benutzerdefinierter Klingeltöne über die App.
+        Bei anderen erfolgt der Import über die Systemeinstellungen und dann die Auswahl in der App. <br>
+        ]]>
+    </string>
+    <string name="default_">Standard</string>
+    <string name="select_notification_sound">Benachrichtigungston auswählen</string>
+    <string name="unknown">Unbekannt</string>
+    <string name="icon_color">Symbolfarbe</string>
+    <string name="confirm_to_delete">Löschen bestätigen?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Einen neuen Benachrichtigungskanal erstellen. <br>
+        <br>
+        <highlight><b>Langes Tippen</b></highlight> einen Benachrichtigungskanal in dieser Dropdown-Liste bearbeiten.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        Dieser Kanal wird derzeit von folgenden Regeln verwendet. <br>
+        <br>
+        %s<br>
+        <br>
+        Stellen Sie sicher, dass Sie diese aktualisieren, nachdem Sie diesen Kanal gelöscht haben. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        Der Benachrichtigungskanal wird zwangsweise stummgeschaltet, selbst wenn er als hohe Wichtigkeit konfiguriert ist.
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">LED-Farbe</string>
+    <string name="help_led_color">
+        <![CDATA[
+        Die Lichtfarbe kann nur beim Erstellen eines neuen Kanals festgelegt werden;
+         einmal erstellt, kann sie nur in den Systemeinstellungen geändert werden. <br>
+        ]]>
+    </string>
+    <string name="icon">Symbol</string>
+    <string name="automatic">Automatisch</string>
+    <string name="medium">Mittel</string>
+    <string name="high_muted">Hoch (stummgeschaltet)</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        Die Wichtigkeit kann nur beim Erstellen eines neuen Kanals festgelegt werden;
+         einmal erstellt, kann sie nur in den Systemeinstellungen geändert werden. <br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">Tippen Sie auf den ARGB-Text, um ihn manuell zu bearbeiten.</string>
+</resources>

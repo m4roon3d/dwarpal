@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">Pra-Filter Panggilan</string>
+    <string name="pre_call_screening_is_triggered">Pra-Filter Panggilan dipicu: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Memproses nomor masuk sebelum diperiksa oleh aturan, memungkinkan untuk mengubah aturan dengan cepat.<br>
+        <br>
+        Alur kerja semacam itu akan secara otomatis dipicu oleh panggilan masuk.<br>
+        <br>
+        Contoh kasus: <br>
+        <sample>
+          &ensp; Hapus karakter awalan ekstra dari nomor telepon sebelum penyaringan,
+          karena beberapa operator mendukung nomor ganda pada satu kartu SIM. <br>
+        </sample>
+        <br>
+        Pengaturan umum:<br>
+        - Pra-Filter Panggilan <br>
+        - Pra-Filter Panggilan
+        ]]>
+    </string>
+    <string name="action_modify_number">Modifikasi Nomor Telepon</string>
+    <string name="modify_number_template">Nomor telepon masuk %s dimodifikasi menjadi %s.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Modifikasi nomor telepon panggilan masuk sebelum diperiksa oleh aturan.<br>
+        <br>
+        <title><b>Kasus penggunaan</b>:</title><br>
+        &ensp; Beberapa operator jaringan seluler mendukung dua nomor telepon untuk kartu SIM yang sama, mereka menambahkan digit awal tambahan ke nomor telepon sekunder.<br>
+        &ensp;   Contoh: 3312345679 dapat menjadi <sample>123</sample>3312345679. <br>
+        &ensp; Angka awal <sample>123</sample> perlu dihapus sebelum diperiksa. <br>
+        <br>
+        <title><b>Pengaturan umum:</b></title> <br>
+        - <b>Sebelum Penyaringan Panggilan</b> <br>
+        - <b>Ganti Nomor Telepon</b> <br>
+        &emsp; dari: <sample>^123</sample> <br>
+        &emsp; ke: <sample>biarkan kosong</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">Diblokir</string>
+    <string name="allowed">Diizinkan</string>
+    <string name="help_notification">
+        <![CDATA[
+        Saluran notifikasi bawaan: <br>
+        <br>
+        <title><b>Tidak Ada</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; Tidak ada notifikasi sama sekali. <br>
+        <br>
+        <title><b>Rendah</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Muncul di bilah status dan tirai notifikasi. <br>
+        <br>
+        <title><b>Sedang</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Muncul di bilah status dan tirai notifikasi dengan suara. <br>
+        <br>
+        <title><b>Tinggi</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Muncul di bilah status, tirai notifikasi, dan sebagai pop-up heads-up dengan suara. <br>
+        <br>
+        <title><b>Tinggi Dibisukan</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Mirip dengan <b>Tinggi</b> tetapi membisukan suara. <br>
+        &ensp; Ideal untuk <highlight><b>Obrolan SMS</b></highlight> aktif di mana suara terus-menerus mungkin mengganggu. <br>
+          Dianggap <highlight><b>Obrolan SMS</b></highlight> aktif saat layar tidak terkunci dan aplikasi SMS terbuka di latar depan. <br>
+        ]]>
+    </string>
+    <string name="none">Tidak Ada</string>
+    <string name="low">Rendah</string>
+    <string name="high">Tinggi</string>
+    <string name="sms_chat">Obrolan SMS</string>
+    <string name="call_channel">Saluran Panggilan</string>
+    <string name="sms_channel">Saluran SMS</string>
+    <string name="channel_id">ID Saluran</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        ID ini akan muncul di pengaturan sistem sebagai saluran notifikasi. <br>
+        <br>
+        Setelah dibuat, ID tidak dapat diedit.
+        ]]>
+    </string>
+    <string name="channel_importance">Pentingnya</string>
+    <string name="channel_group">Grup Saluran</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        Jika dibiarkan kosong, notifikasi secara otomatis dikelompokkan menjadi tiga kategori:<br>
+        <br>
+        - Panggilan spam <br>
+        - SMS spam <br>
+        - SMS valid <br>
+        <br>
+        Jika grup ditentukan, mereka akan dikelompokkan secara terpisah.
+        ]]>
+    </string>
+    <string name="mute">Senyap</string>
+    <string name="sound">Suara</string>
+    <string name="help_sound">
+        <![CDATA[
+        Suara hanya dapat diatur saat membuat saluran baru,
+         setelah dibuat, itu hanya dapat dimodifikasi di pengaturan sistem. <br>
+        <br>
+        <b>Suara Kustom</b><br>
+        Beberapa ponsel memungkinkan impor langsung nada dering kustom melalui aplikasi.
+        Untuk yang lain, impor melalui pengaturan sistem lalu pilih di aplikasi. <br>
+        ]]>
+    </string>
+    <string name="default_">Default</string>
+    <string name="select_notification_sound">Pilih suara notifikasi</string>
+    <string name="unknown">Tidak Dikenal</string>
+    <string name="icon_color">Warna Ikon</string>
+    <string name="confirm_to_delete">Konfirmasi untuk menghapus?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Buat saluran notifikasi baru. <br>
+        <br>
+        <highlight><b>Tekan lama</b></highlight> saluran notifikasi di daftar dropdown ini untuk mengeditnya.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        Saluran ini sedang digunakan oleh aturan berikut. <br>
+        <br>
+        %s<br>
+        <br>
+        Pastikan untuk memperbaruinya setelah menghapus saluran ini. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        Saluran notifikasi akan dibungkam secara paksa, meskipun dikonfigurasi sebagai kepentingan tinggi.
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">Warna LED</string>
+    <string name="help_led_color">
+        <![CDATA[
+        Warna cahaya hanya dapat diatur saat membuat saluran baru,
+         setelah dibuat, itu hanya dapat dimodifikasi di pengaturan sistem. <br>
+        ]]>
+    </string>
+    <string name="icon">Ikon</string>
+    <string name="automatic">Otomatis</string>
+    <string name="medium">Sedang</string>
+    <string name="high_muted">Tinggi Dibisukan</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        Pentingnya hanya dapat diatur saat membuat saluran baru,
+         setelah dibuat, itu hanya dapat dimodifikasi di pengaturan sistem. <br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">Ketuk teks ARGB untuk mengeditnya secara manual.</string>
+</resources>

@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">Salin Otomatis</string>
+    <string name="help_auto_copy">Menyalin konten secara otomatis ke papan klip tanpa perlu menekan tombol \"Salin\" di notifikasi.</string>
+    <string name="calendar_event">Acara Kalender</string>
+    <string name="event_title">Judul Acara</string>
+    <string name="rule_updated_temporarily">Aturan Regex %s diubah sementara menjadi: %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        Mengubah aturan regex sementara berdasarkan acara kalender, perubahan diterapkan sementara tanpa mengubah konfigurasi. <br>
+        <br>
+        Alur kerja semacam ini akan secara otomatis dipicu oleh panggilan masuk. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">Pra-Filter SMS</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        Ini akan dipicu secara otomatis pada pesan SMS masuk sebelum disaring.<br>
+        <br>
+        Cara kerjanya: <br>
+        - Jika nomor SMS dan konten cocok, alur kerja akan dieksekusi.<br>
+        - Jika tidak, alur kerja akan dihentikan.<br>
+        <br>
+        Kasus penggunaan: <br>
+        <sample>
+        &ensp; Mengalihkan beberapa aturan setelah menerima SMS panggilan siaga atau non-siaga. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">Pra-Filter SMS dipicu: %s</string>
+    <string name="use_global_testing_instead">Gunakan pengujian global saja.</string>
+    <string name="missing_permissions">Izin berikut sebelumnya telah diberikan namun saat ini hilang:</string>
+    <string name="grant_permissions">Berikan Izin</string>
+    <string name="perm_call_screening">Penyaringan Panggilan</string>
+    <string name="perm_contacts">Kontak</string>
+    <string name="perm_receive_sms">Terima SMS</string>
+    <string name="perm_receive_mms">Terima MMS</string>
+    <string name="perm_answer_calls">Jawab Panggilan</string>
+    <string name="perm_call_logs">Log Panggilan</string>
+    <string name="perm_phone_state">Status Telepon</string>
+    <string name="perm_read_sms">Baca SMS</string>
+    <string name="perm_read_calendar">Baca Kalender</string>
+    <string name="perm_notification_access">Akses Notifikasi</string>
+    <string name="perm_usage_stats">Statistik Penggunaan</string>
+    <string name="perm_battery_unrestricted">Baterai Tidak Dibatasi</string>
+    <string name="include_sms">Sertakan SMS</string>
+    <string name="minimal_duration">Durasi Minimal</string>
+    <string name="answered_number">Nomor Dijawab</string>
+    <string name="help_answered">
+        <![CDATA[
+        Izinkan panggilan dari nomor yang sebelumnya telah dijawab.<br>
+        <br>
+        <h6><warn>Peringatan</warn></h6>
+        %s<br>
+        <br>
+        <b>Opsi:</b><br>
+        <br>
+        <h6><title>- Dalam Hari</title></h6>
+        Panggilan yang terjadi sebelum <highlight>%d hari</highlight> diabaikan.<br>
+        <br>
+        <h6><title>- Durasi Minimal</title></h6>
+        Panggilan yang berlangsung kurang dari <highlight>%d detik</highlight> diabaikan.<br>
+        <br>
+        <priority><b>Prioritas: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">Jangan aktifkan fitur ini untuk lansia atau siapa pun yang kurang mampu mengidentifikasi panggilan penipuan, karena ini dapat membuat mereka terpapar panggilan penipuan berulang.</string>
+    <string name="acknowledged">Dimengerti</string>
+    <string name="warning">Peringatan</string>
+    <string name="calendar_event_is_triggered">Acara kalender %s dipicu.</string>
+    <string name="rule_updated">Aturan Regex %s diubah menjadi: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        Mengubah aturan regex sementara berdasarkan acara kalender. <br>
+        <br>
+        <b>Contoh kasus</b>:<br>
+        &ensp; <sample>Seorang pekerja shift bekerja shift pagi selama dua hari,
+          lalu shift malam selama dua hari berikutnya.<br>
+        &ensp; Beberapa aturan perlu dinonaktifkan atau diaktifkan selama jam kerja yang bervariasi.</sample><br>
+        <br>
+        Ini akan membuat aturan regex dan alur kerja, aturan akan diaktifkan secara otomatis selama acara kalender tertentu. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">Ini harus cocok dengan acara kalender, yang dapat dibuat di aplikasi Kalender.</string>
+    <string name="working">Bekerja</string>
+</resources>

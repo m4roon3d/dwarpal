@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">Registres d\'historial</string>
+    <string name="repeat">Repetir</string>
+    <string name="repeat_interval_min">Interval de repetició (min)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        Es repeteix fins que es reconeix perquè mai et perdis notificacions importants. <br>
+        <br>
+        <warn>Nota</warn> <br>
+        Despertarà el telèfon repetidament i pot causar un major consum de bateria.
+        ]]>
+    </string>
+    <string name="schedule_alarm">Programar alarma</string>
+    <string name="search_engine">Motor de cerca</string>
+    <string name="search_online">Cercar en línia</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; El número entrant
+        ]]>
+    </string>
+    <string name="sending_request">S’està enviant la sol·licitud…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        Habiliteu la denúncia automàtica exclusivament per a regles regex específiques fent-les coincidir amb les <highlight><b>descripcions</b></highlight> de les regles. <br>
+        <br>
+        Exemple: <br>
+        &ensp; Regla 1: <error>.*won.*claim.*</error> <br>
+        &emsp; Descripció: <highlight><b>scam</b></highlight> <br>
+        &ensp; Regla 2: <error>.*balance.*bank.*</error> <br>
+        &emsp; Descripció: <highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; Establir aquest filtre a <minor><b>scam</b></minor> assegura que només les trucades bloquejades per la regla 1 es denunciïn automàticament. <br>
+        <br>
+        La configuració predeterminada <minor><b>.*</b></minor> habilita la denúncia automàtica per a les trucades bloquejades per qualsevol regla regex. <br>
+        <br>
+        Consell: <br>
+        Aquest és un camp regex, feu coincidir múltiples regles utilitzant un patró com <minor>(scam|ads|political)</minor>.
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        Els registres només es desen per als fluxos de treball amb el tipus d\'activador <highlight>Programació</highlight>.
+        ]]>
+    </string>
+    <string name="api_tokens">Testimonis de l\'API</string>
+    <string name="local_ai">IA local</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        Classifiqueu manualment alguns missatges SMS per entrenar el vostre propi filtre de correu brossa, funciona completament de manera local. <br>
+        <br>
+        Algorisme: Complement Naive Bayes. <br>
+        <br>
+        <priority><b>Prioritats:</b></priority> <br>
+        &ensp; <priority><b>1</b></priority> per a <highlight>permetre</highlight> <br>
+        &ensp; <priority><b>-1</b></priority> per a <error>bloquejar</error> <br>
+        Aquests valors predeterminats són inferiors a filtres com
+          <highlight>Contactes</highlight>(<priority><b>10</b></priority>) i <error>Regles Regex</error>(<priority><b>0</b></priority>),
+        que tenen prioritat a causa de la seva major fiabilitat.
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        Entreneu almenys 10 missatges, inclòs almenys 1 missatge <highlight>legítim</highlight> (p. ex., un OTP). Com més mostres entreneu, més precís serà. <br>
+        <br>
+        <minor><b>Entrenament</b></minor> <br>
+        <br>
+        1. Mostra uns 1000 registres de SMS recents de números desconeguts,
+          es queden exclosos els missatges de contactes ja que sempre estan permesos. <br>
+        <br>
+        2. Llisqueu alguns registres per entrenar el model. <br>
+        &emsp; Llisqueu a l\' <error>esquerra</error> - marqueu com a <error>correu brossa</error> <br>
+        &emsp; Llisqueu a la <highlight>dreta</highlight> - marqueu com a <highlight>no brossa</highlight> <br>
+        &emsp; <sample>Toca</sample> per desmarcar <br>
+        &ensp; Cada lliscament entrena el model immediatament, el <b>color del voral</b> indica la seva classificació. <br>
+        <br>
+        3. Toqueu el botó <highlight><b>Provar</b></highlight>, tots els missatges seran classificats pel model entrenat. <br>
+        <br>
+        4. Reviseu el seu <b>color de text</b>. Si algun és incorrecte, intenteu entrenar més mostres. <br>
+        &ensp; Els números com <sample>0.5000</sample> són probabilitats de correu brossa.
+        ]]>
+    </string>
+    <string name="spam">Correu brossa</string>
+    <string name="ham">No brossa</string>
+    <string name="unlabeled">Sense etiqueta</string>
+    <string name="search">Cerca</string>
+    <string name="train_it_first">El model encara no s\'ha entrenat, entrena\'l primer.</string>
+    <string name="training">Entrenament</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        Això suprimirà permanentment el model entrenat i <error><b>TOTES les classificacions manuals</b></error>.<br>
+        <br>
+        Voleu continuar?
+        ]]>
+    </string>
+    <string name="conflicts">Conflictes</string>
+</resources>
+

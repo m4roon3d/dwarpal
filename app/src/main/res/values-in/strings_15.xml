@@ -1,0 +1,107 @@
+<resources>
+    <string name="last_log">Catatan Terakhir</string>
+    <string name="executed_at">Dijalankan pada:</string>
+    <string name="not_executed_yet">Belum dijalankan</string>
+    <string name="rule_indicator">Indikator Aturan</string>
+    <string name="help_show_rule_indicator">
+        <![CDATA[
+        Tampilkan ikon sebelum nomor untuk menunjukkan apakah nomor tersebut ada di database spam atau ada aturan regex yang cocok dengannya. <br>
+        <br>
+        Sekilas, Anda dapat dengan mudah memverifikasi apakah catatan riwayat tercakup oleh aturan, jadi Anda tidak perlu mengujinya satu per satu. <br>
+        <br>
+        <b>Contoh:</b> <br>
+        <br>
+        <img src=\'ic_history_indicator_1\'/> <br>
+        &ensp; - Ikon nomor hijau pertama menunjukkan nomor ini akan diizinkan oleh aturan nomor. <br>
+        &ensp; - Ikon SMS merah kedua menunjukkan konten SMS ini akan diblokir oleh aturan konten. <br>
+        &ensp; - Ikon database merah ketiga menunjukkan nomor ini ada di database nomor spam. <br>
+        <br>
+        Ikon-ikon ini disusun berdasarkan <priority><b>prioritas</b></priority>, ikon <b>pertama</b> menunjukkan
+        hasil keseluruhan. Aturan nomor tersebut memiliki prioritas lebih tinggi, pesan SMS pada akhirnya akan diizinkan olehnya.<br>
+        <br>
+        <img src=\'ic_history_indicator_2\'/> <br>
+        &ensp; - Itu akan diizinkan oleh aturan konten. <br>
+        &ensp; - Itu akan diblokir oleh aturan nomor. <br>
+        &ensp; - itu ada di database nomor spam. <br>
+        <br>
+        Ikon <b>pertama</b> menunjukkan pesan pada akhirnya akan diizinkan oleh aturan konten.<br>
+        <br>
+        <img src=\'ic_history_indicator_3\'/> <br>
+        Tidak ada aturan nomor yang cocok dengannya, hanya aturan SMS dan database. Dan itu akan diblokir oleh aturan SMS.<br>
+        <br>
+        <br>
+        <warn>Catatan</warn> <br>
+        Selalu sesuaikan aturan berdasarkan ikon di depan, bukan warna nomor (<img src=\'ic_history_indicator_4\'/>).
+        Warna nomor hanya mencerminkan hasil penyaringan masa lalu dan tidak akan pernah berubah.
+        ]]>
+    </string>
+    <string name="help_enable_for_mms">
+        <![CDATA[
+        Pesan MMS biasanya merupakan spam, tidak perlu diaktifkan kecuali jika Anda benar-benar menggunakannya.<br>
+        <br>
+        <warn>Catatan:</warn><br>
+        Pesan grup adalah MMS, bukan SMS.<br>
+        <br>
+        MMS akan diperlakukan sebagai SMS, hanya isi teks yang akan diproses,
+        isi multimedia lain seperti gambar dan audio diabaikan.<br>
+        <br>
+        Diperlukan dua izin: MENERIMA_MMS dan MEMBACA_SMS
+        ]]>
+    </string>
+    <string name="sms_bomb">Bom SMS</string>
+    <string name="help_sms_bomb">
+        <![CDATA[
+        Anti Bom SMS.<br>
+        <br>
+        Mencegah banjir pesan SMS massal dan berkelanjutan, yang sering kali sebagian besar terdiri
+          dari verifikasi OTP (Kata Sandi Sekali Pakai).<br>
+        <br>
+        Misalnya, pesan SMS seperti:<br>
+        &ensp; <sample>OTP Anda adalah: 1234.</sample><br>
+        &ensp; <sample>Ini adalah kode verifikasi Anda: 1234.</sample><br>
+        &ensp; <sample>1234 adalah kode validasi Anda.</sample><br>
+        <br>
+        <h5><title>- Regex konten</title></h5>
+        Fitur ini hanya berlaku untuk pesan yang cocok dengan regex ini, regex yang umum adalah: <br>
+        <error>.*(otp|code).*</error><br>
+        <br>
+        <h5><title>- Interval</title></h5>
+        Jika pesan OTP berikutnya tiba dalam interval waktu ini, itu dianggap
+          bagian dari serangan bom dan akan diblokir.<br>
+        (default: 30 detik)<br>
+        <br>
+        Ini akan memblokir semua bom berikutnya, kecuali yang pertama.<br>
+        <br>
+        <h5><title>- Perlindungan Layar Kunci</title></h5>
+        Aktifkan ini untuk memblokir semua bom dalam mode layar kunci, termasuk yang pertama. <br>
+        <br>
+        Biasanya, layar Anda seharusnya sudah tidak terkunci saat menunggu kode verifikasi.
+        Ketika pesan seperti itu tiba saat perangkat dalam mode layar kunci, kemungkinan besar itu adalah bom.<br>
+        <br>
+        <priority><b>Prioritas: 20</b></priority>
+        ]]>
+    </string>
+    <string name="lockscreen_protection"><short>Kunci layar</short></string>
+    <string name="help_history_logging">
+        <![CDATA[
+            Saat dinonaktifkan, panggilan dan pesan SMS tidak akan dicatat dan tidak akan ditampilkan di sini.
+        ]]>
+    </string>
+    <string name="enable_history_logging">Log</string>
+    <string name="never_expire"><short>Tdk Kedaluwarsa</short></string>
+    <string name="help_rcs_message">
+        <![CDATA[
+            RCS tidak didukung.<br>
+            <br>
+            Meskipun merupakan protokol standar, RCS diimplementasikan secara berbeda oleh setiap aplikasi perpesanan.<br>
+            <br>
+            Solusinya adalah beralih ke SMS.
+        ]]>
+    </string>
+    <string name="help_history_expiry">
+        <![CDATA[
+                Saat diaktifkan, catatan riwayat akan dihapus secara otomatis setelah N hari. <br>
+                Tugas pembersihan berjalan setiap hari pada pukul 00:00.
+        ]]>
+    </string>
+</resources>

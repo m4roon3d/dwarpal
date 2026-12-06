@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">Пре-фильтрация звонков</string>
+    <string name="pre_call_screening_is_triggered">Пре-фильтрация звонков запущена: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Предварительно обрабатывайте входящий номер, прежде чем он будет проверен правилами, что позволяет изменять правила на лету.<br>
+        <br>
+        Такой рабочий процесс будет автоматически запускаться при входящем вызове.<br>
+        <br>
+        Пример использования: <br>
+        <sample>
+          &ensp; Удаляйте лишние начальные символы из номера телефона перед проверкой,
+          так как некоторые операторы поддерживают двойные номера на одной SIM-карте. <br>
+        </sample>
+        <br>
+        Типичная настройка:<br>
+        - Пре-фильтрация звонков <br>
+        - Изменить номер
+        ]]>
+    </string>
+    <string name="action_modify_number">Изменить номер</string>
+    <string name="modify_number_template">Входящий номер %s изменен на %s.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Измените входящий номер вызова перед его проверкой по правилам.<br>
+        <br>
+        <title><b>Пример использования</b>:</title><br>
+        &ensp; Некоторые операторы мобильной связи поддерживают два номера для одной SIM-карты, они добавляют дополнительные начальные цифры к второстепенному номеру.<br>
+        &ensp;   Например: 3312345679 может стать <sample>123</sample>3312345679. <br>
+        &ensp; Начальные <sample>123</sample> необходимо удалить перед проверкой. <br>
+        <br>
+        <title><b>Типичная настройка:</b></title> <br>
+        - <b>Перед фильтрацией звонков</b> <br>
+        - <b>Заменить номер</b> <br>
+        &emsp; от: <sample>^123</sample> <br>
+        &emsp; до: <sample>оставить пустым</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">Заблокировано</string>
+    <string name="allowed">Разрешено</string>
+    <string name="help_notification">
+        <![CDATA[
+        Встроенные каналы уведомлений: <br>
+        <br>
+        <title><b>Нет</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; Вообще без уведомлений. <br>
+        <br>
+        <title><b>Низкая</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Появляется в строке состояния и шторке уведомлений. <br>
+        <br>
+        <title><b>Средняя</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Появляется в строке состояния и шторке уведомлений со звуком. <br>
+        <br>
+        <title><b>Высокая</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Появляется в строке состояния, шторке уведомлений и в виде всплывающего окна с предпросмотром со звуком. <br>
+        <br>
+        <title><b>Высокая (без звука)</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Похоже на <b>Высокая</b>, но без звука. <br>
+        &ensp; Идеально подходит для активного <highlight><b>SMS-чата</b></highlight>, где непрерывные звуки могут раздражать. <br>
+          Активным <highlight><b>SMS-чатом</b></highlight> считается, когда экран разблокирован и приложение SMS открыто на переднем плане. <br>
+        ]]>
+    </string>
+    <string name="none">Нет</string>
+    <string name="low">Низкая</string>
+    <string name="high">Высокая</string>
+    <string name="sms_chat">SMS-чат</string>
+    <string name="call_channel">Канал звонков</string>
+    <string name="sms_channel">Канал SMS</string>
+    <string name="channel_id">ID канала</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        Этот ID появится в системных настройках как канал уведомлений. <br>
+        <br>
+        После создания ID нельзя будет изменить.
+        ]]>
+    </string>
+    <string name="channel_importance">Важность</string>
+    <string name="channel_group">Группа каналов</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        Если оставить пустым, уведомления автоматически группируются по трем категориям:<br>
+        <br>
+        - Спам-звонки <br>
+        - Спам-SMS <br>
+        - Действительные SMS <br>
+        <br>
+        Если группа указана, они будут сгруппированы отдельно.
+        ]]>
+    </string>
+    <string name="mute">Без звука</string>
+    <string name="sound">Звук</string>
+    <string name="help_sound">
+        <![CDATA[
+        Звук можно установить только при создании нового канала;
+         после создания его можно изменить только в системных настройках. <br>
+        <br>
+        <b>Пользовательский звук</b><br>
+        Некоторые телефоны позволяют напрямую импортировать пользовательские мелодии через приложение.
+        Для других — импортируйте через системные настройки, а затем выберите в приложении. <br>
+        ]]>
+    </string>
+    <string name="default_">По умолчанию</string>
+    <string name="select_notification_sound">Выбрать звук уведомления</string>
+    <string name="unknown">Неизвестно</string>
+    <string name="icon_color">Цвет иконки</string>
+    <string name="confirm_to_delete">Подтвердить удаление?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Создать новый канал уведомлений. <br>
+        <br>
+        <highlight><b>Длительное нажатие</b></highlight> на канал уведомлений в этом выпадающем списке для его редактирования.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        Этот канал в настоящее время используется следующими правилами. <br>
+        <br>
+        %s<br>
+        <br>
+        Убедитесь, что обновили их после удаления этого канала. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        Канал уведомлений будет принудительно заглушен, даже если он настроен как высокоприоритетный.
+        ]]>
+    </string>
+    <string name="led">Светодиод</string>
+    <string name="led_color">Цвет светодиода</string>
+    <string name="help_led_color">
+        <![CDATA[
+        Цвет подсветки можно установить только при создании нового канала;
+         после создания его можно изменить только в системных настройках. <br>
+        ]]>
+    </string>
+    <string name="icon">Иконка</string>
+    <string name="automatic">Авто</string>
+    <string name="medium">Средняя</string>
+    <string name="high_muted">Высокая (без звука)</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        Важность можно установить только при создании нового канала;
+         после создания ее можно изменить только в системных настройках. <br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">Нажмите на текст ARGB, чтобы отредактировать его вручную.</string>
+</resources>

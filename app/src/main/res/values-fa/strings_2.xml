@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">مخاطبین</string>
+    <string name="non_contact">ناشناس ها</string>
+    <string name="contact_name">نام مخاطب</string>
+    <string name="help_contacts">
+        <![CDATA[
+        اجازه شماره‌های مخاطب. <br>
+        <br>
+        این برای تماس‌ها و پیامک‌ها اعمال می‌شود. <br>
+        <br>
+        <priority><b>اولویت پیش‌فرض</b></priority>: <br>
+        &ensp; اجازه: <priority><b>10</b></priority> <br>
+        &ensp; مسدود: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">شامل کردن تایید نشده‌ها</string>
+    <string name="unverified">تایید نشده</string>
+    <string name="valid">تماس معتبر</string>
+    <string name="spoof">تماس جعلی</string>
+    <string name="help_stir">
+        <![CDATA[
+        تماس‌هایی که تأیید STIR/SHAKEN را پاس نمی‌کنند مسدود کنید زیرا احتمالاً جعل هستند. <br>
+        <br>
+        نیاز به <b>Android 11+</b> و <b>پشتیبانی اپراتور</b>. <br>
+        <br>
+        <b>گزینه‌ها:</b> <br>
+        <br>
+        <title><b>شامل تماس‌های تأیید نشده</b></title> <br>
+        همچنین تماس‌های تأیید نشده را مسدود کنید؛ به این معنی که تماس قابل اعتبارسنجی نیست یا اپراتور یا دستگاه شما از تأیید STIR پشتیبانی نمی‌کند. <br>
+        <br>
+        <b>مورد استفاده</b>: <br>
+        <sample>
+          &ensp; برای کشورهایی که تأیید STIR را اعمال می‌کنند، شماره‌های تأیید نشده احتمالاً هرزنامه هستند. <br>
+        </sample>
+        <br>
+        <priority><b>اولویت پیش‌فرض: 0</b></priority> <br>
+        <br>
+        یک <b>مورد استفاده</b> برای سفارشی‌سازی اولویت:<br>
+        <br>
+        1. همیشه مخاطبان را اجازه بدهید. <br>
+          &emsp; - مخاطبان، اولویت <priority>12</priority> <br>
+        2. تماس‌های ناموفق در STIR را مسدود کنید، حتی اگر تکرار شوند. <br>
+          &emsp; - STIR، اولویت <priority>11</priority> <br>
+        3. تماس‌های تکراری را اجازه بدهید. <br>
+          &emsp; - تماس تکراری، اولویت <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        فیلد مورد نیاز <b>الگو</b> در فایل .csv وجود ندارد، برای توضیح بیشتر به راهنمای بالون مراجعه کنید.
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">Pre-filtrado de chamadas</string>
+    <string name="pre_call_screening_is_triggered">Activouse o pre-filtrado de chamadas: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Preprocesa o número entrante antes de que sexa comprobado polas regras, posibilitando modificar as regras sobre a marcha.<br>
+        <br>
+        Este fluxo de traballo activarase automaticamente cunha chamada entrante.<br>
+        <br>
+        Caso de uso: <br>
+        <sample>
+          &ensp; Eliminar caracteres iniciais extra do número de teléfono antes da filtrado,
+          xa que algunhas operadoras admiten números duais nunha única tarxeta SIM. <br>
+        </sample>
+        <br>
+        Unha configuración típica:<br>
+        - Pre-filtrado de chamadas <br>
+        - Modificar Número
+        ]]>
+    </string>
+    <string name="action_modify_number">Modificar Número</string>
+    <string name="modify_number_template">O número entrante %s modifícase a %s.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Modifica o número de chamada entrante antes de que sexa comprobado polas regras.<br>
+        <br>
+        <title><b>Un caso de uso</b>:</title><br>
+        &ensp; Algúns operadores de rede móbil admiten números duais para a mesma tarxeta SIM, engaden díxitos iniciais adicionais ao número secundario.<br>
+        &ensp;   Por exemplo: 3312345679 pode converterse en <sample>123</sample>3312345679. <br>
+        &ensp; O <sample>123</sample> inicial debe ser eliminado antes de ser comprobado. <br>
+        <br>
+        <title><b>Unha configuración típica:</b></title> <br>
+        - <b>Antes do filtrado de chamadas</b> <br>
+        - <b>Substituír Número</b> <br>
+        &emsp; de: <sample>^123</sample> <br>
+        &emsp; a: <sample>deixar baleiro</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">Bloqueado</string>
+    <string name="allowed">Permitido</string>
+    <string name="help_notification">
+        <![CDATA[
+        As canles de notificación integradas: <br>
+        <br>
+        <title><b>Ningunha</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; Ningunha notificación en absoluto. <br>
+        <br>
+        <title><b>Baixa</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Aparece na barra de estado e na sombra de notificacións. <br>
+        <br>
+        <title><b>Media</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Aparece na barra de estado e na sombra de notificacións cun son. <br>
+        <br>
+        <title><b>Alta</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Aparece na barra de estado, na sombra de notificacións e como ventá emerxente cun son. <br>
+        <br>
+        <title><b>Alta Silenciada</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; É similar a <b>Alta</b> pero silencia o son. <br>
+        &ensp; É ideal para un <highlight><b>Chat de SMS</b></highlight> activo onde os sons continuos poden ser molestos. <br>
+          Considérase <highlight><b>Chat de SMS</b></highlight> activo cando a pantalla está desbloqueada e a aplicación de SMS está aberta en primeiro plano. <br>
+        ]]>
+    </string>
+    <string name="none">Ningunha</string>
+    <string name="low">Baixa</string>
+    <string name="high">Alta</string>
+    <string name="sms_chat">Chat de SMS</string>
+    <string name="call_channel">Canle de Chamada</string>
+    <string name="sms_channel">Canle de SMS</string>
+    <string name="channel_id">ID da Canle</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        Este ID aparecerá na configuración do sistema como a canle de notificación. <br>
+        <br>
+        Unha vez creado, o ID non se pode editar.
+        ]]>
+    </string>
+    <string name="channel_importance">Importancia</string>
+    <string name="channel_group">Grupo de Canles</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        Cando se deixa baleiro, as notificacións agrúpanse automaticamente en tres categorías:<br>
+        <br>
+        - Chamada spam <br>
+        - SMS spam <br>
+        - SMS válidos <br>
+        <br>
+        Se se especifica un grupo, agruparanse por separado.
+        ]]>
+    </string>
+    <string name="mute">Silenciar</string>
+    <string name="sound">Son</string>
+    <string name="help_sound">
+        <![CDATA[
+        O son só se pode establecer ao crear unha nova canle;
+         unha vez creada, só se pode modificar na configuración do sistema. <br>
+        <br>
+        <b>Son Personalizado</b><br>
+        Algúns teléfonos permiten a importación directa de tons de chamada personalizados a través da aplicación.
+        Para outros, importe a través da configuración do sistema e despois selecciónelo na aplicación. <br>
+        ]]>
+    </string>
+    <string name="default_">Predeterminado</string>
+    <string name="select_notification_sound">Seleccionar son de notificación</string>
+    <string name="unknown">Descoñecido</string>
+    <string name="icon_color">Cor da Icona</string>
+    <string name="confirm_to_delete">Confirmar para eliminar?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Crear unha nova canle de notificación. <br>
+        <br>
+        <highlight><b>Preme longamente</b></highlight> nunha canle de notificación nesta lista despregable para editala.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        Esta canle está sendo usada actualmente polas seguintes regras. <br>
+        <br>
+        %s<br>
+        <br>
+        Asegúrate de actualizalas despois de eliminar esta canle. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        A canle de notificación será silenciada á forza, aínda que estea configurada con alta importancia.
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">Cor do LED</string>
+    <string name="help_led_color">
+        <![CDATA[
+        A cor da luz só se pode establecer ao crear unha nova canle;
+         unha vez creada, só se pode modificar na configuración do sistema. <br>
+        ]]>
+    </string>
+    <string name="icon">Icona</string>
+    <string name="automatic">Auto</string>
+    <string name="medium">Media</string>
+    <string name="high_muted">Alta Silenciada</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        A importancia só se pode establecer ao crear unha nova canle;
+         unha vez creada, só se pode modificar na configuración do sistema. <br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">Toca o texto ARGB para editalo manualmente.</string>
+</resources>

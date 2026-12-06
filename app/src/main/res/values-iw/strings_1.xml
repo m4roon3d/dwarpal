@@ -1,0 +1,61 @@
+<resources>
+    <string name="app_name">Dwarpal</string>
+    <string name="setting">הגדרות</string>
+    <string name="call">שיחה</string>
+    <string name="sms">SMS</string>
+    <string name="enable">הפעל</string>
+    <string name="sms_content_pattern">תוכן הודעה</string>
+    <string name="invalid_regex_pattern">ביטוי רגולרי לא חוקי</string>
+    <string name="pattern_contain_invisible_characters">נמצאו תווים בלתי נראים</string>
+    <string name="pattern_contain_leading_zeroes">אין צורך להוסיף 0 מוביל, הם יוסרו לפני הבדיקה.</string>
+    <string name="pattern_contain_leading_plus">אין צורך להוסיף + מוביל, הם יוסרו לפני הבדיקה.</string>
+    <string name="check_balloon_for_explanation">בדוק את העזרה של \'כללי מספרים\' להסבר מפורט.</string>
+    <string name="invalid_number">מספר לא חוקי</string>
+    <string name="description">תיאור</string>
+    <string name="new_">חדש</string>
+    <string name="delete">מחק</string>
+    <string name="clear">נקה</string>
+    <string name="test">בדיקה</string>
+    <string name="save">שמור</string>
+    <string name="content">תוכן</string>
+    <string name="priority">עדיפות</string>
+    <string name="deleted_filter">(כלל שנמחק)</string>
+    <string name="apply_to">החל על</string>
+    <string name="undelete">שחזר</string>
+    <string name="passed_by_default">עבר כברירת מחדל</string>
+    <string name="copy">העתק</string>
+    <string name="quick_copy">העתקה מהירה</string>
+    <string name="yes">כן</string>
+    <string name="no">לא</string>
+    <string name="ok">אישור</string>
+    <string name="cancel">ביטול</string>
+    <string name="miscellaneous">שונות</string>
+    <string name="quick_settings">הגדרות מהירות</string>
+    <string name="regex_settings">הגדרות ביטוי רגולרי</string>
+    <string name="backup">גיבוי</string>
+    <string name="import_">ייבוא</string>
+    <string name="export">ייצוא</string>
+    <string name="config_json">JSON תצורה</string>
+    <string name="imported_successfully">יובא בהצלחה</string>
+    <string name="import_fail">הייבוא נכשל</string>
+    <string name="exported_successfully">יצא בהצלחה</string>
+    <string name="export_fail">שגיאה בייצוא</string>
+    <string name="prompt_go_to_permission_setting">
+        <![CDATA[
+        תכונה זו דורשת הרשאה:<br>
+        <br>
+        <title>%s</title><br>
+        <br>
+        יש להפעיל אותה ידנית בהגדרות המערכת.<br>
+        לפתוח את דף ההגדרות?
+        ]]>
+    </string>
+    <string name="emergency_call">שיחת חירום</string>
+    <string name="label_number_rules">כללי מספרים</string>
+    <string name="number_rule">כלל מספר</string>
+    <string name="label_content_rules">כללי הודעות</string>
+    <string name="content_rule">כלל הודעה</string>
+    <string name="recent_apps">אחרונות</string>
+    <string name="contacts">אנשי קשר</string>
+    <string name="non_contacts">לא-אנשי קשר</string>
+</resources>

@@ -1,0 +1,93 @@
+<resources>
+    <string name="perm_write_settings">Ubah Pengaturan</string>
+    <string name="ringtone">Nada Dering</string>
+    <string name="call_to_test_ringtone">Lakukan panggilan sungguhan untuk menguji nada dering.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Atur nada dering yang berbeda untuk panggilan yang diizinkan oleh fitur yang berbeda.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Targetkan satu atau lebih aturan regex berdasarkan deskripsi. <br>
+        <br>
+        Misalnya, untuk menerapkan ini hanya pada aturan regex <sample><b>Work</b></sample>,
+        masukkan <sample><b>Work</b></sample> di sini. <br>
+        <br>
+        Ketuk <title>ikon di depan</title> untuk memilih aturan alih-alih mengetikkan deskripsinya secara manual.
+    ]]>
+    </string>
+
+    <string name="custom">Kustom</string>
+    <string name="quick_tile">Ubin Cepat</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Ikat alur kerja ke Ubin Pengaturan Cepat. Pada panggilan masuk, alur kerja akan dieksekusi
+         jika ubin aktif. <br>
+        <br>
+        Ini dapat digunakan untuk mengubah pengaturan dengan cepat, perubahan akan terjadi sementara di memori dan
+        tidak akan tersimpan dalam konfigurasi. <br>
+        <br>
+        <b>Contoh:</b> <br>
+        Gunakan ubin untuk mengaktifkan/menonaktifkan aturan ekspresi reguler, atur seperti: <br>
+        - Ubin Cepat <br>
+        - Temukan Aturan <br>
+        - Ubah Aturan <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">Ubin cepat kustom aktif.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Sesuaikan nada dering untuk aturan regex, nada dering yang ditentukan akan diputar saat panggilan
+        diizinkan oleh aturan ini. <br>
+        <br>
+        <b>Kasus penggunaan:<b> <br>
+        <sample>
+        &ensp; Atur nada dering yang berbeda untuk kontak tertentu, rentang nomor, atau panggilan berulang.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">Pengaturan Jarak Jauh</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Mengonfigurasi aplikasi dari jarak jauh untuk lansia. <br>
+        <br>
+        <b>Cara kerjanya:</b> <br>
+        Alur kerja ini secara otomatis mengunduh dan menerapkan file cadangan dari URL yang ditentukan setiap hari. <br>
+        Ketika Anda ingin memperbarui sesuatu dari jarak jauh, cukup unggah file cadangan baru, itu akan diterapkan secara otomatis. <br>
+        <br>
+        <b>Tips:</b> <br>
+        Anda dapat meng-host file cadangan di GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">Ganti ini</string>
+    <string name="tag_name">Nama Tag</string>
+    <string name="parse_type">Tipe Penguraian</string>
+    <string name="failed_to_parse_tag">Gagal mengurai tag.</string>
+    <string name="tag_generated">Tag kustom dihasilkan: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        Nama tag tidak boleh dimulai dengan {, tidak perlu menambahkan tanda kurung kurawal.
+    ]]>
+    </string>
+    <string name="retry">Coba Lagi</string>
+    <string name="retry_attempt">Mencoba lagi (Percobaan %s/%s)…</string>
+    <string name="retry_times">Jumlah Percobaan</string>
+    <string name="retry_delay_millis">Jeda Percobaan (Millis)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Unduh nomor spam dari <a href="%s">snapshot</a> %s dan impor ke basis data lokal. <br>
+        <br>
+        Alur kerja berjalan setiap hari, mengunduh dataset lengkap 90 hari pada eksekusi pertama, kemudian hanya melakukan pembaruan inkremental pada eksekusi berikutnya. <br>
+        <br>
+        <warn><b>Catatan:</b></warn> <br>
+        <sample>&ensp; Dataset biasanya diperbarui setiap hari kerja sekitar tengah hari waktu Timur. </sample><br>
+        <br>
+        Jadi dijadwalkan pada pukul 18:00, karena dataset diharapkan tersedia pada saat itu. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Kolom yang wajib diisi %s tidak ada. Anda dapat menggunakan header %s untuk kolom nomor telepon, atau memetakan header yang ada ke %s di \"Parse CSV\".
+    </string>
+</resources>

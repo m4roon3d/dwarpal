@@ -1,0 +1,180 @@
+<resources>
+    <string name="auto_report">Denúncia automàtica</string>
+    <string name="manual_report">Denúncia manual</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    Denuncia automàticament el número si és bloquejat per les raons següents: <br>
+    <br>
+    &ensp; - <error>No-contactes</error> <br>
+    &ensp; - <error>STIR/SHAKEN</error> certificació <br>
+    &ensp; - <error>Regex de números</error> <br>
+    <br>
+    Això no afecta la denúncia manual.
+    ]]>
+    </string>
+    <string name="action_parse_csv">Analitzar CSV</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        Analitzeu bytes de dades csv a una llista de números. <br>
+        <br>
+        La columna que conté els números <b>ha de</b> anomenar-se <title><b><no_translate>pattern</no_translate></b></title>. <br>
+        <br>
+        Per a fitxers csv de tercers amb noms de capçalera diferents, mapegeu-los a
+        <title><b><no_translate>pattern</no_translate></b></title> utilitzant el <b>Mapatge de Columnes</b>. <br>
+        <br>
+        Per exemple: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>Nota</b></warn> <br>
+        Per analitzar fitxers de text pla sense capçaleres de columna, utilitzeu <b>Extreure amb Regex</b> en lloc d\'aquest.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        Analitzeu bytes de dades xml utilitzant <title>xpath</title> i genereu una llista de números.
+        ]]>
+    </string>
+    <string name="action_parse_xml">Analitzar XML</string>
+    <string name="action_regex_extract">Extreure amb Regex</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        Cerqueu un patró regex en el text, trobeu totes les ocurrències i genereu una llista de números. <br>
+        <br>
+        Això també es pot utilitzar per analitzar fitxers de text pla amb un número per línia. <br>
+        <br>
+        Per exemple, analitzeu el text: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        amb regex: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        Envieu una sol·licitud HTTP i recupereu la resposta com a bytes de dades.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        Exporteu la configuració actual com a bytes de dades.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        Apliqueu la configuració des de bytes de dades.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        Llegiu bytes de dades d\'un fitxer.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        Escriviu bytes de dades a un fitxer.
+        ]]>
+    </string>
+    <string name="action_find_rules">Cerca regles</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        Cerca una o diverses regles regex que coincideixin amb una descripció particular.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        Modifica els atributs d\'una o més regles. <br>
+        <br>
+        Segons el tipus de disparador del flux de treball, les regles es poden modificar de forma permanent o temporal. <br>
+        <br>
+        Atributs modificables: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; L\'expressió regular <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; La descripció <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; La prioritat <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: Bloqueja, <no_translate>false</no_translate>: permet <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; Aplica a: <br>
+        &ensp; 1: trucada, 2: SMS, 3: ambdós, 0: desactiva <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; La cadena d\'ID del canal de notificació<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: rebutjar, 1: silenciar, 2: penjar <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… O <no_translate>null</no_translate> per a qualsevol SIM.
+        ]]>
+    </string>
+    <string name="action_modify_rules">Modifica regles</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        Afegiu una llista de números a la base de dades de trucades spam.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        Genereu una nova regla regex. <br>
+        <br>
+        Per exemple: <br>
+        <sample>
+        &ensp; Després d\'analitzar el CSV, combineu tots els números en una sola regla regex.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        Genereu múltiples regles regex. <br>
+        <br>
+        Per exemple: <br>
+        &ensp; Genereu una regla regex independent per a cada línia del fitxer CSV.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        Normalitzeu patrons numèrics de fonts de tercers al format regex. <br>
+        <br>
+        Per exemple, per mapejar <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        a <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        Afegiu dues accions de <b>Substituir Número</b>: <br>
+        &ensp; - Substituïu `<error>(\\+)</error>` per ``<br>
+        &ensp; - Substituïu `<error>(#)</error>` per `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">Substituir Número</string>
+    <string name="action_import_as_regex_rule">Importa com una Regla Regex</string>
+    <string name="action_import_as_multiple_regex_rules">Importa com Múltiples Regles Regex</string>
+    <string name="duration_in_minutes">Durada (minuts)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        Toca el botó <highlight>Prova</highlight> per executar manualment aquest flux de treball.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        Automatitza les execucions de tasques en horaris basats en el temps. <br>
+        <br>
+        Casos d\'ús: <br>
+        &ensp; - <sample>Descarrega números de spam del registre FTC-DNC cada dia.</sample> <br>
+        <br>
+        &ensp; - <sample>Còpia de seguretat automàtica cada dia i conserva només les últimes 7 còpies de seguretat.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">Activador</string>
+    <string name="delay_in_seconds">Retard (segons)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        Aquesta funció canvia temporalment el to de trucada predeterminat del sistema abans que comenci a sonar i el torna a restablir després de <highlight>%d segons</highlight>, moment en què s\'espera que hagi començat la trucada. <br>
+        <br>
+        Alguns telèfons ofereixen funcions com <b>Vibrar primer i després sonar</b> que poden endarrerir la trucada, per exemple, 6 segons. En aquest cas, augmenta aquest retard en conseqüència.
+        ]]>
+    </string>
+</resources>

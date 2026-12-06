@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        כאשר מופעל, כל השיחות (הודעות) יאושרו בתקופה זו. בדרך כלל אין שיחות ספאם בלילה. <br>
+        <br>
+        אם שעת ההתחלה גדולה משעת הסיום, לדוגמה, 20:00 -> 07:00, הכוונה היא לתקופה מ-20:00 בערב עד 07:00 בבוקר למחרת. <br>
+        <br>
+        <priority><b>עדיפות: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            סימונים אלה משנים את התנהגות ההתאמה של הביטוי הרגולרי. <br>
+            <br>
+
+            <title><b>מספר גולמי</b></title>: <br>
+            &ensp; כשאפשרות זו מופעלת, המספר לא יעבור אופטימיזציה, <highlight><b>+</b></highlight>
+            ו-<highlight><b>אפסים מובילים</b></highlight> יישארו, שימושי להבחנה בין מספרים מקומיים. <br>
+            <br>
+
+            <title><b>התעלם מקידומת מדינה</b></title>: <br>
+            &ensp; כשאפשרות זו מופעלת, <error>+</error> המוביל ו-<error>קידומת המדינה</error>
+             יוסרו ממספר בינלאומי. <br>
+            <br>
+            לדוגמה, גם <error>+33</error><highlight>12345</highlight> וגם
+            <error>+44</error><highlight>12345</highlight> יהפכו ל-<highlight>12345</highlight>,
+            דבר המאפשר לך להשתמש בביטוי רגולרי פשוט יותר `123.*` במקום `(33|44)*123.*` כדי להתאים למספרים בינלאומיים. <br>
+            <br>
+
+            <title><b>תלוי רישיות</b></title>:<br>
+            &ensp; כברירת מחדל, התאמת הביטוי הרגולרי אינה תלוית רישיות, <highlight><b>a</b></highlight>
+              יתאים גם ל-<highlight><b>a</b></highlight> וגם ל-<highlight><b>A</b></highlight>. <br>
+            &ensp; הפעל אפשרות זו כדי שההתאמה תהיה תלוית רישיות. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>מספר גולמי</item>
+        <item>התעלם מקידומת מדינה</item>
+        <item>תלוי רישיות</item>
+    </string-array>
+    <string name="disable_number_optimization">ניתן לבטל אופטימיזציה זו באמצעות דגל ה-regex \"מספר גולמי\", הקש על סמל הדגל בצד ימין כדי להפעיל אותו.</string>
+</resources>

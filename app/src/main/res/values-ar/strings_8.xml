@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">قاعدة البيانات</string>
+    <string name="total">المجموع</string>
+    <string name="replace_from">من</string>
+    <string name="replace_to">إلى</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        سيتم حظر الأرقام في قاعدة البيانات هذه.<br>
+        <br>
+        يمكنك دمج أي قاعدة بيانات عامة، أو حتى عدة قواعد بيانات، كما يمكنك استيراد أرقام من ملفات محلية.<br>
+        <br>
+        تحقق من قسم \"الأتمتة\" أدناه لمعرفة كيفية جدولة مهمة استيراد تلقائي.<br>
+        <br>
+        ينطبق هذا على كل من المكالمات ورسائل SMS.<br>
+        <br>
+        <priority><b>الأولوية الافتراضية: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        ستنتهي صلاحية أرقام الرسائل غير المرغوب فيها في قاعدة البيانات بعد N يومًا، وستحذف السجلات منتهية الصلاحية تلقائيًا.<br>
+        <br>
+        عند تعطيل هذا الخيار، لن تحذف الأرقام تلقائيًا أبدًا.
+        ]]>
+    </string>
+    <string name="customize">تخصيص</string>
+    <string name="workflow">سير العمل</string>
+    <string name="workflows">مسارات العمل</string>
+    <string name="automation">أتمتة</string>
+    <string name="help_workflows">
+        <![CDATA[
+        يمكن استخدام سير العمل لتشغيل المهام تلقائيًا، ويمكن تشغيله بواسطة جدول زمني أو أحداث. <br>
+        <br>
+        توجد إعدادات مسبقة لإعداد سريع، يمكنك أيضًا بناءه من الصفر، أو استيراده من ملف JSON تمت مشاركته من مستخدمين آخرين.<br>
+        <br>
+        نصيحة:<br>
+        <b>اضغط مطولًا</b> على سير عمل لعرض قائمة السياق. ستعرض مسارات العمل المستندة إلى الوقت أيضًا سجل آخر تنفيذ ووقت التشغيل التالي.
+        ]]>
+    </string>
+    <string name="manual">يدوي</string>
+
+    <string name="bot_preset_auto_backup">نسخ احتياطي تلقائي</string>
+
+    <string name="action_prune_history_record">تنظيف السجل</string>
+    <string name="action_http_request">طلب HTTP</string>
+    <string name="action_prune_database">تنظيف قاعدة البيانات</string>
+    <string name="action_backup_export">تصدير النسخ الاحتياطي</string>
+    <string name="action_backup_import">استيراد النسخ الاحتياطي</string>
+    <string name="action_read_file">قراءة ملف</string>
+    <string name="action_write_file">كتابة ملف</string>
+    <string name="action_import_to_spam_db">استيراد إلى قاعدة بيانات الرسائل غير المرغوب فيها</string>
+    <string name="action_modify_rules_placeholder">
+        سلسلة JSON، على سبيل المثال:\n
+        {\n
+        \"flags\": 0, // Disable the rule\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+
+    <string name="help_action_prune_database">حذف الأرقام منتهية الصلاحية من قاعدة بيانات الرسائل غير المرغوب فيها.</string>
+    <string name="help_action_prune_history_records">حذف سجلات السجل منتهية الصلاحية.</string>
+</resources>

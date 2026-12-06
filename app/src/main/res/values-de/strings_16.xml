@@ -1,0 +1,52 @@
+<resources>
+    <string name="help_report_number">
+        <![CDATA[
+        Hier konfigurierte APIs werden sowohl für die automatische als auch für die manuelle Meldung verwendet.<br>
+        <br>
+        <h6><title>- Datenschutz</title></h6>
+        Die API-Endpunkte sehen Ihre:<br>
+        <br>
+         &ensp; - IP-Adresse<br>
+         &ensp; - TLS- und TCP-Fingerabdrücke (die Ihre Android-Version offenbaren können)<br>
+         &ensp; - Die gemeldete Rufnummer (einschließlich Ihrer Landesvorwahl)<br>
+        <br>
+        Nichts anderes wird gemeldet.<br>
+        <br>
+        <h6><title>- Manuelle Meldung</title></h6>
+		Wenn hier eine API aktiviert ist, tippen Sie auf eine Rufnummer im Anrufverlauf; es wird ein Melde-Button angezeigt.<br>
+		<br>
+		Die Rufnummer wird an <b>alle</b> APIs gemeldet.<br>
+		<br>
+        <h6><title>- Automatische Meldung</title></h6>
+		<minor><b>Meldeverzögerung</b></minor><br>
+		&ensp; - <b>SMS</b> wird immer sofort automatisch gemeldet. <br>
+        &ensp; - Wenn ein <b>Anruf</b> blockiert wird, gibt es einen <b>einstündigen</b> Zeitpuffer, bevor er gemeldet wird.
+        Wenn die Rufnummer später aufgrund von Wiederholungen, Rückrufen oder dem Hinzufügen zu den Kontakten
+        innerhalb dieses Zeitpuffers zugelassen wird, wird sie als Nicht-Spam betrachtet und die Meldung wird abgebrochen.<br>
+        <br>
+		<minor><b>Meldungsart</b></minor><br>
+		1. Es <error><b>wird nicht</b></error> gemeldet:<br>
+        <br>
+        - <error>Erlaubte Einträge</error><br>
+        - <error>Testen</error><br>
+        Und Einträge blockiert durch:<br>
+        - <error>Datenbank</error><br>
+        - <error>Besprechungsmodus</error><br>
+        - <error>Sofortabfrage</error> (um zu verhindern, dass die Rufnummer des API-Endpunkts an andere Wettbewerber weitergegeben wird)<br>
+        <br>
+		2. Es <highlight><b>wird</b></highlight> Einträge melden, die blockiert wurden durch:<br>
+        <br>
+        - <highlight>Nicht-Kontakt</highlight><br>
+        - <highlight>STIR-Attestierung</highlight><br>
+        - <highlight>Regex</highlight><br>
+        <br>
+		3. Eine Ausnahme:<br>
+		<br>
+        Wenn ein Anruf durch die <highlight>Datenbank</highlight> blockiert wird und die Rufnummer ursprünglich durch eine API-Abfrage hinzugefügt wurde,
+         wird sie an diese API zurückgemeldet, um die Bewertung zu erhöhen. <br>
+        <br>
+         Wenn die Rufnummer beispielsweise durch
+          eine API-Abfrage von <u>check.com</u> hinzugefügt wurde, wird sie nur an <u>check.com</u> gemeldet, nicht an <u>others.com</u>. <br>
+        ]]>
+    </string>
+</resources>

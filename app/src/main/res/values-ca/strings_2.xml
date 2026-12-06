@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Contacte</string>
+    <string name="non_contact">No contacte</string>
+    <string name="contact_name">Nom del contacte</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Permetre números de contacte. <br>
+        <br>
+        S\'aplica tant a trucades com a missatges SMS. <br>
+        <br>
+        <priority><b>Prioritat per defecte</b></priority>: <br>
+        &ensp; Permetre: <priority><b>10</b></priority> <br>
+        &ensp; Bloquejar: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Inclou No Verificat</string>
+    <string name="unverified">No verificat</string>
+    <string name="valid">Trucada vàlida</string>
+    <string name="spoof">Trucada falsa</string>
+    <string name="help_stir">
+        <![CDATA[
+        Bloqueja trucades que fallin l\'attestació STIR/SHAKEN ja que són molt probablement falsificades. <br>
+        <br>
+        Requereix <b>Android 11+</b> i <b>suport de l\'operador</b>. <br>
+        <br>
+        <b>Opcions:</b> <br>
+        <br>
+        <title><b>Incloure no verificades</b></title> <br>
+        Bloqueja també trucades no verificades, la qual cosa significa que la trucada no es pot validar, o que l\'operador o el teu dispositiu no admeten l\'attestació STIR. <br>
+        <br>
+        <b>Cas d\'ús</b>: <br>
+        <sample>
+          &ensp; Per a països que imposen l\'attestació STIR, els números no verificats són probablement spam. <br>
+        </sample>
+        <br>
+        <priority><b>Prioritat per defecte: 0</b></priority> <br>
+        <br>
+        Un cas d\'ús per personalitzar la prioritat:<br>
+        <br>
+        1. Permet sempre els contactes. <br>
+          &emsp; - Contactes, prioritat <priority>12</priority> <br>
+        2. Bloqueja trucades que fallin STIR, fins i tot si es repeteixen. <br>
+          &emsp; - STIR, prioritat <priority>11</priority> <br>
+        3. Permet trucades que es repeteixen. <br>
+          &emsp; - Trucada repetida, prioritat <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Falta el camp obligatori <b>pattern</b> al fitxer .csv, consulteu l\'ajuda emergent per obtenir una explicació detallada.
+        ]]>
+    </string>
+</resources>

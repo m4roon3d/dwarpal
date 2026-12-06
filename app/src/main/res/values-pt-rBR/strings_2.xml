@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Contatos</string>
+    <string name="non_contact">Não Contatos</string>
+    <string name="contact_name">Nome do contato</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Permitir números de contato. <br>
+        <br>
+        Aplica-se tanto a chamadas quanto a mensagens SMS. <br>
+        <br>
+        <priority><b>Prioridade padrão</b></priority>: <br>
+        &ensp; Permitir: <priority><b>10</b></priority> <br>
+        &ensp; Bloquear: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Incluir Não Verificados</string>
+    <string name="unverified">Não Verificado</string>
+    <string name="valid">Chamada Válida</string>
+    <string name="spoof">Chamada Falsa</string>
+    <string name="help_stir">
+        <![CDATA[
+        Bloqueie chamadas que falham na atestação STIR/SHAKEN, pois são muito provavelmente falsificadas. <br>
+        <br>
+        Requer <b>Android 11+</b> e <b>suporte da operadora</b>. <br>
+        <br>
+        <b>Opções:</b> <br>
+        <br>
+        <title><b>Incluir Não Verificados</b></title> <br>
+        Também bloqueie chamadas não verificadas, o que significa que a chamada não pode ser validada, ou que a operadora ou seu dispositivo não suportam a atestação STIR. <br>
+        <br>
+        <b>Caso de uso</b>: <br>
+        <sample>
+          &ensp; Para países que exigem atestação STIR, números não verificados são provavelmente spam. <br>
+        </sample>
+        <br>
+        <priority><b>Prioridade padrão: 0</b></priority> <br>
+        <br>
+        Um <b>caso de uso</b> para personalizar a prioridade:<br>
+        <br>
+        1. Sempre permitir contatos. <br>
+          &emsp; - Contatos, prioridade <priority>12</priority> <br>
+        2. Bloquear chamadas que falham STIR, mesmo que se repitam. <br>
+          &emsp; - STIR, prioridade <priority>11</priority> <br>
+        3. Permitir chamadas que se repetem. <br>
+          &emsp; - Chamada repetida, prioridade <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Campo obrigatório <b>pattern</b> ausente no arquivo .csv, verifique a dica de ferramenta do balão para uma explicação detalhada.
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">Журнали історії</string>
+    <string name="repeat">Повтор</string>
+    <string name="repeat_interval_min">Інтервал повтору (хв)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        Повторюється до підтвердження, щоб ви ніколи не пропустили важливі сповіщення. <br>
+        <br>
+        <warn>Примітка</warn> <br>
+        Це неодноразово пробуджує телефон і може призвести до збільшення споживання заряду батареї.
+        ]]>
+    </string>
+    <string name="schedule_alarm">Запланувати будильник</string>
+    <string name="search_engine">Пошукова система</string>
+    <string name="search_online">Шукати в Інтернеті</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; Вхідний номер
+        ]]>
+    </string>
+    <string name="sending_request">Надсилання запиту…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        Увімкнути автозвіт виключно для певних правил регулярних виразів шляхом зіставлення з <highlight><b>описом</b></highlight> правила. <br>
+        <br>
+        Приклад: <br>
+        &ensp; Правило 1: <error>.*won.*claim.*</error> <br>
+        &emsp; Опис: <highlight><b>scam</b></highlight> <br>
+        &ensp; Правило 2: <error>.*balance.*bank.*</error> <br>
+        &emsp; Опис: <highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; Встановлення цього фільтра на <minor><b>scam</b></minor> гарантує, що автоматично звітуватиметься лише про виклики, заблоковані правилом 1. <br>
+        <br>
+        Параметр за замовчуванням <minor><b>.*</b></minor> вмикає автозвіт для викликів, заблокованих будь-яким правилом регулярного виразу. <br>
+        <br>
+        Порада: <br>
+        Це поле регулярного виразу, зіставляйте декілька правил за допомогою шаблону на зразок <minor>(scam|ads|political)</minor>.
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        Записи зберігаються лише для робочих процесів із типом тригера <highlight>Розклад</highlight>.
+        ]]>
+    </string>
+    <string name="api_tokens">Токени API</string>
+    <string name="local_ai">Локальний ШІ</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        Класифікуйте деякі SMS-повідомлення вручну, щоб навчити власний спам-фільтр, працює повністю локально. <br>
+        <br>
+        Алгоритм: Комплементарний наївний байєсівський класифікатор (Complement Naive Bayes). <br>
+        <br>
+        <priority><b>Пріоритети:</b></priority> <br>
+        &ensp; <priority><b>1</b></priority> для <highlight>дозволу</highlight> <br>
+        &ensp; <priority><b>-1</b></priority> для <error>блокування</error> <br>
+        Ці значення за замовчуванням нижчі, ніж у таких фільтрів, як
+          <highlight>Контакти</highlight>(<priority><b>10</b></priority>) та <error>Правила регулярних виразів</error>(<priority><b>0</b></priority>),
+        які мають перевагу завдяки своїй вищій надійності.
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        Навчіть щонайменше 10 повідомлень, включаючи як мінімум 1 повідомлення <highlight>хам</highlight> (не-спам) (наприклад, OTP). Чим більше зразків ви навчите, тим точнішим буде фільтр. <br>
+        <br>
+        <minor><b>Навчання</b></minor> <br>
+        <br>
+        1. Показує близько 1000 останніх SMS-повідомлень від невідомих номерів,
+          повідомлення від контактів виключаються, оскільки вони завжди дозволені. <br>
+        <br>
+        2. Змахніть записи для навчання моделі. <br>
+        &emsp; Змахнути <error>ліворуч</error> — позначити як <error>спам</error> <br>
+        &emsp; Змахнути <highlight>праворуч</highlight> — позначити як <highlight>хам</highlight> <br>
+        &emsp; <sample>Натиснути</sample> — зняти позначку <br>
+        &ensp; Кожне змахування миттєво навчає модель, <b>колір рамки</b> вказує на її класифікацію. <br>
+        <br>
+        3. Натисніть кнопку <highlight><b>Тест</b></highlight>, усі повідомлення будуть класифіковані навченою моделлю. <br>
+        <br>
+        4. Перевірте <b>колір тексту</b>. Якщо є помилки, спробуйте навчити більше зразків. <br>
+        &ensp; Числа вигляду <sample>0.5000</sample> вказують на ймовірність спаму.
+        ]]>
+    </string>
+    <string name="spam">Спам</string>
+    <string name="ham">Хам (не-спам)</string>
+    <string name="unlabeled">Без позначки</string>
+    <string name="search">Пошук</string>
+    <string name="train_it_first">Модель ще не навчена, спочатку навчіть її.</string>
+    <string name="training">Навчання</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        Це назавжди видалить навчену модель та <error><b>УСІ ручні класифікації</b></error>.<br>
+        <br>
+        Продовжити?
+        ]]>
+    </string>
+    <string name="conflicts">Конфлікти</string>
+</resources>
+

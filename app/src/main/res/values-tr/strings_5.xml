@@ -1,0 +1,97 @@
+<resources>
+    <string name="dialed_number">Aranan</string>
+    <string name="find_apps">Uygulamaları Bul</string>
+
+    <string name="confirm_delete_all_rule">Tüm Kuralları silmek istediğinizi onaylıyor musunuz?</string>
+
+    <string name="notification">Bildirim</string>
+    <string name="type">Tür</string>
+
+    <plurals name="days">
+        <item quantity="one">%d Gün</item>
+        <item quantity="two">%d Gün</item>
+        <item quantity="few">%d Gün</item>
+        <item quantity="many">%d Gün</item>
+        <item quantity="other">%d Gün</item>
+    </plurals>
+    <string name="min">Dk.</string>
+    <string name="within_minutes">Dakika İçinde</string>
+    <string name="within_days">Gün İçinde</string>
+    <string name="phone_number">Telefon Numarası</string>
+    <string name="phone_number_abbrev">Numara</string>
+    <string name="sms_content">SMS İçeriği</string>
+    <string name="regex_flags">Düzenli İfade Bayrakları</string>
+    <string name="off_time">Kapalı Zaman</string>
+    <string name="schedule">Takvim</string>
+    <string name="workday">Çalışma Günü</string>
+    <string name="weekend">Hafta Sonu</string>
+    <string name="entire_day">Tüm Gün</string>
+    <string name="block_type">Blok Türü</string>
+    <string name="for_particular_number">Numara için</string>
+    <string name="help_for_particular_number">Açık olduğunda, kural yalnızca hem numara hem de içerik eşleştiğinde uygulanır.</string>
+    <string name="help_dialed">
+        <![CDATA[
+        Daha önce aranan numaralardan gelen aramalara izin ver.<br>
+        <br>
+        <b>Seçenekler:</b><br>
+        <br>
+        <h6><title>- Zaman Aralığı</title></h6>
+        &ensp; - <minor>Tüm Zaman</minor> <br>
+        &emsp; Daima aranan numaralara izin ver.<br>
+        &ensp; - <minor>X Gün İçinde</minor> <br>
+        &emsp; X günden önce gerçekleşen aramalar dikkate alınmaz.<br>
+        <br>
+        <h6><title>- SMS Dahil</title></h6>
+        Etkinleştirildiğinde, o numaraya yapılan mesajlaşmalar da sayılır.<br>
+        <br>
+        <priority><b>Öncelik: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        Listede bulunan herhangi bir uygulama yakın zamanda kullanıldıysa, herhangi bir arama geçerli olur.<br>
+        <br>
+        Kullanım durumu:<br>
+        <sample>
+          &ensp; Bir PizzaApp siparişi, restoran kapanışı nedeniyle anında geri ödeme aramasını tetikler, PizzaApp burada etkinleştirilmişse bu arama geçerli olur. <br>
+        </sample>
+        <br>
+        Varsayılan ayar <highlight><b>5 Dak</b></highlight> tüm aramaların geçerli olmasını sağlar, eğer uygulamalardan herhangi biri 5 dakika içinde kullanıldıysa, \"<b>kullanıldı</b>\" ifadesi şunları kapsar: <highlight>etkinleştirildi, devre dışı bırakıldı, küçültüldü veya kapatıldı</highlight>.<br>
+        <br>
+        Yalnızca aramalara uygulanır, mesajlara uygulanmaz. <br>
+        <br>
+        <priority><b>Öncelik: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_hang_up_delay">Arama kapatılmadan önceki gecikme.</string>
+    <string-array name="block_type_list">
+        <item>Reddet</item>
+        <item>Sessize Al</item>
+        <item>Kapat</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>Reddet</b></title>: <br>
+         Reddetme düğmesine basmakla aynıdır. Tamamen sessiz çalışır, kilit ekranı açılmaz.<br>
+        <br>
+        - <title><b>Sessize Al</b></title>: <br>
+        Arama sizin tarafınızda anında reddedilir ancak arayan kişi için çalmaya devam eder, böylece müsait olmadığınız izlenimi oluşur. <br>
+        <br>
+        Bu, tekrarlanan spam aramalarını azaltmaya da yardımcı olabilir. Arama süresini uzatarak onları daha az verimli hale getirir ve potansiyel olarak sizi tekrar aramaktan vazgeçirebilir.<br>
+        <br>
+        - <title><b>Kapat</b></title>: <br>
+        Aramanın sesli mesaja gitmesini önlemek için aramayı yanıtlar ve kapatır. <br>
+        <br>
+        Devam eden bir arama sırasında spam araması alındığında, devam eden aramayı kapatmamak için \"Reddet\" seçeneğine geçilir. <br>
+        <br>
+        <warn>Not</warn> Kilit ekranı kısa bir süre açılabilir,
+        ayrıca bir arama bitiş tonu duyabilirsiniz (bazı telefonlar bu sesi kapatma seçeneği sunar). <br>
+        <br>
+        - <b>Gecikme</b>: <br>
+        &emsp; Varsayılan olarak, hızlı bağlantı kesintisi nedeniyle aramaların yanlışlıkla sesli mesaja gitmesini önlemek için arama kapatılmadan önce 1 saniyelik bir gecikme vardır.<br>
+        &emsp; Aramaları kaydetmek isterseniz, bir arama kayıt uygulaması yükleyin ve gecikmeyi buna göre artırın.
+        ]]>
+    </string>
+    <string name="time_range">Zaman Aralığı</string>
+    <string name="all_time">Tüm Zaman</string>
+</resources>

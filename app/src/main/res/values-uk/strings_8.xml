@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">База даних</string>
+    <string name="total">Всього</string>
+    <string name="replace_from">З</string>
+    <string name="replace_to">На</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Номери в цій базі даних будуть заблоковані.<br>
+        <br>
+        Ви можете інтегрувати будь-яку публічну базу даних, або навіть кілька баз даних, а також імпортувати номери з локальних файлів.<br>
+        <br>
+        Перегляньте розділ «Автоматизація» нижче, щоб дізнатися, як запланувати завдання автоімпорту.<br>
+        <br>
+        Це стосується як дзвінків, так і SMS-повідомлень.<br>
+        <br>
+        <priority><b>Пріоритет за замовчуванням: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Спам-номери в базі даних застаріють через N днів, застарілі записи будуть видалені автоматично.<br>
+        <br>
+        Якщо цю функцію вимкнено, номери ніколи не будуть видалятися автоматично.
+        ]]>
+    </string>
+    <string name="customize">Налаштувати</string>
+    <string name="workflow">Робочий процес</string>
+    <string name="workflows">Робочі процеси</string>
+    <string name="automation">Автоматизація</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Робочі процеси можна використовувати для автоматичного виконання завдань, вони можуть бути запущені за розкладом або подіями. <br>
+        <br>
+        Є попередні налаштування для швидкого налаштування, ви також можете створити його з нуля або імпортувати з файлу json, яким поділилися інші користувачі.<br>
+        <br>
+        Порада:<br>
+        <b>Натисніть і утримуйте</b> робочий процес, щоб переглянути контекстне меню. Робочі процеси на основі часу також відображатимуть журнал останнього виконання та час наступного запуску.
+        ]]>
+    </string>
+    <string name="manual">Вручну</string>
+
+    <string name="bot_preset_auto_backup">Автоматичне резервне копіювання</string>
+
+    <string name="action_prune_history_record">Очистити історію</string>
+    <string name="action_http_request">HTTP запит</string>
+    <string name="action_prune_database">Очистити базу даних</string>
+    <string name="action_backup_export">Експорт резервної копії</string>
+    <string name="action_backup_import">Імпорт резервної копії</string>
+    <string name="action_read_file">Зчитати файл</string>
+    <string name="action_write_file">Записати файл</string>
+    <string name="action_import_to_spam_db">Імпорт до спам-бази даних</string>
+
+    <string name="help_action_prune_database">Видалити застарілі номери зі спам-бази даних.</string>
+    <string name="help_action_prune_history_records">Видалити застарілі записи історії.</string>
+    <string name="action_modify_rules_placeholder">
+        Рядок JSON, наприклад:\n
+        {\n
+        \"flags\": 0, // Вимкнути правило\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+</resources>

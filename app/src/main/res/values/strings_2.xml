@@ -1,0 +1,55 @@
+<resources>
+    <string name="contact">Contact</string>
+    <string name="non_contact">Non-Contact</string>
+    <string name="contact_name">Contact Name</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Allow contact numbers. <br>
+        <br>
+        It applies to both calls and SMS messages. <br>
+        <br>
+        <priority><b>Default Priority</b></priority>: <br>
+        &ensp; Allow: <priority><b>10</b></priority> <br>
+        &ensp; Block: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Include Unverified</string>
+    <string name="unverified">Unverified</string>
+    <string name="valid">Valid Call</string>
+    <string name="spoof">Spoof Call</string>
+    <string name="help_stir">
+        <![CDATA[
+        Block calls that fail STIR/SHAKEN attestation as they are very likely spoofed. <br>
+        <br>
+        Requires <b>Android 11+</b> and <b>carrier support</b>. <br>
+        <br>
+        <b>Options:</b> <br>
+        <br>
+        <title><b>Include Unverified</b></title> <br>
+        Also block unverified calls, which means the call cannot be validated, or,
+          the carrier or your device does not support STIR attestation. <br>
+        <br>
+        <b>Use case</b>: <br>
+        <sample>
+          &ensp; For countries that enforce STIR attestation, unverified numbers are likely spam. <br>
+        </sample>
+        <br>
+        <priority><b>Default Priority: 0</b></priority> <br>
+        <br>
+        A <b>use case</b> for customizing the priority:<br>
+        <br>
+        1. Always allow contacts. <br>
+          &emsp; - Contacts, priority <priority>12</priority> <br>
+        2. Block calls that fail STIR, even if they repeat. <br>
+          &emsp; - STIR, priority <priority>11</priority> <br>
+        3. Allow calls that repeat. <br>
+          &emsp; - Repeated Call, priority <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Missing required field <b>pattern</b> in the .csv file, check the balloon tooltip for a detailed explanation.
+        ]]>
+    </string>
+</resources>

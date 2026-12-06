@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">Kontaktregel</string>
+    <string name="directory_abbrev">Ordner</string>
+    <string name="filename">Dateiname</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">Gültigkeitsdauer (Tage)</string>
+    <string name="column_mapping">Spaltenzuordnung</string>
+
+    <string name="no_config_needed">Keine Konfiguration erforderlich</string>
+    <string name="optional">(optional)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>Test</b></highlight><br>
+        Diese Aktionen werden sofort ausgeführt, um zu überprüfen, ob sie korrekt eingerichtet wurden,
+        oder vielleicht möchten Sie diesen Workflow einfach manuell ausführen.<br>
+        <br>
+        - <title><b>Neu</b></title><br>
+            Eine neue Aktion erstellen, mehrere Aktionen können miteinander verkettet werden, um eine komplexe Aufgabe zu erledigen.<br>
+            Die grünen oder roten Punkte zwischen den Elementen zeigen an, ob sie verkettbar sind oder nicht.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        Einstellungen automatisch sichern. <br>
+        <br>
+        Es unterstützt einen Rotationsplan, zum Beispiel: <br>
+        &ensp; <sample>Es werden nur die letzten sieben täglichen Backups aufbewahrt. </sample>
+        ]]>
+    </string>
+    <string name="everyday">Täglich</string>
+    <string name="daily">Täglich</string>
+    <string name="weekly">Wöchentlich</string>
+    <string name="periodically">Periodisch</string>
+    <string name="workdays">Werktage</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        Das Format der Sicherungsdatei ist gzip-komprimiertes JSON. <br>
+        <br>
+        Verschlüsselung verwendet AES-256-GCM mit PBKDF2-Schlüssel (600.000 Iterationen).
+        ]]>
+    </string>
+    <string name="mode">Modus</string>
+    <string-array name="regex_action_add_mode">
+        <item>Erstellen</item>
+        <item>Ersetzen</item>
+        <item>Zusammenführen</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>Erstellen</b></title><br>
+        &ensp; Erstelle immer eine neue Regex-Regel.<br>
+        <br>
+        - <title><b>Ersetzen</b></title><br>
+        &ensp; Es wird versucht, eine bestehende Regel zu finden, die dieselbe <b>Beschreibung</b> hat. <br>
+        &ensp;&ensp; - Wenn gefunden, wird sie überschrieben.<br>
+        &ensp;&ensp; - Wenn nicht gefunden, wird eine neue Regel erstellt, genauso wie bei <b>Erstellen</b>.<br>
+        <br>
+        - <title><b>Zusammenführen</b></title><br>
+        &ensp;- Wenn eine Regel mit derselben Beschreibung existiert, werden die neuen Nummern in sie zusammengeführt,<br>
+         doppelte Nummern werden automatisch entfernt.<br>
+        &ensp;- Wenn sie nicht existiert, wird eine neue Regel erstellt, genauso wie bei <b>Erstellen</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        Jede Regel folgt der folgenden Logik: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+
+    <string name="action_enable_workflow">Workflow aktivieren</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        Aktiviere oder deaktiviere diesen Workflow. Ein Anwendungsfall wäre, einen periodischen Workflow zu einem einmaligen Workflow zu machen.
+        ]]>
+    </string>
+    <string name="action_enable_app">App aktivieren</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        Aktiviere oder deaktiviere die App. Ein Anwendungsfall wäre, die App vorübergehend zu deaktivieren und sie nach ein paar Stunden automatisch wieder zu aktivieren.
+        ]]>
+    </string>
+</resources>

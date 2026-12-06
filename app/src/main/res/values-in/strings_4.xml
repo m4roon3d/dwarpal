@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Ketika diaktifkan, semua panggilan (pesan) akan diizinkan selama rentang waktu ini. Biasanya tidak ada panggilan spam di malam hari. <br>
+        <br>
+        Jika waktu mulai lebih besar dari waktu akhir, misalnya, 20:00 -> 07:00, itu berarti periode dari pukul 20:00 di malam hari hingga 07:00 keesokan paginya. <br>
+        <br>
+        <priority><b>Prioritas: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Flag ini mengubah perilaku pencocokan regex. <br>
+            <br>
+
+            <title><b>Nomor Mentah</b></title>: <br>
+            &ensp; Saat diaktifkan, nomor tidak akan dioptimalkan, <highlight><b>+</b></highlight>
+            dan <highlight><b>angka 0 di depan</b></highlight> akan tetap ada, berguna untuk membedakan nomor domestik.<br>
+            <br>
+
+            <title><b>Abaikan Kode Negara</b></title>: <br>
+            &ensp; Saat diaktifkan, <error>+</error> di depan dan <error>kode negara</error>
+             akan dihapus dari nomor internasional.<br>
+            <br>
+            Misalnya, baik <error>+33</error><highlight>12345</highlight> maupun
+            <error>+44</error><highlight>12345</highlight> akan menjadi <highlight>12345</highlight>,
+            ini memungkinkan Anda menggunakan regex yang lebih sederhana `123.*` daripada `(33|44)*123.*` untuk mencocokkan nomor internasional.<br>
+            <br>
+
+            <title><b>Peka Huruf Besar-Kecil</b></title>:<br>
+            &ensp; Secara default, pencocokan regex tidak peka huruf besar-kecil, <highlight><b>a</b></highlight>
+              akan cocok dengan <highlight><b>a</b></highlight> dan <highlight><b>A</b></highlight>. <br>
+            &ensp; Aktifkan ini untuk membuatnya peka huruf besar-kecil. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Nomor Mentah</item>
+        <item>Abaikan Kode Negara</item>
+        <item>Peka Huruf Besar-Kecil</item>
+    </string-array>
+    <string name="disable_number_optimization">Optimasi ini dapat dinonaktifkan menggunakan bendera regex \"Nomor Mentah\", ketuk ikon bendera di sebelah kanan untuk mengaktifkannya.</string>
+</resources>

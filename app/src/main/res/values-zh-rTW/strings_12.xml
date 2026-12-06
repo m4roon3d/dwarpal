@@ -1,0 +1,112 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        即時在線查詢來電號碼。 <br>
+        <br>
+        將同時查詢多個 API 端點，使用第一個收到的結果，之後的結果將被忽略。 <br>
+        <br>
+        預設情況下，它的優先級最低，表示只有在通話通過所有本地規則後才會觸發。<br>
+        <br>
+        <priority><b>預設優先級：-1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query">即時查詢</string>
+    <string name="query">查詢</string>
+    <string name="negative_identifier">負面識別</string>
+    <string name="hint_negative_identifier">
+        例如：(\"valid\":false)
+    </string>
+    <string name="help_negative_identifier">
+        如果在結果中找到此正規表示式，將被識別為垃圾號碼。
+    </string>
+    <string name="positive_identifier">正面識別</string>
+    <string name="hint_positive_identifier">
+        例如：(\"valid\":true)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        如果在結果中找到此正規表示式，將被識別為非垃圾號碼，此為選用設定。<br>
+        <br>
+        通常這是<b>不必要的</b>，某些 API 提供者會將未知號碼識別為非垃圾號碼，
+        只有在 API 真的很準確時才使用此選項。
+        ]]>
+    </string>
+    <string name="category_identifier">類別識別</string>
+    <string name="hint_category_identifier">
+        例如：\"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        從查詢結果中提取<title>類別</title>，用於在通知和歷史記錄中顯示。(可選)<br>
+        <br>
+        例如，對於此查詢結果： <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        可用以下方式提取： <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result">解析結果</string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        解析查詢結果，如果結果包含特定的正規表示式，該號碼將被識別為垃圾號碼。<br>
+        <br>
+        可以使用額外的正規表示式來擷取騷擾電話類別（選用）。
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number">解析號碼</string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        將把來電號碼解析成不同的標籤：<br>
+        <br>
+        %s
+        <br>
+        這些標籤可用於後續的 HTTP 請求。<br>
+        ]]>
+    </string>
+    <string name="content_filter">內容過濾器</string>
+    <string name="help_content_filter">
+        <![CDATA[
+        雖然簡訊規則已經過濾了此內容，您可以使用此附加過濾器來進一步縮小範圍。
+        ]]>  
+    </string>
+    <string name="action_parse_incoming_sms">解析簡訊</string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        收到的簡訊內容將被解析為以下標籤，用於後續步驟： <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; 簡訊內容
+        ]]>
+    </string>
+    <string name="query_api">查詢 API</string>
+    <string name="report_api">回報 API</string>
+    <string name="number_filter">號碼過濾</string>
+    <string name="help_number_filter">
+        <![CDATA[
+        某些 API 服務只支援國際號碼，而某些只支援本地號碼。<br>
+        <br>
+        此正規表示式會相應地過濾號碼，不符合此規則的來電號碼將略過檢查。<br>
+        <br>
+        - 只檢查<b>國際號碼</b>：<br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        - 只檢查<b>本地號碼</b>：<br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        - 檢查<b>任何號碼</b>：<br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="skip_for_testing">測試時略過。</string>
+    <string name="allowed_by">放行原因：%s</string>
+    <string name="blocked_by_template">封鎖原因：%s</string>
+    <string name="android_ver_lower_than_11">Android 版本低於 11，略過。</string>
+</resources>

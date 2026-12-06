@@ -1,0 +1,181 @@
+<resources>
+    <string name="auto_report">Otomatik Rapor</string>
+    <string name="manual_report">Manuel Rapor</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    Numara aşağıdaki nedenlerle engellenirse otomatik olarak rapor edilsin: <br>
+    <br>
+    &ensp; - <error>Kişi Olmayanlar</error>  <br>
+    &ensp; - <error>STIR/SHAKEN</error> onayı <br>
+    &ensp; - <error>Numara Regex</error> <br>
+    <br>
+    Bu, manuel raporlamayı etkilemez.
+    ]]>
+    </string>
+    <string name="action_parse_csv">CSV Ayrıştır</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        CSV veri baytlarını bir telefon numaraları listesine ayrıştır. <br>
+        <br>
+        Telefon numaralarını içeren sütun <b>mutlaka</b> <title><b><no_translate>pattern</no_translate></b></title> olarak adlandırılmalıdır. <br>
+        <br>
+        Farklı başlık adlarına sahip üçüncü taraf CSV dosyaları için, bunları <b>Sütun Eşleme</b> kullanarak
+        <title><b><no_translate>pattern</no_translate></b></title> ile eşleyin. <br>
+        <br>
+        Örneğin: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>Not</b></warn> <br>
+        Sütun başlıkları olmayan düz metin dosyalarını ayrıştırmak için bunun yerine <b>Regex Çıkart</b>\'ı kullanın.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        XML veri baytlarını <title>xpath</title> kullanarak ayrıştırın ve bir telefon numaraları listesi oluşturun.
+        ]]>
+    </string>
+    <string name="action_parse_xml">XML Ayrıştır</string>
+    <string name="action_regex_extract">Regex Çıkart</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        Metinde bir regex deseni arayın, tüm geçişleri bulun ve bir telefon numaraları listesi oluşturun. <br>
+        <br>
+        Bu, her satırda bir numara bulunan düz metin dosyalarını ayrıştırmak için de kullanılabilir. <br>
+        <br>
+        Örneğin, metni ayrıştırın: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        regex ile: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        Bir HTTP isteği gönderin ve yanıtı veri baytları olarak alın.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        Mevcut ayarları veri baytları olarak dışa aktarın.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        Ayarları veri baytlarından uygulayın.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        Bir dosyadan veri baytları okuyun.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        Veri baytlarını bir dosyaya yazın.
+        ]]>
+    </string>
+    <string name="action_find_rules">Kuralları Bul</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        Belirli bir açıklamaya uyan bir veya birden çok regex kuralını bul.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        Bir veya daha fazla kuralın özelliklerini değiştirin. <br>
+        <br>
+        İş akışı tetikleyici türüne bağlı olarak, kurallar kalıcı veya geçici olarak değiştirilebilir. <br>
+        <br>
+        Değiştirilebilir özellikler: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; Regex <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; Açıklama <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; Öncelik <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: Engelle, <no_translate>false</no_translate>: İzin ver <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; Uygula: <br>
+        &ensp; 1: arama, 2: SMS, 3: her ikisi, 0: devre dışı bırak <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; Bildirim kanalı kimliği dizesi<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: reddet, 1: sessize al, 2: kapat <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… Veya herhangi bir SIM için <no_translate>null</no_translate>.
+        ]]>
+    </string>
+    <string name="action_modify_rules">Kuralları Değiştir</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        İstenmeyen arama veritabanına bir telefon numaraları listesi ekleyin.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        Yeni bir regex kuralı oluşturun. <br>
+        <br>
+        Örneğin: <br>
+        <sample>
+        &ensp; CSV ayrıştırıldıktan sonra tüm numaraları tek bir regex kuralında birleştirin.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        Birden çok regex kuralı oluşturun. <br>
+        <br>
+        Örneğin: <br>
+        &ensp; CSV dosyasındaki her satır için ayrı bir regex kuralı oluşturun.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        Üçüncü taraf kaynaklardan gelen sayısal desenleri regex formatına normalleştirin. <br>
+        <br>
+        Örneğin, eşlemek için <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        şuna <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        İki <b>Numarayı Değiştir</b> eylemi ekleyin: <br>
+        &ensp; - `<error>(\\+)</error>`\'ı `` ile değiştirin<br>
+        &ensp; - `<error>(#)</error>`\'i `<highlight><b>.</b></highlight>` ile değiştirin<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">Numarayı Değiştir</string>
+    <string name="action_import_as_regex_rule">Tek Regex Kuralı Olarak İçe Aktar</string>
+    <string name="action_import_as_multiple_regex_rules">Birden Çok Regex Kuralı Olarak İçe Aktar</string>
+    <string name="duration_in_minutes">Süre (dakika)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        <highlight>Test</highlight> düğmesine dokunarak bu iş akışını manuel olarak çalıştırın.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        Görev çalışmalarını zamana bağlı programlarla otomatikleştirin. <br>
+        <br>
+        Kullanım senaryoları: <br>
+        &ensp; - <sample>Her gün FTC-DNC kaydından istenmeyen (spam) numaraları indirin.</sample> <br>
+        <br>
+        &ensp; - <sample>Her gün otomatik yedekleme yapın ve yalnızca son 7 yedeği saklayın.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">Tetikleyici</string>
+    <string name="delay_in_seconds">Gecikme (saniye)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        Bu özellik, çalma başlamadan önce sistemin varsayılan zil sesini geçici olarak değiştirir ve çalmanın başlaması beklenen süreden sonra <highlight>%d saniye</highlight> sonra eski haline getirir. <br>
+        <br>
+        Bazı telefonlar, çalmayı örneğin 6 saniye erteleyebilen <b>Önce Titre Sonra Çal</b> gibi özellikler sunar.
+         Bu durumda, bu gecikmeyi buna göre artırın.
+        ]]>
+    </string>
+</resources>

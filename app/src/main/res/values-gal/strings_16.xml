@@ -1,0 +1,52 @@
+<resources>
+    <string name="help_report_number">
+        <![CDATA[
+        As APIs configuradas aquí utilizaranse tanto para o informe automático como para o informe manual.<br>
+        <br>
+        <h6><title>- Privacidade</title></h6>
+        Os puntos finais da API verán o teu:<br>
+        <br>
+         &ensp; - Enderezo IP<br>
+         &ensp; - Pegadas dixitais TLS e TCP (que poden revelar a túa versión de Android)<br>
+         &ensp; - O número de teléfono informado (incluíndo o teu código de país)<br>
+        <br>
+        Nada máis será informado.<br>
+        <br>
+        <h6><title>- Informe manual</title></h6>
+		Se algunha API está activada aquí, toca un número de teléfono no historial de chamadas, haberá un botón de informe.<br>
+		<br>
+		O número de teléfono será informado a <b>todas</b> as APIs.<br>
+		<br>
+        <h6><title>- Informe automático</title></h6>
+		<minor><b>Atraso do informe</b></minor><br>
+		&ensp; - O <b>SMS</b> sempre se informa automaticamente de inmediato. <br>
+        &ensp; - Cando unha <b>chamada</b> é bloqueada, haberá un tempo de espera de <b>unha hora</b> antes de que se informe.
+        Se o número de teléfono se permite máis tarde debido a repeticións, por volver chamar ou por engadirse aos contactos
+        dentro deste tempo de espera, considérase non-spam e o informe será cancelado.<br>
+        <br>
+		<minor><b>Tipo de informe</b></minor><br>
+		1. <error><b>Non</b></error> informará de:<br>
+        <br>
+        - <error>Rexistros permitidos</error><br>
+        - <error>Probas</error><br>
+        E rexistros bloqueados por:<br>
+        - <error>Base de datos</error><br>
+        - <error>Modo reunión</error><br>
+        - <error>Consulta instantánea</error> (para evitar que o número de teléfono do punto final da API se filtre a outros competidores)<br>
+        <br>
+		2. <highlight><b>Si</b></highlight> informará de rexistros bloqueados por:<br>
+        <br>
+        - <highlight>Non-Contacto</highlight><br>
+        - <highlight>Atestación STIR</highlight><br>
+        - <highlight>Regex</highlight><br>
+        <br>
+		3. Unha excepción:<br>
+		<br>
+        Cando unha chamada é bloqueada por <highlight>Base de datos</highlight> e o número de teléfono foi engadido orixinalmente por unha consulta API,
+         informarase de volta a esa API para aumentar a puntuación de valoración. <br>
+        <br>
+         Por exemplo, se o número de teléfono foi engadido por
+          unha consulta API de <u>check.com</u>, só se informará a <u>check.com</u>, non a <u>others.com</u>. <br>
+        ]]>
+    </string>
+</resources>

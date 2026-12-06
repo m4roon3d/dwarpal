@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+       Etkinleştirildiğinde, bu süre boyunca tüm aramalara (mesajlara) izin verilecektir. Genellikle geceleri spam olmaz. <br>
+        <br>
+        Başlangıç saati bitiş saatinden büyükse, örneğin 20:00 -> 07:00, akşam 20:00\'den ertesi sabah 07:00\'ye kadar olan süreyi ifade eder. <br>
+        <br>
+        <priority><b>Öncelik: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Bu bayraklar regex\'in eşleşme davranışını değiştirir. <br>
+            <br>
+
+            <title><b>Ham Numara</b></title>: <br>
+            &ensp; Etkinleştirildiğinde, numara optimize edilmeyecek, <highlight><b>+</b></highlight>
+            ve <highlight><b>baştaki 0\'lar</b></highlight> kalacak, yerel numaraları ayırt etmek için faydalıdır.<br>
+            <br>
+
+            <title><b>Ülke Kodunu Yoksay</b></title>: <br>
+            &ensp; Etkinleştirildiğinde, uluslararası bir telefon numarasından baştaki <error>+</error> ve <error>ülke kodu</error>
+             kaldırılacaktır.<br>
+            <br>
+            Örneğin, hem <error>+33</error><highlight>12345</highlight> hem de
+            <error>+44</error><highlight>12345</highlight> <highlight>12345</highlight> olacaktır,
+            bu, uluslararası numaraları eşleştirmek için `(33|44)*123.*` yerine daha basit `123.*` regex\'ini kullanmanıza olanak tanır.<br>
+            <br>
+
+            <title><b>Büyük/Küçük Harf Duyarlı</b></title>:<br>
+            &ensp; Varsayılan olarak, regex eşleştirmesi büyük/küçük harf duyarlı değildir, <highlight><b>a</b></highlight>
+              hem <highlight><b>a</b></highlight> hem de <highlight><b>A</b></highlight> ile eşleşir. <br>
+            &ensp; Büyük/küçük harf duyarlı hale getirmek için bunu etkinleştirin. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Ham Numara</item>
+        <item>Ülke Kodunu Yoksay</item>
+        <item>Büyük/Küçük Harf Duyarlı</item>
+    </string-array>
+    <string name="disable_number_optimization">Bu optimizasyon, \"Ham Numara\" regex bayrağı kullanılarak devre dışı bırakılabilir, etkinleştirmek için sağdaki bayrak simgesine dokunun.</string>
+</resources>

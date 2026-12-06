@@ -1,0 +1,100 @@
+<resources>
+    <string name="dialed_number"><short>Набранный номер</short></string>
+    <string name="find_apps">Найти приложения</string>
+
+    <string name="confirm_delete_all_rule">Подтвердить удаление всех правил?</string>
+
+    <string name="notification">Уведомление</string>
+    <string name="type">Тип</string>
+
+    <plurals name="days">
+        <item quantity="one">%d день</item>
+        <item quantity="two">%d дня</item>
+        <item quantity="few">%d дня</item>
+        <item quantity="many">%d дней</item>
+        <item quantity="other">%d дней</item>
+    </plurals>
+    <string name="min">мин</string>
+    <string name="within_minutes">В течение минут</string>
+    <string name="within_days">В течение дней</string>
+    <string name="phone_number">Номер телефона</string>
+    <string name="phone_number_abbrev">Номер</string>
+    <string name="sms_content">Текст SMS</string>
+    <string name="regex_flags">Флаги рег. выражения</string>
+    <string name="off_time">Время отключения</string>
+    <string name="schedule">Расписание</string>
+    <string name="workday">Рабочий день</string>
+    <string name="weekend">Выходные</string>
+    <string name="entire_day">Весь день</string>
+    <string name="block_type">Тип блокировки</string>
+    <string name="for_particular_number">Для номера</string>
+    <string name="help_for_particular_number">При включении правило применяется только тогда, когда совпадают и номер, и текст.</string>
+    <string name="help_hang_up_delay">Задержка перед окончанием вызова (в секундах).</string>
+    <string name="help_dialed">
+        <![CDATA[
+        Разрешить вызовы с ранее набранных номеров.<br>
+        <br>
+        <b>Опции:</b><br>
+        <br>
+        <h6><title>- Временной диапазон</title></h6>
+        &ensp; - <minor>Всё время</minor> <br>
+        &emsp; Всегда разрешать набранные номера.<br>
+        &ensp; - <minor>В пределах дней</minor> <br>
+        &emsp; Вызовы, произошедшие до X дней, игнорируются.<br>
+        <br>
+        <h6><title>- Включая SMS</title></h6>
+        При включении, отправка SMS этому номеру также учитывается.<br>
+        <br>
+        <priority><b>Приоритет: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        Любой звонок будет пропущен, если любое приложение из списка использовалось недавно.<br>
+        <br>
+        Пример использования:<br>
+        <sample>
+          &ensp; Заказ в PizzaApp вызывает немедленный звонок возврата из‑за закрытия ресторана, этот звонок будет пропущен, если PizzaApp включён здесь. <br>
+        </sample>
+        <br>
+        Настройка по умолчанию <highlight><b>5 мин</b></highlight> означает, что все звонки будут пропущены, если любое из приложений использовалось в течение 5 минут,
+        под \"<b>использовано</b>\" подразумевается любое из: <highlight>активировано, деактивировано, свернуто или завершено</highlight>.<br>
+        <br>
+        Применяется только к звонкам, не к SMS. <br>
+        <br>
+        <priority><b>Приоритет: 10</b></priority>
+        ]]>
+    </string>
+    <string-array name="block_type_list">
+        <item>Отклонить</item>
+        <item>Беззвучно</item>
+        <item>Сбросить</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>Отклонить</b></title>: <br>
+         То же, что и нажатие кнопки отклонения. Работает совершенно бесшумно, экран блокировки не включается.<br>
+        <br>
+        - <title><b>Беззвучно</b></title>: <br>
+        Вызов мгновенно отклоняется на вашей стороне, но продолжает идти гудок для вызывающего, создавая впечатление, что вы недоступны. <br>
+        <br>
+        Это также может помочь сократить количество повторяющихся спам-звонков. Это увеличивает продолжительность вызова, делая их менее эффективными и, возможно, отбивая у спамеров желание звонить вам снова.<br>
+        <br>
+        - <title><b>Сбросить</b></title>: <br>
+        Ответить и сбросить вызов, чтобы предотвратить его переадресацию на голосовую почту. <br>
+        <br>
+        Когда спам-звонок поступает во время текущего разговора, он переключается на \"Отклонить\",
+         чтобы избежать сброса текущего вызова. <br>
+        <br>
+        <warn>Примечание</warn> Экран блокировки может включиться на короткое время,
+        вы также можете услышать сигнал завершения вызова (некоторые телефоны предлагают опцию отключения этого звука). <br>
+        <br>
+        - <b>Задержка</b>: <br>
+        &emsp; По умолчанию существует 1-секундная задержка перед сбросом вызова,
+        чтобы предотвратить случайную переадресацию вызовов на голосовую почту из-за быстрого отключения.<br>
+        &emsp; Если вы хотите записывать вызовы, установите приложение для записи вызовов и соответствующим образом увеличьте задержку.
+        ]]>
+    </string>
+    <string name="time_range">Временной диапазон</string>
+    <string name="all_time">Всё время</string>
+</resources>

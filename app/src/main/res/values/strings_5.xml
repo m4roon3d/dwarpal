@@ -1,0 +1,98 @@
+<resources>
+    <string name="dialed_number"><short>Dialed Number</short></string>
+    <string name="find_apps">Find Apps</string>
+    <string name="confirm_delete_all_rule">Delete all rules?</string>
+    <string name="notification">Notification</string>
+    <string name="type">Type</string>
+
+    <plurals name="days">
+        <item quantity="one">%d Day</item>
+        <item quantity="two">%d Days</item>
+        <item quantity="few">%d Days</item>
+        <item quantity="many">%d Days</item>
+        <item quantity="other">%d Days</item>
+    </plurals>
+    <string name="min">Min</string>
+    <string name="within_minutes">Within Minutes</string>
+    <string name="within_days">Within Days</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="phone_number_abbrev">Number</string>
+    <string name="sms_content">SMS Content</string>
+    <string name="regex_flags">Regex Flags</string>
+    <string name="off_time"><short>Off Time</short></string>
+    <string name="schedule">Schedule</string>
+    <string name="workday">Workday</string>
+    <string name="weekend">Weekend</string>
+    <string name="entire_day">Entire Day</string>
+    <string name="block_type">Block Type</string>
+    <string name="for_particular_number">For number</string>
+    <string name="help_for_particular_number">When enabled, the rule only applies when both number and content match.</string>
+    <string name="help_hang_up_delay">The delay before the call is hung up (in seconds).</string>
+    <string name="time_range">Time Range</string>
+    <string name="all_time">All Time</string>
+    <string name="help_dialed">
+        <![CDATA[
+        Allow calls from previously dialed numbers.<br>
+        <br>
+        <b>Options:</b><br>
+        <br>
+        <h6><title>- Time Range</title></h6>
+        &ensp; - <minor>All Time</minor> <br>
+        &emsp; Always allow dialed numbers.<br>
+        &ensp; - <minor>Within Days</minor> <br>
+        &emsp; Calls that occurred before X days are ignored.<br>
+        <br>
+        <h6><title>- Include SMS</title></h6>
+        When enabled, texting that number also counts.<br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        Any call would pass if any app in the list has been used recently.<br>
+        <br>
+        Use case:<br>
+        <sample>
+          &ensp; A PizzaApp order triggers an immediate refund call due to the restaurant closing, this call passes if PizzaApp is enabled here. <br>
+        </sample>
+        <br>
+        The default setting <highlight><b>5 Min</b></highlight> means all calls pass if any of the apps has been used within 5 minutes,
+        by \"<b>used</b>\" it means any of: <highlight>activated, deactivated, minimized, or killed</highlight>.<br>
+        <br>
+        Applies only to calls, not to text messages. <br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+    <string-array name="block_type_list">
+        <item>Reject</item>
+        <item>Silence</item>
+        <item>Hang Up</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>Reject</b></title>: <br>
+         Same as pressing the decline button. It works completely silently, lockscreen won\'t be turned on.<br>
+        <br>
+        - <title><b>Silence</b></title>: <br>
+        The call is instantly rejected on your side but keeps ringing for the caller, giving the impression that you are unavailable. <br>
+        <br>
+         This can also help reduce repeated spam calls. It extends the call duration, making them less efficient and potentially discouraging them from calling you again.<br>
+        <br>
+        - <title><b>Hang Up</b></title>: <br>
+        Answer and hang up the call to prevent it from going to voicemail. <br>
+        <br>
+        When the spam call is received during an ongoing call, it will switch to \"Reject\"
+         to avoid hanging up the ongoing call. <br>
+        <br>
+        <warn>Note</warn> The lockscreen can be turned on for a short while,
+        you might also hear a call end tone(some phones offer an option to mute this sound). <br>
+        <br>
+        - The <b>delay</b>: <br>
+        &emsp; By default, there is a 1-second delay before the call is hung up,
+        to prevent calls from accidentally going to voicemail due to rapid disconnection.<br>
+        &emsp; If you want to record calls, install a call recording app and increase the delay accordingly.
+        ]]>
+    </string>
+</resources>

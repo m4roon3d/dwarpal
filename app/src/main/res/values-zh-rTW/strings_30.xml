@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">歷史日誌</string>
+    <string name="repeat">重複</string>
+    <string name="repeat_interval_min">重複間隔 (分)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        重複直到確認，因此您絕不會錯過重要通知。 <br>
+        <br>
+        <warn>注意</warn> <br>
+        它會反覆喚醒手機，可能會導致更多的電池消耗。
+        ]]>
+    </string>
+    <string name="schedule_alarm">計劃鬧鐘</string>
+    <string name="search_engine">搜尋引擎</string>
+    <string name="search_online">線上搜尋</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; 來電號碼
+        ]]>
+    </string>
+    <string name="sending_request">正在發送請求…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        透過比對規則的<highlight><b>描述</b></highlight>，專門為特定的正則表達式規則啟用自動回報。<br>
+        <br>
+        範例：<br>
+        &ensp; 規則 1：<error>.*won.*claim.*</error> <br>
+        &emsp; 描述：<highlight><b>scam</b></highlight> <br>
+        &ensp; 規則 2：<error>.*balance.*bank.*</error> <br>
+        &emsp; 描述：<highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; 將此過濾器設定為 <minor><b>scam</b></minor> 可確保僅自動回報被規則 1 封鎖的通話。<br>
+        <br>
+        預設設定 <minor><b>.*</b></minor> 會為被任何正則表達式規則封鎖的通話啟用自動回報。<br>
+        <br>
+        提示：<br>
+        這是一個正則表達式欄位，可以使用類似於 <minor>(scam|ads|political)</minor> 的模式比對多條規則。
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        僅為觸發類型為<highlight>排程</highlight>的工作流程儲存日誌。
+        ]]>
+    </string>
+    <string name="api_tokens">API 權杖</string>
+    <string name="local_ai">本地 AI</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        手動對一些簡訊進行分類，以訓練您自己的垃圾訊息過濾器，完全在本地運行。<br>
+        <br>
+        演算法：互補樸素貝葉斯 (Complement Naive Bayes)。<br>
+        <br>
+        <priority><b>優先級：</b></priority> <br>
+        &ensp; <highlight>允許</highlight> 為 <priority><b>1</b></priority> <br>
+        &ensp; <error>攔截</error> 為 <priority><b>-1</b></priority> <br>
+        這些預設值低於像
+          <highlight>聯絡人</highlight>(<priority><b>10</b></priority>) 和 <error>正則表達式規則</error>(<priority><b>0</b></priority>) 這樣的過濾器，
+        後者因更高的可靠性而優先生效。
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        至少訓練 10 條訊息，包含至少 1 條 <highlight>正常訊息</highlight>（例如 OTP 驗證碼）。訓練的樣本越多，準確率就越高。<br>
+        <br>
+        <minor><b>訓練</b></minor> <br>
+        <br>
+        1. 顯示約 1000 條最近的來自未知號碼的簡訊記錄，
+          來自聯絡人的訊息已被排除，因為它們總是允許的。<br>
+        <br>
+        2. 滑動一些記錄來訓練模型。<br>
+        &emsp; 向<error>左</error>滑動 - 標記為 <error>垃圾訊息</error> <br>
+        &emsp; 向<highlight>右</highlight>滑動 - 標記為 <highlight>正常訊息</highlight> <br>
+        &emsp; <sample>點擊</sample> 記錄 - 取消標記 <br>
+        &ensp; 每次滑動都會立即訓練模型，<b>邊框顏色</b>表示其分類。<br>
+        <br>
+        3. 點擊 <highlight><b>測試</b></highlight> 按鈕，所有訊息都將由訓練好的模型進行分類。<br>
+        <br>
+        4. 檢查它們的<b>文字顏色</b>。如果存在錯誤，請嘗試訓練更多樣本。<br>
+        &ensp; 像 <sample>0.5000</sample> 這樣的數字代表垃圾訊息的機率。
+        ]]>
+    </string>
+    <string name="spam">垃圾訊息</string>
+    <string name="ham">正常訊息</string>
+    <string name="unlabeled">未標記</string>
+    <string name="search">搜尋</string>
+    <string name="train_it_first">模型尚未訓練，請先訓練。</string>
+    <string name="training">訓練</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        這將永久刪除已訓練的模型和<error><b>所有手動分類</b></error>。<br>
+        <br>
+        是否繼續？
+        ]]>
+    </string>
+    <string name="conflicts">衝突</string>
+</resources>
+

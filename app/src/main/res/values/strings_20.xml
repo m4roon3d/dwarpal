@@ -1,0 +1,99 @@
+<resources>
+    <string name="call_screening_not_enabled">Call screening is not enabled.</string>
+    <string name="sms_screening_not_enabled">SMS screening is not enabled.</string>
+    <string name="category_mapping">Category Mapping</string>
+    <string name="help_category_mapping">
+    <![CDATA[
+        Some APIs return numbers as results, such as <b>1</b> for <b>Advertising</b> and <b>2</b> for <b>Scam</b>.
+        They can be mapped to human-readable labels.
+    ]]>
+    </string>
+    <string name="category_mapping_placeholder">
+        {\n
+        \"1\": \"Advertising\",\n
+        \"2\": \"Scam\",\n
+        …\n
+        }
+    </string>
+    <string name="call_throttling">Call Throttling</string>
+    <string name="call_throttling_triggered">Call Throttling is triggered</string>
+    <string name="help_call_throttling_template">
+    <![CDATA[
+    After blocking a call, also block subsequent calls that bypass all rules for a period. <br>
+    <br>
+    <b>Use case:</b> <br>
+    <sample> &ensp; Some spammers use numbers with common prefixes, which can be blocked with regex rules.
+      After the first call being blocked, they will switch to random numbers, making calls that may bypass all rules. </sample><br>
+    <br>
+    <warn><b>Note:</b></warn> <br>
+      This also involves the risk of blocking a valid call, it\'s a trade-off.<br>
+    <br>
+    This will create both <b>a regex rule</b> and <b>a workflow</b>, see the tooltip of inner action <b>Call Throttling</b> for a detailed explanation.<br>
+    ]]>
+    </string>
+    <string name="help_call_throttling">
+    <![CDATA[
+    This switches the default behavior from <b>allow by default</b> to <b>block by default</b>
+      for a period, using a temporarily activated regex rule that blocks all calls. <br>
+    <br>
+    A typical setup includes: <br>
+    &ensp; - A number regex rule that blocks calls for a particular number or contact group, it\'s disabled and will be activated on the fly.<br>
+    &ensp; - A <b>Call Throttling</b> workflow. <br>
+    <br>
+    <b>Options:</b> <br>
+    <br>
+    - <title><b>Duration</b></title> <br>
+    Calls will be blocked during this period (in seconds). <br>
+    <br>
+    - <title><b>Including Blocked</b></title> <br>
+    This feature will be activated after any call is blocked. <br>
+    <br>
+    - <title><b>Including Answered</b></title> <br>
+    - <title><b>Minimal Call Duration</b></title> <br>
+    This feature will be activated after a call is answered but the call duration is too short, as such
+     a call is also considered a spam call. <br>
+    ]]>
+    </string>
+    <string name="throttled_sms">Throttled SMS</string>
+    <string name="throttled_call">Throttled Call</string>
+    <string name="including_blocked">Including Blocked</string>
+    <string name="including_answered">Including Answered</string>
+    <string name="minimal_call_duration">Minimal Call Duration</string>
+    <string name="duration_in_seconds">Duration (seconds)</string>
+    <string name="seconds_template">%d seconds</string>
+    <string name="sms_throttling">SMS Throttling</string>
+    <string name="sms_throttling_triggered">SMS Throttling is triggered</string>
+    <string name="count_limit">Count Limit</string>
+    <string name="target_rule_desc">Target Rule Description</string>
+    <string name="help_sms_throttling_template">
+    <![CDATA[
+    Mute consecutive SMS notifications from the same number for a period. <br>
+    <br>
+    <b>Use cases:</b> <br>
+    <sample>Allow the first three notifications from a number and mute the rest within a minute.</sample> <br>
+    <br>
+    This will create both <b>a regex rule</b> and <b>a workflow</b>, see the tooltip of inner action <b>SMS Throttling</b> for a detailed explanation.<br>
+    ]]>
+    </string>
+    <string name="help_sms_throttling">
+    <![CDATA[
+    Mute consecutive SMS notifications from the same number for a period. <br>
+    <br>
+    A typical setup includes: <br>
+    &ensp; - A number regex rule that blocks all numbers, it\'s disabled and will be activated on the fly.<br>
+    &ensp; - An <b>SMS Throttling</b> workflow. <br>
+    <br>
+    <b>Options:</b> <br>
+    <br>
+    - <title><b>Duration</b></title> <br>
+    SMS messages will be blocked during this period (in seconds). <br>
+    <br>
+    - <title><b>Count Limit</b></title> <br>
+    Allow the first N notifications. <br>
+    <br>
+    - <title><b>Including Answered</b></title> <br>
+    - <title><b>Minimal Call Duration</b></title> <br>
+    If an answered call is too short, it\'s also considered a spam call and will activate this feature. <br>
+    ]]>
+    </string>
+</resources>

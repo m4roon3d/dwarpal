@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">Auto Copy</string>
+    <string name="help_auto_copy">Automatically copy the content to the clipboard without needing to tap the \"Copy\" button in the notification.</string>
+    <string name="calendar_event">Calendar Event</string>
+    <string name="calendar_event_is_triggered">Calendar event %s is triggered.</string>
+    <string name="event_title">Event Title</string>
+    <string name="rule_updated">Regex rule %s is modified to: %s</string>
+    <string name="rule_updated_temporarily">Regex rule %s is temporarily modified to: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        Temporarily modify regex rules based on calendar events. <br>
+        <br>
+        <b>Use case</b>:<br>
+        &ensp; <sample>A shift worker works the day shift for two days,
+          then the night shift for the next two.<br>
+        &ensp; Some rules need to be disabled or enabled during the varying working hours.</sample><br>
+        <br>
+        This will create both a regex rule and a workflow, the rule will be enabled on the fly during the specific calendar event. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">This should match the calendar event, which can be created in the Calendar app.</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        Temporarily modify regex rules based on calendar events, changes are applied temporarily without altering the configuration. <br>
+        <br>
+        Such a workflow will be automatically triggered by an incoming call. <br>
+        ]]>
+    </string>
+    <string name="working">Working</string>
+    <string name="pre_sms_screening">Pre-SMS Screening</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        This will be automatically triggered on incoming SMS messages before they are screened.<br>
+        <br>
+        How it works: <br>
+        - If the SMS number and content match, the workflow will get executed.<br>
+        - Otherwise, the workflow will terminate.<br>
+        <br>
+        Use case: <br>
+        <sample>
+        &ensp; Toggle some rules after receiving on-call or off-call SMS. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">Pre-SMS Screening is triggered: %s</string>
+    <string name="use_global_testing_instead">Use global testing instead.</string>
+    <string name="missing_permissions">The following permissions were previously granted but are currently missing:</string>
+    <string name="grant_permissions">Grant Permissions</string>
+    <string name="perm_call_screening">Call Screening</string>
+    <string name="perm_contacts">Contacts</string>
+    <string name="perm_receive_sms">Receive SMS</string>
+    <string name="perm_receive_mms">Receive MMS</string>
+    <string name="perm_answer_calls">Answer Calls</string>
+    <string name="perm_call_logs">Call Logs</string>
+    <string name="perm_phone_state">Phone State</string>
+    <string name="perm_read_sms">Read SMS</string>
+    <string name="perm_read_calendar">Read Calendar</string>
+    <string name="perm_notification_access">Notification Access</string>
+    <string name="perm_usage_stats">Usage Stats</string>
+    <string name="perm_battery_unrestricted">Battery Unrestricted</string>
+    <string name="include_sms">Include SMS</string>
+    <string name="minimal_duration">Minimum Duration</string>
+    <string name="answered_number"><short>Answered Number</short></string>
+    <string name="help_answered">
+        <![CDATA[
+        Allow calls from previously answered numbers.<br>
+        <br>
+        <h6><warn>Warning</warn></h6>
+        %s<br>
+        <br>
+        <b>Options:</b><br>
+        <br>
+        <h6><title>- Within Days</title></h6>
+        Calls that occurred before <highlight>%d days</highlight> are ignored.<br>
+        <br>
+        <h6><title>- Minimal Duration</title></h6>
+        Calls lasted less than <highlight>%d seconds</highlight> are ignored.<br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">Do not enable this feature for seniors or anyone less capable of identifying fraudulent calls, as this could expose them to repeated fraudulent calls.</string>
+    <string name="acknowledged">Acknowledged</string>
+    <string name="warning">Warning</string>
+</resources>

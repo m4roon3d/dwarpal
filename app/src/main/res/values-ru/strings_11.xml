@@ -1,0 +1,70 @@
+<resources>
+    <string name="for_example">Например:</string>
+    <string name="yesterday_abbrev">Вчера</string>
+    <string name="help_meeting_mode">
+        <![CDATA[
+        Отклонять звонки во время онлайн-видеоконференций.<br> <br>
+        Проверяет, запущена ли какая-либо выбранная программа в качестве <b>фонового сервиса</b>,
+        что обычно используется видеоконференц-приложениями для поддержания связи.<br>
+        <br>
+        Это относится как к звонкам, так и к сообщениям.<br>
+        <br>
+        <priority><b>Стандартный приоритет: 20</b></priority>
+        ]]>
+    </string>
+    <string name="in_meeting">Режим собрания</string>
+    <string name="search_number">Поиск номера</string>
+    <string name="http_header">Заголовок HTTP</string>
+    <string name="help_http_header">
+        <![CDATA[
+        Один атрибут на строку.
+        ]]>
+    </string>
+    <string name="tags_supported">
+        <![CDATA[
+        Поддерживаемые теги:<br><br>
+        ]]>
+    </string>
+    <string name="auth_tags">
+        <![CDATA[
+        - <title><b>{basic_auth(username:password)}</b></title><br>
+        &ensp; Для API, требующих простую HTTP-авторизацию. Например:<br>
+        &emsp; <sample>{basic_auth(111:222)}</sample><br>
+        &ensp; будет преобразовано в:<br>
+        &emsp; <sample>Authorization: Basic MTExOjIyMg== </sample><br>
+        ]]>
+    </string>
+    <string name="initial_row_count">Начальное количество строк</string>
+    <plurals name="rows">
+        <item quantity="one">%d строка</item>
+        <item quantity="two">%d строки</item>
+        <item quantity="few">%d строки</item>
+        <item quantity="many">%d строк</item>
+        <item quantity="other">%d строк</item>
+    </plurals>
+
+    <string name="label_max_none_scroll_items">Порог прокрутки</string>
+    <string name="help_max_none_scroll_items">
+        <![CDATA[
+        Максимальное количество элементов, которое может отображаться в списке, прежде чем появится полоса прокрутки.
+        ]]>
+    </string>
+    <string name="label_max_scroll_height">Высота прокрутки</string>
+    <string name="help_max_scroll_height">
+        <![CDATA[
+        Когда появляется полоса прокрутки, это значение представляет собой высоту списка в процентах от экрана.
+        ]]>
+    </string>
+    <string name="label_max_regex_lines">Макс. строк рег. выражения</string>
+    <string name="help_max_regex_lines">
+        <![CDATA[
+        Максимальное количество строк для отображения текста регулярного выражения, оставшийся текст будет усечен и дополнен многоточием.
+        ]]>
+    </string>
+    <string name="label_max_desc_lines">Макс. строк описания</string>
+    <string name="help_max_desc_lines">
+        <![CDATA[
+        Максимальное количество строк для отображения текста описания, оставшийся текст будет усечен и дополнен многоточием.
+        ]]>
+    </string>
+</resources>

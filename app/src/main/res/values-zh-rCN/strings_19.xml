@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">来电筛选前</string>
+    <string name="pre_call_screening_is_triggered">来电筛选前事件已触发：%s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        在来电号码被规则检查之前进行预处理，使其能够即时修改规则。<br>
+        <br>
+        这样的工作流程会在有来电时自动触发。<br>
+        <br>
+        用例：<br>
+        <sample>
+          &ensp; 在筛选电话号码之前，删除号码中多余的前导字符，
+          因为有些运营商支持单张SIM卡双号码。<br>
+        </sample>
+        <br>
+        典型设置：<br>
+        - 来电筛选前<br>
+        - 修改号码
+        ]]>
+    </string>
+    <string name="action_modify_number">修改号码</string>
+    <string name="modify_number_template">来电号码 %s 已修改为 %s。</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        在来电号码被规则检查之前对其进行修改。<br>
+        <br>
+        <title><b>用例</b>：</title><br>
+        &ensp; 某些移动网络运营商支持同一张SIM卡上的双号码，他们会给次要号码添加额外的开头数字。<br>
+        &ensp;   例如：3312345679 可能会变成 <sample>123</sample>3312345679。<br>
+        &ensp; 开头的 <sample>123</sample> 需要在检查前被移除。<br>
+        <br>
+        <title><b>典型设置：</b></title> <br>
+        - <b>来电筛选前</b> <br>
+        - <b>替换号码</b> <br>
+        &emsp; 从: <sample>^123</sample> <br>
+        &emsp; 到: <sample>留空</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">已阻止</string>
+    <string name="allowed">已允许</string>
+    <string name="help_notification">
+        <![CDATA[
+        内置通知渠道： <br>
+        <br>
+        <title><b>无</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; 完全没有通知。 <br>
+        <br>
+        <title><b>低</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; 出现在状态栏和通知阴影中。 <br>
+        <br>
+        <title><b>中</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; 伴随声音出现在状态栏和通知阴影中。 <br>
+        <br>
+        <title><b>高</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; 伴随声音出现在状态栏、通知阴影和浮动通知中。 <br>
+        <br>
+        <title><b>高（静音）</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; 它类似于<b>高</b>，但静音。 <br>
+        &ensp; 它非常适合活跃的 <highlight><b>短信聊天</b></highlight>，因为持续的声音可能会令人烦恼。 <br>
+          当屏幕解锁且短信应用在前台打开时，被视为活跃的 <highlight><b>短信聊天</b></highlight>。 <br>
+        ]]>
+    </string>
+    <string name="none">无</string>
+    <string name="low">低</string>
+    <string name="high">高</string>
+    <string name="sms_chat">短信聊天</string>
+    <string name="call_channel">呼叫渠道</string>
+    <string name="sms_channel">短信渠道</string>
+    <string name="channel_id">渠道ID</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        此ID将在系统设置中显示为通知渠道。<br>
+        <br>
+        一旦创建，该ID无法编辑。
+        ]]>
+    </string>
+    <string name="channel_importance">重要性</string>
+    <string name="channel_group">渠道分组</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        留空时，通知将自动分为三类：<br>
+        <br>
+        - 垃圾来电 <br>
+        - 垃圾短信 <br>
+        - 有效短信 <br>
+        <br>
+        如果指定了分组，它们将单独分组。
+        ]]>
+    </string>
+    <string name="mute">静音</string>
+    <string name="sound">声音</string>
+    <string name="help_sound">
+        <![CDATA[
+        声音只能在新渠道创建时设置，
+         一旦创建，只能在系统设置中修改。<br>
+        <br>
+        <b>自定义声音</b><br>
+        部分手机允许通过应用直接导入自定义铃声。
+        对于其他手机，请通过系统设置导入，然后在应用中选择。<br>
+        ]]>
+    </string>
+    <string name="default_">默认</string>
+    <string name="select_notification_sound">选择通知声音</string>
+    <string name="unknown">未知</string>
+    <string name="icon_color">图标颜色</string>
+    <string name="confirm_to_delete">确认删除？</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        创建新的通知渠道。<br>
+        <br>
+        <highlight><b>长按</b></highlight>此下拉列表中的通知渠道即可编辑。
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        此渠道目前被以下规则使用。<br>
+        <br>
+        %s<br>
+        <br>
+        删除此渠道后请务必更新这些规则。<br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        通知渠道将被强制静音，即使其被配置为高重要性。
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">LED颜色</string>
+    <string name="help_led_color">
+        <![CDATA[
+        灯光颜色只能在新渠道创建时设置，
+         一旦创建，只能在系统设置中修改。<br>
+        ]]>
+    </string>
+    <string name="icon">图标</string>
+    <string name="automatic">自动</string>
+    <string name="medium">中</string>
+    <string name="high_muted">高（静音）</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        重要性只能在新渠道创建时设置，
+         一旦创建，只能在系统设置中修改。<br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">点击ARGB文本可手动编辑。</string>
+</resources>

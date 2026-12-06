@@ -1,0 +1,55 @@
+<resources>
+    <string name="help_number_rules">
+        <![CDATA[
+        Правила для номерів застосовуються як до номера вхідного дзвінка, так і до номера SMS.<br>
+        <br>
+        <h5><title> - Приклади</title></h5>
+        Приклади можна знайти на <a href="https://github.com/aj3423/SpamBlocker/wiki/Regex-Templates">Wiki-сторінці</a>.<br>
+        <br>
+        <h5><title> - Оптимізація Regex</title></h5>
+        Для спрощення регулярного виразу,
+          <error><b>+</b></error> та <error><b>початкові нулі</b></error>
+          видаляються перед перевіркою, наприклад:<br>
+        &emsp; Усі ці формати:<br>
+        &emsp;&emsp; 123456789 &emsp;(звичайний номер)<br>
+        &emsp;&emsp; <error><b>+</b></error>123456789 &emsp;(з початковим <error><b>+</b></error>)<br>
+        &emsp;&emsp; <error><b>0</b></error>123456789 &emsp;(з внутрішнім префіксом <error><b>0</b></error>)<br>
+        &emsp;&emsp; <error><b>00</b></error>123456789 &emsp;(два <error><b>0</b></error>)<br>
+        &emsp; <b>Усі</b> вони перевіряються як 123456789 і можуть бути зіставлені за допомогою <highlight><b>123.*</b></highlight><br>
+        Цю оптимізацію номера можна <b>вимкнути</b> за допомогою прапора regex `Raw Number`.<br>
+        <br>
+        <h5><title> - Типові патерни</title></h5>
+        &ensp; - Будь-який номер: <highlight><b>.*</b></highlight> (регулярний вираз .* еквівалентний підстановці * в інших додатках) <br>
+        &ensp; - Точний номер: <highlight><b>12345</b></highlight> <br>
+        &ensp; - Починається з 400: <highlight><b>400.*</b></highlight> <br>
+        &ensp; - Закінчується на 123: <highlight><b>.*123</b></highlight> <br>
+        &ensp; - 7 цифр: <highlight><b>.{7}</b></highlight> <br>
+        &ensp; - Менше 5: <highlight><b>.{0,4}</b></highlight> <br>
+        &ensp; - Більше 10: <highlight><b>.{11,}</b></highlight> <br>
+        &ensp; - Невідомий/Прихований/Порожній номер: <highlight><b>.{0}</b></highlight> або <highlight><b>^$</b></highlight> <br>
+        &ensp; - Відповідність будь-якому з шаблонів: <highlight><b>(12.*|.*89)</b></highlight> <br>
+        &ensp; - Починається з 400, з кодом країни 11 або без нього: <highlight><b>(?:11)?400.*</b></highlight> <br>
+        <br>
+        <h5><title> - Інтерфейс користувача</title></h5>
+        Зніміть прапорці, щоб вимкнути правило, <error><b>проведіть пальцем вліво, щоб видалити</b></error> його.<br>
+        <br>
+        Список <b>відображається</b> у порядку спадання пріоритету, зростання опису та зростання шаблону.<br>
+        <br>
+        <h5><title> - Імпорт правил з .csv</title></h5>
+        Довго натисніть кнопку `Add`, щоб імпортувати номери з файлу .csv.<br>
+        <br>
+        ]]>
+    </string>
+    <string name="import_csv_columns">
+        <![CDATA[
+         Підтримувані стовпці:<br>
+         - <no_translate><b>pattern</b></no_translate>: Регулярний вираз (<b>обов\'язково</b>)<br>
+         - <no_translate><b>description</b></no_translate>: Опис<br>
+         - <no_translate><b>priority</b></no_translate>: Пріоритет, за замовчуванням 1<br>
+         - <no_translate><b>flags</b></no_translate>: 1(Застосовувати до дзвінка), 2(Застосовувати до SMS), 3(обидва), за замовчуванням 3<br>
+         - <no_translate><b>isBlacklist</b></no_translate>: Чорний або білий список. <no_translate>true</no_translate> або <no_translate>false</no_translate>, за замовчуванням <no_translate>true</no_translate><br>
+         - <no_translate><b>blockType</b></no_translate>: Тип блокування. 0~2 відповідає 3 типам блокування, за замовчуванням 0<br>
+         - <no_translate><b>importance</b></no_translate>: Тип сповіщення. 0~4 відповідає 5 типам сповіщень, за замовчуванням 2<br>
+        ]]>
+    </string>
+</resources>

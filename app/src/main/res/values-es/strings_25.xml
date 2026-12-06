@@ -1,0 +1,119 @@
+<resources>
+    <string name="report_bug">Reportar</string>
+    <string name="generate_tag">Generar etiqueta</string>
+    <string name="bot_preset_phoneblock"><no_translate>🇩🇪 🌐 PhoneBlock</no_translate></string>
+    <string name="help_bot_preset_phoneblock">
+    <![CDATA[
+        Descarga números spam de %s e impórtalos a la base de datos local. <br>
+        <br>
+        El flujo de trabajo se ejecuta diariamente, descarga la lista completa en la primera ejecución y luego solo realiza actualizaciones incrementales en ejecuciones posteriores.
+    ]]>
+    </string>
+    <string name="workflow_not_saved">Flujo de trabajo no guardado, guárdalo primero.</string>
+    <string name="default_value">Valor predeterminado</string>
+    <string name="save_tag">Guardar etiqueta</string>
+    <string name="help_save_tag">
+    <![CDATA[
+        Guarda un valor de etiqueta para reutilizarlo en futuras ejecuciones del flujo de trabajo. <br>
+        <br>
+        Está vinculada al flujo de trabajo y se eliminará automáticamente cuando se elimine el flujo de trabajo. <br>
+        <br>
+        <b>Caso de uso</b>: <br>
+        <sample>
+          &ensp; En escenarios que implican actualizaciones incrementales, una variable tipo puntero debe guardarse y reutilizarse en ejecuciones sucesivas.
+        </sample>
+    ]]>
+    </string>
+    <string name="load_tag">Cargar etiqueta</string>
+    <string name="help_load_tag">
+    <![CDATA[
+        Cargar una etiqueta que se guardó anteriormente.
+    ]]>
+    </string>
+    <string name="tag_is_set_to">La etiqueta %s está establecida en %s</string>
+    <string name="tag_is_saved_as">La etiqueta %s se guarda como %s</string>
+    <string name="set_tag">Establecer etiqueta</string>
+    <string name="help_set_tag">
+    <![CDATA[
+        Establecer manualmente un valor de etiqueta.
+    ]]>
+    </string>
+    <string name="tag_value">Valor de etiqueta</string>
+    <string name="help_generate_tag">
+    <![CDATA[
+        Extrae contenido del paso anterior y almacénalo en una etiqueta personalizada para reutilizarlo en pasos posteriores. <br>
+        <br>
+        <b>Opciones</b> <br>
+        <br>
+        <title><b>Tipo de Análisis</b></title> <br>
+        Analiza el valor de la etiqueta, soporta expresiones regulares y xpath. <br>
+        <br>
+        <title><b>Nombre de la Etiqueta</b></title> <br>
+        El nombre de la etiqueta a generar. <br>
+        Por ejemplo, si el nombre de la etiqueta es <highlight>my_token</highlight>,
+         entonces puedes usar <highlight>{my_token}</highlight> en consultas HTTP posteriores. <br>
+    ]]>
+    </string>
+    <string name="max"><short>máx</short></string>
+    <string name="exporting_database">
+    <![CDATA[
+        Exportando %s números desde la base de datos, esto podría tardar alrededor de %s segundos.
+    ]]>
+    </string>
+    <string name="time_color">Color de tiempo</string>
+    <string name="help_time_color">
+    <![CDATA[
+        Resalta la marca de tiempo en diferentes colores según lo reciente que sea el registro. <br>
+        <br>
+        <b>Caso de uso</b>: <br>
+        &ensp; <sample>Revisa las llamadas de hoy por la noche comprobando todos los registros con una marca de tiempo azul. </sample>
+    ]]>
+    </string>
+    <string name="help_time_color_values">
+    <![CDATA[
+        Debe ser <title><no_translate>today</no_translate></title> o
+        un número seguido de <b><no_translate>min</no_translate></b>
+        (p. ej. <title><no_translate>5min</no_translate></title>,
+        <title><no_translate>120min</no_translate></title>)
+    ]]>
+    </string>
+    <string name="invalid_value_see_tooltip">Valor inválido, consulte la información sobre herramientas para obtener ayuda</string>
+    <string name="faq"><short>Preg.</short></string>
+    <string name="faq_priority">
+    <![CDATA[
+        Cada filtro tiene su valor de prioridad, como indica el término, determina el orden en que se verifica la llamada. <br>
+        <br>
+        Por defecto, <br>
+        <br>
+        - <highlight>Reglas de lista blanca</highlight> tienen prioridad <priority>10</priority> <br>
+        &ensp; <sample>Ej.: Contactos, LlamadaRepetida, AplicacionesRecientes, etc </sample><br>
+        <br>
+        - <error>Reglas de lista negra</error> tienen prioridad <priority>0</priority> <br>
+        &ensp; <sample>Ej.: STIR, Base de datos, etc </sample> <br>
+        <br>
+        Cuando ambas están habilitadas, las reglas de lista blanca sobrescribirán a las de lista negra ya que 10 > 0. <br>
+        <br>
+        Para reglas regex, la prioridad puede establecerse en cualquier número entre <priority>-2147483648</priority>
+          y <priority>2147483647</priority>. <br>
+        Reglas diferentes pueden tener la misma prioridad siempre que sean del mismo tipo, sin embargo,
+          <warn><b>nunca asignes la misma prioridad a ambas
+          reglas de lista blanca y lista negra</b></warn>, puede causar un comportamiento aleatorio. <br>
+        <br>
+        La función <title>Modo de Reunión</title> tiene prioridad <priority>20</priority> por defecto,
+          porque debe bloquear cualquier llamada durante una reunión. <br>
+        Y <priority>-1</priority> para <title>Consulta Instantánea</title>,
+          por lo que solo se verifica después de que la llamada haya pasado todos los filtros locales. <br>
+        <br>
+        <b>Casos de uso</b> de personalizar la prioridad: <br>
+        <br>
+        - <sample>Bloquear siempre un número concreto, sin importar si se repite</sample> <br>
+         &ensp; Establece una regla con prioridad > 10 para sobrescribir <title>Llamada Repetida</title>. <br>
+        <br>
+        - <sample>Permitir siempre un número</sample> <br>
+         &ensp; Establécelo en > 20 para sobrescribir <title>Modo de Reunión</title>. <br>
+        <br>
+        - <sample>Probar una regla regex</sample> <br>
+         &ensp; Establécelo en 999 para sobrescribir todos los demás filtros y no tener que desactivarlos temporalmente uno por uno.
+    ]]>
+    </string>
+</resources>

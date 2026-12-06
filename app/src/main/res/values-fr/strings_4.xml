@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Lorsque cette option est activée, tous les appels (messages) seront autorisés pendant cette période. En général, il n\'y a pas d\'appels indésirables la nuit. <br>
+        <br>
+        Si l\'heure de début est supérieure à l\'heure de fin, par exemple, 20h00 -> 07h00, cela signifie la période de 20h00 le soir à 07h00 le lendemain matin. <br>
+        <br>
+        <priority><b>Priorité : 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Ces drapeaux modifient le comportement de correspondance de l\'expression régulière. <br>
+            <br>
+
+            <title><b>Numéro brut</b></title> : <br>
+            &ensp; Lorsque activé, le numéro de téléphone ne sera pas optimisé, le <highlight><b>+</b></highlight>
+            et les <highlight><b>zéros initiaux</b></highlight> seront conservés, utile pour différencier les numéros de téléphone nationaux.<br>
+            <br>
+
+            <title><b>Ignorer l\'indicatif du pays</b></title> : <br>
+            &ensp; Lorsque activé, le <error>+</error> initial et l\'<error>indicatif du pays</error>
+             seront supprimés d\'un numéro international.<br>
+            <br>
+            Par exemple, <error>+33</error><highlight>12345</highlight> et
+            <error>+44</error><highlight>12345</highlight> deviendront tous deux <highlight>12345</highlight>,
+            ce qui vous permet d\'utiliser une expression régulière plus simple `123.*` au lieu de `(33|44)*123.*` pour faire correspondre les numéros internationaux.<br>
+            <br>
+
+            <title><b>Sensible à la casse</b></title>:<br>
+            &ensp; Par défaut, la correspondance de l\'expression régulière est insensible à la casse, <highlight><b>a</b></highlight>
+              correspondrait à la fois à <highlight><b>a</b></highlight> et à <highlight><b>A</b></highlight>. <br>
+            &ensp; Activez ceci pour la rendre sensible à la casse. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Numéro brut</item>
+        <item>Ignorer l\'indicatif du pays</item>
+        <item>Sensible à la casse</item>
+    </string-array>
+    <string name="disable_number_optimization">Cette optimisation peut être désactivée en utilisant le drapeau d\'expression régulière \"Numéro Brut\", appuyez sur l\'icône du drapeau à droite pour l\'activer.</string>
+</resources>

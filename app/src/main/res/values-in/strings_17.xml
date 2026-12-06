@@ -1,0 +1,75 @@
+<resources>
+    <string name="emergency">Darurat</string>
+    <string name="emergency_situation">Situasi Darurat</string>
+    <string name="help_emergency_situation">
+        <![CDATA[
+        Setelah menghubungi nomor darurat, izinkan semua panggilan masuk untuk jangka waktu tertentu.<br>
+        <br>
+        <h5><title>- Durasi</title></h5>
+        Pengaturan default <highlight><b>120 Menit</b></highlight> berarti semua panggilan akan diizinkan
+        dalam 120 menit berikutnya setelah menghubungi nomor darurat.<br>
+        <br>
+        <h5><title>- Nomor Tambahan</title></h5>
+        Menghubungi nomor apa pun dalam daftar ini juga akan memicu fitur ini.<br>
+        <br>
+        Tidak perlu menambahkan nomor seperti 911 di sini secara eksplisit, karena Android menyertakan bawaan
+        daftar nomor darurat untuk setiap negara (misalnya: polisi, pemadam kebakaran, ambulans).<br>
+        <br>
+        Pisahkan nomor dengan koma, seperti:<br>
+        &ensp; <sample>111, 222, 3333</sample><br>
+        <br>
+        <h5><title>- Reset</title></h5>
+        Tekan tombol ini untuk mengatur ulang fitur ini jika terpicu karena kesalahan atau selama pengujian.<br>
+        <br>
+        <h5><title>- Uji</title></h5>
+        Simulasikan panggilan keluar untuk menguji apakah nomor tersebut adalah nomor darurat.<br>
+        <br>
+        <priority><b>Prioritas bawaan: Maks</b></priority> <br>
+        <warn>Catatan</warn> <br>
+        Jika Anda ingin selalu memblokir panggilan yang gagal pengesahan STIR atau cocok dengan aturan tertentu, turunkan prioritas ini dan naikkan prioritas aturan tersebut.
+        ]]>
+    </string>
+    <string name="reset">Reset</string>
+    <string name="status">Status</string>
+    <string name="inactive">Tidak Aktif</string>
+    <string name="confirm_to_reset">Konfirmasi reset?</string>
+
+    <string name="additional_numbers">Nomor Tambahan</string>
+    <string name="call_to_number">Ke Nomor</string>
+    <string name="call_to">Panggil Ke</string>
+    <string name="push_alert">Peringatan Push</string>
+    <string name="help_push_alert">
+        <![CDATA[
+        Setelah menerima notifikasi tertentu, izinkan semua panggilan masuk untuk jangka waktu yang ditentukan.<br>
+        <br>
+        Contoh kasus penggunaan umum:<br>
+        &ensp; Ketika ada notifikasi seperti:<br>
+        &emsp; Judul: <sample>Pembaruan Pesanan:</sample><br>
+        &emsp; Isi: <sample>Pesanan Anda telah diambil oleh pengemudi…</sample><br>
+        &ensp; Pengemudi mungkin akan menghubungi Anda untuk mengonfirmasi detail.<br>
+        <br>
+        <b>Izin yang diperlukan:</b> <br>
+        1. Optimasi baterai (tidak terbatas atau dioptimalkan)<br>
+        2. Akses Notifikasi<br>
+        <br>
+        Opsi:<br>
+        <br>
+        <h6><title>- Aplikasi</title></h6>
+        Ini hanya akan memeriksa notifikasi dari aplikasi ini.<br>
+        <br>
+        <h6><title>- Konten Notifikasi</title></h6>
+        Regex ini akan mencocokkan <b>judul dan isi notifikasi</b>.<br>
+        Contoh untuk kasus penggunaan di atas:<br>
+        &emsp; <highlight>pembaruan pesanan.*diambil oleh pengemudi.*</highlight><br>
+        <br>
+        <h6><title>- Durasi</title></h6>
+        Panggilan akan diizinkan selama periode ini, ditentukan dalam menit.<br>
+        <br>
+        <priority><b>Prioritas: 10</b></priority>
+        ]]>
+    </string>
+    <string name="notification_content">Konten Notifikasi</string>
+    <string name="app">Aplikasi</string>
+    <string name="choose">Pilih</string>
+    <string name="usage_statistics">Statistik Penggunaan</string>
+</resources>

@@ -1,0 +1,55 @@
+<resources>
+    <string name="help_number_rules">
+        <![CDATA[
+        Las reglas del número se aplican tanto al número de la llamada entrante como al número del SMS.<br>
+        <br>
+        <h5><title> - Ejemplos</title></h5>
+        Hay algunos ejemplos en la <a href="https://github.com/aj3423/SpamBlocker/wiki/Regex-Templates">página de Wiki</a>.<br>
+        <br>
+        <h5><title> - Optimización de Regex</title></h5>
+        Para simplificar la regex,
+          <error><b>+</b></error> y <error><b>los ceros iniciales</b></error>
+          se eliminan antes de la comprobación, por ejemplo:<br>
+        &emsp; Todos estos formatos:<br>
+        &emsp;&emsp; 123456789 &emsp;(número normal)<br>
+        &emsp;&emsp; <error><b>+</b></error>123456789 &emsp;(con <error><b>+</b></error> inicial)<br>
+        &emsp;&emsp; <error><b>0</b></error>123456789 &emsp;(con prefijo de línea troncal nacional <error><b>0</b></error>)<br>
+        &emsp;&emsp; <error><b>00</b></error>123456789 &emsp;(dos <error><b>0</b></error>s)<br>
+        &emsp; <b>Todos</b> se comprueban como 123456789 y pueden coincidir con <highlight><b>123.*</b></highlight><br>
+        Esta optimización del número se puede <b>desactivar</b> con el indicador regex `Raw Number`.<br>
+        <br>
+        <h5><title> - Algunos patrones típicos</title></h5>
+        &ensp; - Cualquier número: <highlight><b>.*</b></highlight> (la expresión regular .* es equivalente al comodín * en otras aplicaciones) <br>
+        &ensp; - Número exacto: <highlight><b>12345</b></highlight> <br>
+        &ensp; - Comienza con 400: <highlight><b>400.*</b></highlight> <br>
+        &ensp; - Termina con 123: <highlight><b>.*123</b></highlight> <br>
+        &ensp; - 7 dígitos: <highlight><b>.{7}</b></highlight> <br>
+        &ensp; - Más corto que 5: <highlight><b>.{0,4}</b></highlight> <br>
+        &ensp; - Más largo que 10: <highlight><b>.{11,}</b></highlight> <br>
+        &ensp; - Número desconocido/privado/vacío: <highlight><b>.{0}</b></highlight> o <highlight><b>^$</b></highlight> <br>
+        &ensp; - Coincide con cualquiera de los patrones: <highlight><b>(12.*|.*89)</b></highlight> <br>
+        &ensp; - Comienza con 400, con el código de país 11 inicial o no: <highlight><b>(?:11)?400.*</b></highlight> <br>
+        <br>
+        <h5><title> - Relacionado con la IU</title></h5>
+        Desmarque las casillas de verificación para deshabilitar la regla, <error><b>deslice hacia la izquierda para eliminar</b></error> it.<br>
+        <br>
+        La lista se <b>muestra</b> en orden descendente de prioridad, descripción ascendente y patrón ascendente.<br>
+        <br>
+        <h5><title> - Importar reglas desde .csv</title></h5>
+        Mantenga presionado el botón `Add` para importar números desde el archivo .csv.<br>
+        <br>
+        ]]>
+    </string>
+    <string name="import_csv_columns">
+        <![CDATA[
+         Columnas compatibles:<br>
+         - <no_translate><b>pattern</b></no_translate>: La expresión regular (<b>obligatorio</b>)<br>
+         - <no_translate><b>description</b></no_translate>: Descripción<br>
+         - <no_translate><b>priority</b></no_translate>: Prioridad, predeterminado 1<br>
+         - <no_translate><b>flags</b></no_translate>: 1(Aplicar a llamada), 2(Aplicar a SMS), 3(ambos), predeterminado 3<br>
+         - <no_translate><b>isBlacklist</b></no_translate>: Lista negra o blanca. <no_translate>true</no_translate> o <no_translate>false</no_translate>, predeterminado <no_translate>true</no_translate><br>
+         - <no_translate><b>blockType</b></no_translate>: Tipo de bloqueo. 0~2 correspondientes a los 3 tipos de bloqueo, predeterminado 0<br>
+         - <no_translate><b>importance</b></no_translate>: Tipo de notificación. 0~4 correspondientes a los 5 tipos de notificación, predeterminado 2<br>
+        ]]>
+    </string>
+</resources>

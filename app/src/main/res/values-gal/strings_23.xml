@@ -1,0 +1,135 @@
+<resources>
+    <string name="workflow_actions">Accións</string>
+    <string name="work_state_template">Estado: %s</string>
+    <string name="stop_reason_template">Motivo da parada: %s</string>
+    <string name="any">Calquera</string>
+    <string name="sim_card">Tarxeta SIM</string>
+    <string name="sim_slot_template">SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        Aplica esta regra a todas as SIM ou só á SIM seleccionada. <br>
+        <br>
+        Non é necesario cambiar isto se só usas unha tarxeta SIM ou non necesitas distinguir entre varias SIM. <br>
+        <br>
+        Require Android 12+.
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        Non é necesario cambiar isto se só usas unha tarxeta SIM ou non necesitas distinguir entre varias SIM. <br>
+        <br>
+        Cando se establece como \"Calquera\", comprobaranse todas as regras, e ignoraranse todas as configuracións de SIM por regra. <br>
+        Cando se selecciona unha SIM, a chamada/SMS simularase na SIM seleccionada. <br>
+        <br>
+        Require Android 12+.
+        ]]>
+    </string>
+    <string name="missing_permission">O permiso %s é necesario pero non concedido.</string>
+    <string name="copy_verification_code_regex">código.*?(\\d+)</string>
+    <string name="foreign_number">Número estranxeiro</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        Permitir SMS que conteñan \"código de verificación\" ou \"código de validación\".
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        Extraer os díxitos despois da palabra \"código\". <br>
+        <br>
+        Esta expresión regular non necesita ser moi estrita xa que a mensaxe xa foi filtrada polas regras de SMS.
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        Bloquea todas as chamadas internacionais excepto as do teu propio país coa expresión regular <error><b>\\+(?!39).*</b></error>,
+          as chamadas que superen esta regra non se permitirán inmediatamente, serán verificadas por outras regras. <br>
+        <br>
+        <warn>Cambia</warn> <b>39</b> polo código do teu país. <br>
+        <br>
+<b>Desglose da expresión regular</b> <br>
+        &ensp; - O indicador de expresión regular <b>Número en bruto</b> conserva o <b>+</b> inicial, se non, eliminarase antes de verificar. <br>
+        &ensp; - <error><b>\\+(?!39)</b></error> coincide con calquera número que comece con <b>+</b> e que non vaia seguido de <b>39</b> (números estranxeiros). <br>
+        <br>
+        <b>Consello</b><br>
+        Se recibes chamadas internacionais de contactos, aumenta a prioridade dos Contactos a máis de 20 para anular esta regra.
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        Tamén coñecido como <b>Número Descoñecido</b> ou <b>Número Baleiro</b>, son cadeas baleiras que
+         poden ser coincidentes con calquera de: <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; un campo de expresión regular <error>baleiro</error>. <br>
+        <br>
+        A <priority>prioridade</priority> establécese en <priority>20</priority> para anular outras funcións como <b>Chamada Repetida</b>,
+        polo que sempre se bloquean aínda que se repitan.
+        ]]>
+    </string>
+    <string name="verification_code">Código de verificación</string>
+    <string name="verification_code_regex">.*(verificación|validación).*código.*</string>
+    <string name="private_number">Número privado</string>
+    <string name="always">Sempre</string>
+    <string name="sim_icon">Icona da SIM</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        Require o permiso \"Estado do teléfono\". <br>
+        <br>
+        <b>Automático</b> <br>
+        &ensp; Mostrar iconas de SIM só cando se usan varias tarxetas SIM. <br>
+        <br>
+        <b>Sempre</b> <br>
+        &ensp; Mostrar sempre as iconas da SIM.
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        Este interruptor serve para desactivar rapidamente a aplicación, útil cando esperas unha chamada ou mensaxe específica. <br>
+        <br>
+        Tamén podes activalo desde a <minor><b>Configuración Rápida Despregable</b></minor>. <br>
+        <br>
+        O filtrado de chamadas e SMS tamén debe ser activado por separado debaixo, só funciona cando este está activado.
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">Filtrado</string>
+    <string name="custom_tile">Mosaico personalizado</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        Activa/desactiva regras rapidamente usando o mosaico de Configuración rápida <title><b>Personalizado</b></title>. Mentres o mosaico global activa/desactiva toda a aplicación,
+         este mosaico personalizado pode dirixirse a regras específicas. <br>
+        <br>
+        Esta configuración demostra como activar/desactivar rapidamente o bloqueo de non contactos: <br>
+        <sample>
+        &ensp; Bloquear números descoñecidos por defecto,
+         pero habilitalos temporalmente mentres se manteñen filtrados por filtros como STIR e API.<br>
+        </sample>
+        <br>
+        Esta configuración implica tanto unha regra de regex como un fluxo de traballo. Cando o mosaico está: <br>
+        &ensp; - <highlight><b>Activado</b></highlight> <br>
+        &emsp;  Este fluxo de traballo executarase antes de que as chamadas sexan filtradas, habilitará a regra de regex. <br>
+        <br>
+        &ensp; - <sample><b>Desactivado</b></sample> <br>
+        &emsp;  Este fluxo de traballo nunca se executará, a regra nunca funcionará. <br>
+        <br>
+        En resumo, <b>cando o mosaico está activado, a regra está activada, e viceversa</b>.
+        ]]>
+    </string>
+    <string name="detected_sim_count">Só se detecta %s tarxeta SIM.</string>
+    <string name="requires_min_android_ver">Require Android %s ou superior.</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        Permitir contactos na SIM 2 e bloquear todo o demais. <br>
+        <br>
+        Require Android 12+. <br>
+        <br>
+        Isto engadirá dúas regras para a SIM 2: <br>
+        &ensp; - Permitir contactos, <priority>prioridade 12</priority>. <br>
+        &ensp; - Bloquear todo o demais, <priority>prioridade 11</priority>.
+        Isto anula configuracións como Chamada repetida, polo que sempre se bloquearán aínda que se repitan.
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">Non-Contactos da SIM 2</string>
+    <string name="sim_2_contacts">Contactos da SIM 2</string>
+</resources>

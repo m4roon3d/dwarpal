@@ -1,0 +1,183 @@
+<resources>
+    <string name="auto_report">Auto Report</string>
+    <string name="manual_report">Manual Report</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    Auto report the number if it\'s blocked by following reasons: <br>
+    <br>
+    &ensp; - <error>Non-Contacts</error>  <br>
+    &ensp; - <error>STIR/SHAKEN</error> attestation <br>
+    &ensp; - <error>Number Regex</error> <br>
+    <br>
+    This doesn\'t impact manual reporting.
+    ]]>
+    </string>
+
+    <string name="action_parse_csv">Parse CSV</string>
+    <string name="action_parse_xml">Parse XML</string>
+    <string name="action_regex_extract">Regex Extract</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        Parse csv data bytes to a list of numbers. <br>
+        <br>
+        The column containing the numbers <b>must</b> be named <title><b><no_translate>pattern</no_translate></b></title>. <br>
+        <br>
+        For third-party csv files with different header names, map them to
+        <title><b><no_translate>pattern</no_translate></b></title> using the <b>Column Mapping</b>. <br>
+        <br>
+        For example: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>Note</b></warn> <br>
+        For parsing plain text files without column headers, use <b>Regex Extract</b> instead.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        Parse xml data bytes using <title>xpath</title> and generate a list of numbers.
+        ]]>
+    </string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        Search for a regex pattern in text, find all occurrences and generate a list of numbers. <br>
+        <br>
+        This can also be used to parse plain text files with one number per line. <br>
+        <br>
+        For example, parse text: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        with regex: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        Send an HTTP request and retrieve the response as data bytes.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        Export the current settings as data bytes.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        Apply settings from data bytes.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        Read data bytes from a file.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        Write data bytes to a file.
+        ]]>
+    </string>
+    <string name="action_find_rules">Find Rules</string>
+    <string name="action_modify_rules">Modify Rules</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        Find one or multiple regex rules that match a particular description.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        Modify the attributes of one or more rules. <br>
+        <br>
+        Depending on the workflow trigger type, rules can be modified permanently or temporarily. <br>
+        <br>
+        Modifiable attributes: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; The regex <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; The description <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; The priority <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: Block, <no_translate>false</no_translate>: allow <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; Apply to: <br>
+        &ensp; 1: call, 2: SMS, 3: both, 0: disable <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; The notification channel id string<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: reject, 1: silence, 2: hang-up <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… Or <no_translate>null</no_translate> for any SIM.
+        ]]>
+    </string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        Add a list of numbers to the spam database.
+        ]]>
+    </string>
+    <string name="action_import_as_regex_rule">Import as a Regex Rule</string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        Generate a new regex rule. <br>
+        <br>
+        For example: <br>
+        <sample>
+        &ensp; After parsing the CSV, combine all the numbers into a single regex rule.
+        </sample>
+        ]]>
+    </string>
+    <string name="action_import_as_multiple_regex_rules">Import as Multiple Regex Rules</string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        Generate multiple regex rules. <br>
+        <br>
+        For example: <br>
+        &ensp; Generate a separate regex rule for each line in the CSV file.
+        ]]>
+    </string>
+    <string name="action_replace_number">Replace Number</string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        Normalize numeric patterns from third-party sources to regex format. <br>
+        <br>
+        For example, to map <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        to <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        Add two <b>Replace Number</b> actions: <br>
+        &ensp; - Replace `<error>(\\+)</error>` with ``<br>
+        &ensp; - Replace `<error>(#)</error>` with `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="duration_in_minutes">Duration (minutes)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        Tap the <highlight>Test</highlight> button to manually run this workflow.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        Automate task runs on time-driven schedules. <br>
+        <br>
+        Use cases: <br>
+        &ensp; - <sample>Download spam numbers from the FTC-DNC registry everyday.</sample> <br>
+        <br>
+        &ensp; - <sample>Auto backup everyday and only keep the last 7 backups.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">Trigger</string>
+    <string name="delay_in_seconds">Delay (seconds)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        This feature temporarily changes the system default ringtone before ringing begins and
+         then reverts it after <highlight>%d seconds</highlight>, by which time the ringing is expected to have begun. <br>
+        <br>
+        Some phones offer features like <b>Vibrate First Then Ring</b> which may defer the ringing by, say, 6 seconds.
+         In that case, increase this delay accordingly.
+        ]]>
+    </string>
+</resources>

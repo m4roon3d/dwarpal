@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">Registros de historial</string>
+    <string name="repeat">Repetir</string>
+    <string name="repeat_interval_min">Intervalo de repetición (min)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        Se repite hasta que se reconoce para que nunca te pierdas notificaciones importantes. <br>
+        <br>
+        <warn>Nota</warn> <br>
+        Despierta el teléfono repetidamente y puede causar un mayor consumo de batería.
+        ]]>
+    </string>
+    <string name="schedule_alarm">Programar alarma</string>
+    <string name="search_engine">Motor de búsqueda</string>
+    <string name="search_online">Buscar en línea</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; El número entrante
+        ]]>
+    </string>
+    <string name="sending_request">Enviando solicitud…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        Habilita el informe automático exclusivamente para reglas regex específicas haciéndolas coincidir con las <highlight><b>descripciones</b></highlight> de las reglas. <br>
+        <br>
+        Ejemplo: <br>
+        &ensp; Regla 1: <error>.*won.*claim.*</error> <br>
+        &emsp; Descripción: <highlight><b>scam</b></highlight> <br>
+        &ensp; Regla 2: <error>.*balance.*bank.*</error> <br>
+        &emsp; Descripción: <highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; Configurar este filtro en <minor><b>scam</b></minor> garantiza que solo las llamadas bloqueadas por la regla 1 se informen automáticamente. <br>
+        <br>
+        La configuración predeterminada <minor><b>.*</b></minor> habilita el informe automático para las llamadas bloqueadas por cualquier regla regex. <br>
+        <br>
+        Consejo: <br>
+        Este es un campo de regex, haz coincidir varias reglas usando un patrón como <minor>(scam|ads|political)</minor>.
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        Los registros solo se guardan para flujos de trabajo con el tipo de activador <highlight>Horario</highlight>.
+        ]]>
+    </string>
+    <string name="api_tokens">Tokens de API</string>
+    <string name="local_ai">IA local</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        Clasifica manualmente algunos mensajes SMS para entrenar tu propio filtro de spam, funciona completamente de forma local. <br>
+        <br>
+        Algoritmo: Complement Naive Bayes. <br>
+        <br>
+        <priority><b>Prioridades:</b></priority> <br>
+        &ensp; <priority><b>1</b></priority> para <highlight>permitir</highlight> <br>
+        &ensp; <priority><b>-1</b></priority> para <error>bloquear</error> <br>
+        Estos valores predeterminados son inferiores a filtros como
+          <highlight>Contactos</highlight>(<priority><b>10</b></priority>) y <error>Reglas Regex</error>(<priority><b>0</b></priority>),
+        que tienen prioridad debido a su mayor confiabilidad.
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        Entrena al menos 10 mensajes, incluyendo al menos 1 mensaje <highlight>ham</highlight> (no spam) (p. ej., un OTP). Cuantas más muestras entrenes, más preciso será. <br>
+        <br>
+        <minor><b>Entrenamiento</b></minor> <br>
+        <br>
+        1. Muestra unos 1000 registros de SMS recientes de números desconocidos,
+          los mensajes de contactos se excluyen ya que siempre están permitidos. <br>
+        <br>
+        2. Desliza algunos registros para entrenar el modelo. <br>
+        &emsp;  Desliza hacia la <error>izquierda</error> - marcar como <error>spam</error> <br>
+        &emsp;  Desliza hacia la <highlight>derecha</highlight> - marcar como <highlight>ham</highlight> <br>
+        &emsp;  <sample>Tócalo</sample> - desmarcar <br>
+        &ensp; Cada deslizamiento entrena el modelo de inmediato, el <b>color del borde</b> indica su clasificación. <br>
+        <br>
+        3. Toca el botón <highlight><b>Probar</b></highlight>, todos los mensajes serán clasificados por el modelo entrenado. <br>
+        <br>
+        4. Revisa su <b>color de texto</b>. Si alguno es incorrecto, intenta entrenar más muestras. <br>
+        &ensp; Los números como <sample>0.5000</sample> son probabilidades de spam.
+        ]]>
+    </string>
+    <string name="spam">Spam</string>
+    <string name="ham">Ham</string>
+    <string name="unlabeled">Sin etiquetar</string>
+    <string name="search">Buscar</string>
+    <string name="train_it_first">El modelo aún no está entrenado, entrénalo primero.</string>
+    <string name="training">Entrenamiento</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        Esto eliminará permanentemente el modelo entrenado y <error><b>TODAS las clasificaciones manuales</b></error>.<br>
+        <br>
+        ¿Continuar?
+        ]]>
+    </string>
+    <string name="conflicts">Conflictos</string>
+</resources>
+

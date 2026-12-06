@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        Assegura\'t de <error><b>desactivar les notificacions de l\'aplicació de SMS</b></error> a la configuració del sistema
+         per evitar notificacions duplicades. <br>
+        <br>
+        Si l\'aplicació de SMS exigeix permís de notificació, pots mantenir-lo concedit
+         i desactivar tots els <b>canals de notificació</b> en el seu lloc.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        Per als SMS, aquesta aplicació gestiona les notificacions de SMS, només els filtra, els missatges de spam
+         continuaran estant presents a l\'aplicació de SMS. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>Nom del Trucador</b></title>:<br>
+        &ensp; L\'expressió regular coincidirà amb el nom de visualització del trucador (CNAP). <br>
+        <br>
+        Al registre de l\'historial de trucades, el nom del trucador apareixerà després del número de telèfon entre parèntesis si existeix, com ara: <br>
+        &ensp; <sample>12345 (Nom de Visualització)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">Nom del Trucador</string>
+    <string name="caller_name_rule">Regla de Nom del Trucador</string>
+    <string name="filter">Filtre</string>
+    <string name="geolocation">Ubicació geogràfica</string>
+    <string name="geolocation_rule">Regla d\'ubicació geogràfica</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>Ubicació geogràfica</b></title>:<br>
+        &ensp; L\'expressió regular coincidirà amb l\'ubicació geogràfica del número. <br>
+        <br>
+        &ensp; Això es basa en la biblioteca de Google <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         una base de dades offline que proporciona informació geogràfica per a números de telèfon. <br>
+        <br>
+        Per exemple: <br>
+        &ensp; Bloqueja números de <no_translate><sample>San Francisco, CA</sample></no_translate> amb la regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">Mostra/Amaga</string>
+    <string name="allowed_records">Registres permesos</string>
+    <string name="blocked_records">Registres bloquejats</string>
+    <string name="non_local_number">Número no local</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        Bloqueja les trucades no locals. Les trucades locals no es permeten explícitament aquí; les gestionen altres regles o es permeten per defecte. <br>
+        <br>
+        Substitueix <sample>Milan</sample> amb la teva regió real. <br>
+        <br>
+        La sintaxi <error>(?!Milan$).*</error> significa: <br>
+        &ensp; Coincideix qualsevol text que no sigui <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

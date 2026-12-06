@@ -1,0 +1,147 @@
+<resources>
+    <string name="pre_call_screening">Pre-Call Screening</string>
+    <string name="pre_call_screening_is_triggered">Pre-Call Screening event is triggered: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Preprocess the incoming number before it\'s checked by the rules, making it possible to modify rules on the fly.<br>
+        <br>
+        Such a workflow will be automatically triggered by an incoming call.<br>
+        <br>
+        Use case: <br>
+        <sample>
+          &ensp; Remove extra leading characters from the phone number before screening,
+          as some carriers support dual numbers on a single SIM card. <br>
+        </sample>
+        <br>
+        A typical setup:<br>
+        - Pre-Call Screening <br>
+        - Modify Number
+        ]]>
+    </string>
+    <string name="action_modify_number">Modify Number</string>
+    <string name="modify_number_template">The incoming number %s is modified to %s.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Modify the incoming call number before it\'s checked by the rules.<br>
+        <br>
+        <title><b>A use case</b>:</title><br>
+        &ensp; Some mobile network operators support dual numbers for the same SIM card, they add extra leading digits to the secondary number.<br>
+        &ensp;   For example: 3312345679 may become <sample>123</sample>3312345679. <br>
+        &ensp; The leading <sample>123</sample> needs to be removed before it\'s checked. <br>
+        <br>
+        <title><b>A typical setup:</b></title> <br>
+        - <b>Pre-Call Screening</b> <br>
+        - <b>Replace Number</b> <br>
+        &emsp; from: <sample>^123</sample> <br>
+        &emsp; to: <sample>leave as empty</sample>
+        ]]>
+    </string>
+    <string name="help_notification">
+        <![CDATA[
+        The built-in notification channels: <br>
+        <br>
+        <title><b>None</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; No notification at all. <br>
+        <br>
+        <title><b>Low</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Appears in the status bar and notification shade. <br>
+        <br>
+        <title><b>Medium</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Appears in the status bar and notification shade with a sound. <br>
+        <br>
+        <title><b>High</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Appears in the status bar, notification shade, and as heads-up pop-up with a sound. <br>
+        <br>
+        <title><b>High Muted</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; It\'s similar to <b>High</b> but mutes the sound. <br>
+        &ensp; It\'s ideal for active <highlight><b>SMS Chat</b></highlight> where continuous sounds might be annoying. <br>
+          It\'s considered active <highlight><b>SMS Chat</b></highlight> when the screen is unlocked and the SMS app is open in the foreground. <br>
+        ]]>
+    </string>
+    <string name="none">None</string>
+    <string name="low">Low</string>
+    <string name="medium">Medium</string>
+    <string name="high">High</string>
+    <string name="high_muted">High Muted</string>
+    <string name="sms_chat">SMS Chat</string>
+    <string name="blocked">Blocked</string>
+    <string name="allowed">Allowed</string>
+    <string name="call_channel">Call Channel</string>
+    <string name="sms_channel">SMS Channel</string>
+    <string name="channel_id">Channel ID</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        This ID will appear in system settings as the notification channel. <br>
+        <br>
+        Once created, the ID cannot be edited.
+        ]]>
+    </string>
+    <string name="channel_importance">Importance</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        The importance can only be set when creating a new channel,
+         once created, it can only be modified in system settings. <br>
+        ]]>
+    </string>
+    <string name="channel_group">Channel Group</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        When left empty, notifications are automatically grouped into three categories:<br>
+        <br>
+        - Spam call <br>
+        - Spam SMS <br>
+        - Valid SMS <br>
+        <br>
+        If a group is specified, they will be grouped separately.
+        ]]>
+    </string>
+    <string name="mute">Mute</string>
+    <string name="sound">Sound</string>
+    <string name="help_sound">
+        <![CDATA[
+        The sound can only be set when creating a new channel,
+         once created, it can only be modified in system settings. <br>
+        <br>
+        <b>Custom Sound</b><br>
+        Some phones allow direct import of custom ringtones via the app.
+        For others, import through system settings and then select it in the app. <br>
+        ]]>
+    </string>
+    <string name="default_">Default</string>
+    <string name="select_notification_sound">Select notification sound</string>
+    <string name="unknown">Unknown</string>
+    <string name="icon_color">Icon Color</string>
+    <string name="confirm_to_delete">Confirm to delete?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Create a new notification channel. <br>
+        <br>
+        <highlight><b>Long press</b></highlight> a notification channel in this dropdown list to edit it.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        This channel is currently used by the following rules. <br>
+        <br>
+        %s<br>
+        <br>
+        Make sure to update them after deleting this channel. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        The notification channel will be silenced by force, even if it\'s configured as high importance.
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">LED Color</string>
+    <string name="help_led_color">
+        <![CDATA[
+        The light color can only be set when creating a new channel,
+         once created, it can only be modified in system settings. <br>
+        ]]>
+    </string>
+    <string name="icon">Icon</string>
+    <string name="automatic">Auto</string>
+    <string name="tap_text_to_edit_color">Tap the ARGB text to manually edit it.</string>
+</resources>

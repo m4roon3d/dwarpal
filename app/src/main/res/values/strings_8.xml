@@ -1,0 +1,64 @@
+<resources>
+    <string name="database">Database</string>
+    <string name="total">Total</string>
+    <string name="replace_from">From</string>
+    <string name="replace_to">To</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Numbers in this database will be blocked.<br>
+        <br>
+        You can integrate any public database, or even multiple databases, you can also import numbers from local files.<br>
+        <br>
+        Check the \"Automation\" section below for how to schedule an auto-import task.<br>
+        <br>
+        It applies to both calls and SMS messages.<br>
+        <br>
+        <priority><b>Default Priority: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Spam numbers in the database will expire after N days, expired records will be deleted automatically.<br>
+        <br>
+        When disabled, numbers will never be deleted automatically.
+        ]]>
+    </string>
+    <string name="customize">Customize</string>
+    <string name="workflow">Workflow</string>
+    <string name="workflows">Workflows</string>
+    <string name="automation">Automation</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Workflows can be used to run tasks automatically, they can be triggered by schedule or events. <br>
+        <br>
+        There are presets for a quick setup, you can also build it from scratch, or import from a json that shared from other users.<br>
+        <br>
+        Tip:<br>
+        <b>Long-press</b> a workflow to view the context menu. Time-based workflows will also display the last execution log and the next run time.
+        ]]>
+    </string>
+    <string name="manual">Manual</string>
+    <string name="bot_preset_auto_backup">Auto Backup</string>
+    <string name="action_prune_history_record">Prune History</string>
+    <string name="action_http_request">HTTP Request</string>
+    <string name="action_prune_database">Prune Database</string>
+    <string name="action_backup_export">Backup Export</string>
+    <string name="action_backup_import">Backup Import</string>
+    <string name="action_read_file">Read File</string>
+    <string name="action_write_file">Write File</string>
+    <string name="action_import_to_spam_db">Import to Spam Database</string>
+    <string name="action_modify_rules_placeholder">
+        A json string, for example:\n
+        {\n
+        \"flags\": 0, // Disable the rule\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+
+    <string name="help_action_prune_database">Delete expired numbers from spam database.</string>
+    <string name="help_action_prune_history_records">Delete expired history records.</string>
+</resources>

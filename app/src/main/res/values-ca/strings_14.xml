@@ -1,0 +1,102 @@
+<resources>
+    <string name="report_number">Informar d\'un número</string>
+    <string name="report_number_require_call_log_permission">
+        Per evitar informar erròniament de trucades repetides o números als quals s\'ha tornat a trucar,
+        informar d\'un número requereix permís del registre de trucades.
+    </string>
+    <string name="http_method">Mètode</string>
+    <string name="http_post_body">Cos de la publicació</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Etiquetes admeses:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Retard</string>
+    <string name="exclude_services">Exclou Serveis</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Algunes aplicacions executen serveis de primer pla addicionals, afegiu els noms del servei aquí per excloure\'ls.<br>
+        <br>
+        Per trobar un nom de servei:<br>
+        &emsp; 1. Activeu el servei en aquesta aplicació.<br>
+        &emsp; 2. Tots els noms de servei activats apareixeran aquí.<br>
+        &emsp; 3. Toqueu un nom per afegir-lo.<br>
+        <br>
+        Podeu afegir diversos noms, separats per comes.
+        ]]>
+    </string>
+    <string name="running_services">Serveis en execució</string>
+    <string name="valid_number">Número vàlid</string>
+    <string name="valid_sms">SMS vàlid</string>
+    <string name="fraud">Frau</string>
+    <string name="promotional">Promocional</string>
+    <string name="survey">Enquesta</string>
+    <string name="reminder">Recordatori</string>
+    <string name="action_category_config">Configuració de la categoria</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                Només s\'admeten les categories següents:<br>
+                <br>
+                 - <highlight><b>{valid}</b></highlight><br>
+                &ensp; Informeu-lo com a número de telèfon vàlid, no com a trucada brossa.<br>
+                <br>
+                 - <error><b>{fraud}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{survey}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{other}</b></error><br>
+                &ensp; El tipus de trucada brossa de reserva, utilitzat quan no s\'aplica cap de les categories anteriors.<br>
+                <br>
+                Genera l\'etiqueta <title>{category}</title>, que es pot utilitzar en les sol·licituds HTTP posteriors. <br>
+                <br>
+                Per exemple, cos de la sol·licitud POST: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        La categoria %s no està configurada a l\'acció %s, si us plau, configureu-la a la configuració de l\'API (si l\'API admet aquesta categoria).
+    </string>
+    <string name="target_text">Text objectiu</string>
+    <string name="match_found">Coincidència trobada</string>
+    <string name="match_not_found">No s\'ha trobat cap coincidència</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        Això només serveix per provar si aquesta expressió regular coincideix amb un text, excloent altres regles.<br>
+        Per provar amb totes les regles, utilitzeu el botó de prova flotant a l\'extrem inferior dret.
+        ]]>
+    </string>
+    <string name="allow">Permetre</string>
+    <string name="block">Bloquejar</string>
+    <string name="seconds_short"><short>Seg</short></string>
+    <string name="within_seconds">En segons</string>
+    <string name="sms_alert"><short>Alerta SMS</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Alguns serveis us enviaran un missatge de text primer per informar-vos que una trucada és imminent, normalment en un minut.<br>
+        <br>
+        Per exemple, un missatge SMS com:<br>
+        &ensp; <sample>[algun servei] Us truquem per informar …, si us plau, no dubteu a respondre.</sample><br>
+        <br>
+        Una expressió regular per a aquest missatge seria: <br>
+        &ensp; <highlight><b>.*please.*answer.*</b></highlight> <br>
+        <br>
+        La configuració predeterminada <highlight><b>120 Segons</b></highlight> significa que totes les trucades seran
+        permès en els propers dos minuts després de rebre aquest missatge.<br>
+        <br>
+        Funciona tant per a SMS normals com per a SMS flash (SMS de classe 0).<br>
+        <br>
+        Funciona sense que el filtratge global de SMS estigui activat.<br>
+        <br>
+        <priority><b>Prioritat: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">S\'utilitza el comodí `*` sense un punt anterior, vols dir `.*`?</string>
+    <string name="import_as">Importa com a</string>
+</resources>

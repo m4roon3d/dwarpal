@@ -1,0 +1,135 @@
+<resources>
+    <string name="workflow_actions">Tindakan</string>
+    <string name="work_state_template">Status: %s</string>
+    <string name="stop_reason_template">Alasan Berhenti: %s</string>
+    <string name="any">Apapun</string>
+    <string name="sim_card">Kartu SIM</string>
+    <string name="sim_slot_template">SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        Terapkan aturan ini ke semua SIM atau hanya ke SIM yang dipilih. <br>
+        <br>
+        Tidak perlu mengubah ini jika Anda hanya menggunakan satu kartu SIM atau tidak perlu membedakan antara beberapa SIM. <br>
+        <br>
+        Membutuhkan Android 12+.
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        Tidak perlu mengubah ini jika Anda hanya menggunakan satu kartu SIM atau tidak perlu membedakan antara beberapa SIM. <br>
+        <br>
+        Saat diatur sebagai \"Apapun\", semua aturan akan diperiksa, semua pengaturan SIM per-aturan akan diabaikan. <br>
+        Saat SIM dipilih, panggilan/SMS akan disimulasikan pada SIM yang dipilih. <br>
+        <br>
+        Membutuhkan Android 12+.
+        ]]>
+    </string>
+    <string name="missing_permission">Izin %s diperlukan tetapi belum diberikan.</string>
+    <string name="copy_verification_code_regex">kode.*?(\\d+)</string>
+    <string name="foreign_number">Nomor Asing</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        Izinkan SMS yang berisi \"kode verifikasi\" atau \"kode validasi\".
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        Ekstrak digit setelah kata \"kode\". <br>
+        <br>
+        Regex ini tidak perlu terlalu ketat karena pesan telah difilter oleh aturan SMS.
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        Blokir semua panggilan internasional kecuali dari negara Anda sendiri dengan regex <error><b>\\+(?!39).*</b></error>,
+          panggilan yang melewati aturan ini tidak akan langsung diizinkan, mereka akan diperiksa oleh aturan lain. <br>
+        <br>
+        <warn>Ubah</warn> <b>39</b> ke kode negara Anda. <br>
+        <br>
+<b>Rincian Regex</b> <br>
+        &ensp; - Flag regex <b>Nomor Mentah</b> mempertahankan awalan <b>+</b>, jika tidak, itu akan dihapus sebelum diperiksa. <br>
+        &ensp; - <error><b>\\+(?!39)</b></error> mencocokkan nomor apa pun yang dimulai dengan <b>+</b> yang tidak diikuti oleh <b>39</b> (nomor asing). <br>
+        <br>
+        <b>Kiat</b><br>
+        Jika Anda menerima panggilan internasional dari kontak, tingkatkan prioritas Kontak di atas 20 untuk mengabaikan aturan ini.
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        Juga dikenal sebagai <b>Nomor Tidak Dikenal</b> atau <b>Nomor Kosong</b>, ini adalah string kosong yang
+         dapat dicocokkan oleh salah satu dari: <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; bidang regex <error>kosong</error>. <br>
+        <br>
+        <priority>Prioritas</priority> diatur ke <priority>20</priority> untuk menimpa fitur lain seperti <b>Panggilan Berulang</b>,
+        sehingga selalu diblokir meskipun berulang.
+        ]]>
+    </string>
+    <string name="verification_code">Kode Verifikasi</string>
+    <string name="verification_code_regex">.*(verifikasi|validasi).*kode.*</string>
+    <string name="private_number">Nomor Pribadi</string>
+    <string name="always">Selalu</string>
+    <string name="sim_icon">Ikon SIM</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        Membutuhkan izin \"Status Telepon\". <br>
+        <br>
+        <b>Otomatis</b> <br>
+        &ensp; Hanya tampilkan ikon SIM saat beberapa kartu SIM digunakan. <br>
+        <br>
+        <b>Selalu</b> <br>
+        &ensp; Selalu tampilkan ikon SIM.
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        Sakelar ini untuk menonaktifkan aplikasi dengan cepat, berguna saat Anda sedang menunggu panggilan atau pesan tertentu. <br>
+        <br>
+        Anda juga dapat mengalihkannya dari <minor><b>Pengaturan Cepat Dropdown</b></minor>. <br>
+        <br>
+        Penyaringan panggilan dan SMS juga perlu diaktifkan secara terpisah di bawah, keduanya hanya berfungsi saat ini diaktifkan.
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">Penyaringan</string>
+    <string name="custom_tile">Tile Kustom</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        Mengaktifkan/menonaktifkan aturan dengan cepat menggunakan Tile Pengaturan Cepat <title><b>Kustom</b></title>. Sementara tile global mengaktifkan/menonaktifkan seluruh aplikasi,
+         tile kustom ini dapat menargetkan aturan tertentu. <br>
+        <br>
+        Pengaturan ini menunjukkan cara mengaktifkan/menonaktifkan pemblokiran bukan kontak dengan cepat: <br>
+        <sample>
+        &ensp; Blokir nomor tidak dikenal secara default,
+         tetapi izinkan sementara sambil tetap disaring oleh filter seperti STIR dan API.<br>
+        </sample>
+        <br>
+        Pengaturan ini melibatkan aturan regex dan alur kerja. Saat tile: <br>
+        &ensp; - <highlight><b>Aktif</b></highlight> <br>
+        &emsp;  Alur kerja ini akan dieksekusi sebelum panggilan disaring, ini akan mengaktifkan aturan regex. <br>
+        <br>
+        &ensp; - <sample><b>Mati</b></sample> <br>
+        &emsp;  Alur kerja ini tidak akan pernah berjalan, aturan tidak akan pernah berfungsi. <br>
+        <br>
+        Singkatnya, <b>saat tile aktif, aturan aktif, dan sebaliknya</b>.
+        ]]>
+    </string>
+    <string name="detected_sim_count">Hanya %s kartu SIM yang terdeteksi.</string>
+    <string name="requires_min_android_ver">Membutuhkan Android %s atau lebih tinggi.</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        Izinkan kontak di SIM 2 dan blokir yang lainnya. <br>
+        <br>
+        Membutuhkan Android 12+. <br>
+        <br>
+        Ini akan menambahkan dua aturan untuk SIM 2: <br>
+        &ensp; - Izinkan kontak, <priority>prioritas 12</priority>. <br>
+        &ensp; - Blokir yang lainnya, <priority>prioritas 11</priority>.
+        Ini mengesampingkan pengaturan seperti Panggilan Berulang, sehingga mereka akan selalu diblokir meskipun berulang.
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">Non-Kontak SIM 2</string>
+    <string name="sim_2_contacts">Kontak SIM 2</string>
+</resources>

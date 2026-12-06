@@ -1,0 +1,130 @@
+<resources>
+    <string name="workflow_actions">إجراءات</string>
+    <string name="work_state_template">الحالة: %s</string>
+    <string name="stop_reason_template">سبب الإيقاف: %s</string>
+    <string name="any">أي</string>
+    <string name="sim_card">بطاقة SIM</string>
+    <string name="sim_slot_template">شريحة SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        تطبيق هذه القاعدة على جميع بطاقات SIM أو على بطاقة SIM المختارة فقط. <br>
+        <br>
+        لا حاجة لتغيير هذا إذا كنت تستخدم بطاقة SIM واحدة فقط أو لا تحتاج إلى التمييز بين بطاقات SIM المتعددة. <br>
+        <br>
+        يتطلب أندرويد 12 أو أحدث.
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        لا حاجة لتغيير هذا إذا كنت تستخدم بطاقة SIM واحدة فقط أو لا تحتاج إلى التمييز بين بطاقات SIM المتعددة. <br>
+        <br>
+        عند التعيين على \"أي\"، سيتم فحص جميع القواعد، وسيتم تجاهل جميع إعدادات بطاقة SIM لكل قاعدة. <br>
+        عند اختيار بطاقة SIM، سيتم محاكاة المكالمة/الرسالة النصية على بطاقة SIM المختارة. <br>
+        <br>
+        يتطلب أندرويد 12 أو أحدث.
+        ]]>
+    </string>
+    <string name="missing_permission">إذن %s مطلوب ولكنه غير ممنوح.</string>
+    <string name="copy_verification_code_regex">رمز.*?(\\d+)</string>
+    <string name="foreign_number">رقم أجنبي</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        السماح بالرسائل النصية التي تحتوي على \"رمز التحقق\" أو \"رمز المصادقة\".
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        استخراج الأرقام بعد كلمة \"رمز\". <br>
+        <br>
+        لا يحتاج هذا التعبير العادي أن يكون صارمًا جدًا بما أن الرسالة قد تمت تصفيتها بالفعل بواسطة قواعد الرسائل النصية.
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        حظر جميع المكالمات الدولية باستثناء تلك من بلدك باستخدام التعبير العادي <error><b>\\+(?!39).*</b></error>، المكالمات التي تمر بهذه القاعدة لن يُسمح بها على الفور، بل سيتم فحصها بواسطة قواعد أخرى. <br>
+        <br>
+        <warn>غيّر</warn> <b>39</b> إلى رمز بلدك. <br>
+        <br>
+        <b>شرح التعبير العادي</b> <br>
+        &ensp; - علامة التعبير العادي <b>الرقم الأصلي</b> تحافظ على علامة <b>+</b> البادئة، وإلا فسيتم إزالتها قبل الفحص. <br>
+        &ensp; - <error><b>\\+(?!39)</b></error> يطابق أي رقم يبدأ بـ <b>+</b> لا يليه <b>39</b> (أرقام أجنبية). <br>
+        <br>
+        <b>نصيحة</b><br>
+        إذا كنت تتلقى مكالمات دولية من جهات الاتصال، فقم بزيادة أولوية جهات الاتصال إلى أكثر من 20 لتجاوز هذه القاعدة.
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        معروف أيضًا باسم <b>رقم مجهول</b> أو <b>رقم فارغ</b>، وهي سلاسل فارغة يمكن مطابقتها بأي مما يلي: <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; حقل تعبير عادي <error>فارغ</error>. <br>
+        <br>
+        تم تعيين <priority>الأولوية</priority> على <priority>20</priority> لتجاوز الميزات الأخرى مثل <b>المكالمة المتكررة</b>، لذلك يتم حظرها دائمًا حتى لو تكررت.
+        ]]>
+    </string>
+    <string name="verification_code">رمز التحقق</string>
+    <string name="verification_code_regex">.*(تحقق|مصادقة).*رمز.*</string>
+    <string name="private_number">رقم خاص</string>
+    <string name="always">دائمًا</string>
+    <string name="sim_icon">أيقونة SIM</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        يتطلب إذن \"حالة الهاتف\". <br>
+        <br>
+        <b>تلقائي</b> <br>
+        &ensp; إظهار أيقونات SIM فقط عند استخدام بطاقات SIM متعددة. <br>
+        <br>
+        <b>دائمًا</b> <br>
+        &ensp; إظهار أيقونات SIM دائمًا.
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        هذا المفتاح مخصص لتعطيل التطبيق بسرعة، وهو مفيد عندما تنتظر مكالمة أو رسالة معينة. <br>
+        <br>
+        يمكنك أيضًا تبديله من <minor><b>الإعدادات السريعة المنسدلة</b></minor>. <br>
+        <br>
+        يحتاج فحص المكالمات والرسائل النصية إلى تمكينه بشكل منفصل أدناه، ويعملان فقط عند تمكين هذا الخيار.
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">الفحص</string>
+    <string name="custom_tile">مربع مخصص</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        تبديل القواعد بسرعة باستخدام مربع الإعدادات السريعة <title><b>المخصص</b></title>. بينما يقوم المربع العام بتبديل التطبيق بأكمله، يمكن لهذا المربع المخصص استهداف قواعد محددة. <br>
+        <br>
+        يوضح هذا الإعداد كيفية تبديل حظر الأرقام غير المسجلة بسرعة: <br>
+        <sample>
+        &ensp; حظر الأرقام المجهولة افتراضيًا،
+         ولكن السماح بها مؤقتًا مع الاستمرار في فحصها بواسطة مرشحات مثل STIR و API.<br>
+        </sample>
+        <br>
+        يتضمن هذا الإعداد كلاً من قاعدة تعبير عادي وسير عمل. عندما يكون المربع: <br>
+        &ensp; - <highlight><b>مفعل</b></highlight> <br>
+        &emsp; سيتم تنفيذ سير العمل هذا قبل فحص المكالمات، وسيقوم بتمكين قاعدة التعبير العادي. <br>
+        <br>
+        &ensp; - <sample><b>معطل</b></sample> <br>
+        &emsp; لن يتم تشغيل سير العمل هذا أبدًا، ولن تعمل القاعدة أبدًا. <br>
+        <br>
+        باختصار، <b>عندما يكون المربع مفعلاً، تكون القاعدة مفعلة، والعكس صحيح</b>.
+        ]]>
+    </string>
+    <string name="detected_sim_count">تم اكتشاف %s بطاقة SIM فقط.</string>
+    <string name="requires_min_android_ver">يتطلب أندرويد %s أو أعلى.</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        السماح بجهات الاتصال على SIM 2 وحظر كل شيء آخر. <br>
+        <br>
+        يتطلب أندرويد 12 أو أعلى. <br>
+        <br>
+        سيضيف هذا قاعدتين لـ SIM 2: <br>
+        &ensp; - السماح بجهات الاتصال، <priority>الأولوية 12</priority>. <br>
+        &ensp; - حظر كل شيء آخر، <priority>الأولوية 11</priority>. هذا يتجاوز إعدادات مثل المكالمة المتكررة، لذلك سيتم حظرها دائمًا حتى لو تكررت.
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">غير جهات اتصال SIM 2</string>
+    <string name="sim_2_contacts">جهات اتصال SIM 2</string>
+</resources>

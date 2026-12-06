@@ -1,0 +1,48 @@
+<resources>
+    <string name="start_time">Hora de inicio</string>
+    <string name="end_time">Hora de finalización</string>
+    <string name="regex_mode">Modo regex</string>
+    <string name="contact_group">Grupo de contactos</string>
+    <string name="text_too_long">El texto excede los %s caracteres, la edición está desactivada por razones de rendimiento. Para aumentar el límite:</string>
+    <string name="increase_text_limit">Mantén presionada una regla -> Ajustes -> Límite del cuadro de texto</string>
+    <string name="system"><short>Sis</short></string>
+    <string name="theme">Tema</string>
+    <string-array name="rule_dropdown_menu">
+        <item>Exportar</item>
+        <item>Buscar regla</item>
+        <item>Clonar regla</item>
+        <item>Eliminar regla</item>
+        <item>Eliminar reglas duplicadas</item>
+        <item>Eliminar todas (%d) reglas</item>
+    </string-array>
+    <string name="confirm_delete_duplicated_rule">¿Confirmar la eliminación de %d reglas duplicadas?</string>
+    <string name="duration">Duración</string>
+    <string name="help_recent_apps_individual_duration">
+        <![CDATA[
+        Duración individual para cada aplicación, cuando está vacío, volverá a la duración global.
+        ]]>
+    </string>
+    <string name="help_regex_mode_phone_number">
+        <![CDATA[
+        <title><b>Número de Teléfono</b></title>:<br>
+        &ensp; El modo predeterminado, la expresión regular coincidirá con el número de teléfono.<br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact">
+        <![CDATA[
+        <title><b>Contactos</b></title>:<br>
+        &ensp; La expresión regular coincidirá con el nombre del contacto asociado al número entrante.<br>
+        &ensp;  - Caso de uso:<br>
+        &emsp; <sample>Bloquear todos los no-contactos durante el fin de semana con la expresión regular `.*`. </sample><br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact_group">
+        <![CDATA[
+        <title><b>Grupo de Contactos</b></title>:<br>
+        &ensp; La expresión regular coincidirá con el nombre del grupo de contactos asociado al número entrante,
+                 afectando a todos los contactos de ese grupo, por lo que no necesitará añadirlos individualmente y no será necesario actualizarlo incluso cuando haya cambios de personal.<br>
+        &ensp;  - Caso de uso:<br>
+        &emsp; <sample>Bloquear a todos los compañeros de trabajo el fin de semana bloqueando el grupo de contactos \"trabajo\". </sample> <br>
+        ]]>
+    </string>
+</resources>

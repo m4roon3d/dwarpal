@@ -1,0 +1,136 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        Очищення історії бази даних, видалення записів до позначки часу: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        Очищення спам-бази даних, видалення %s записів до позначки часу: %s.
+    </string>
+    <string name="resolved_url">Розв\'язаний URL: %s.</string>
+    <string name="time_cost">Час виконання: %s мілісекунд.</string>
+    <string name="parsed_n_rules">Розпарсено %s правил.</string>
+    <string name="adding_numbers_to_spam_db">Додавання номерів до бази даних…</string>
+    <string name="added_n_numbers_to_spam_db">Додано %s номерів до бази даних.</string>
+    <string name="nothing_to_import">Список номерів порожній, немає чого імпортувати.</string>
+    <string name="importing_n_numbers">Імпорт %s номерів.</string>
+    <string name="imported_n_rules">Імпортовано %s правил.</string>
+    <string name="create_rule_with_numbers">Створення правила з %s номерами.</string>
+    <string name="replace_rule_with_desc">Заміна правила з описом: %s.</string>
+    <string name="rule_with_desc_not_found">Правило з описом %s не знайдено.</string>
+    <string name="merging_rule_with_desc">Злиття правила з описом: %s.</string>
+    <string name="regex_count_after_merge">Кількість регулярних виразів до: %s, після: %s.</string>
+    <string name="replace_number_from_to">Заміна номера з %s на %s.</string>
+    <string name="find_rule_with_desc">Знайдено %s правил з описом %s.</string>
+    <string name="modify_n_rules">Модифікація %s правил.</string>
+    <string name="fail_detect_cc">Не вдалося визначити код країни.</string>
+    <string name="identified_as_spam">Визначено як спам-номер, категорія: %s, коментар: %s.</string>
+    <string name="identified_as_valid">Визначено як дійсний номер, категорія: %s, коментар: %s.</string>
+    <string name="unidentified_number">Невизначений номер.</string>
+    <string name="help_http_url">
+        <![CDATA[
+        Підтримувані теги:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="number_not_match_filter">Номер %s не відповідає фільтру %s, пропускаємо.</string>
+    <string name="content_not_match_filter">Контент не відповідає фільтру, пропускаємо.</string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        В основному розроблено для німецького FRITZ!Box, також працює для номерів телефонів з інших країн.<br>
+        <br>
+        <b>Основне</b>: <br>
+        - <highlight>Запити за хешем</highlight> замість фактичного номера телефону, що забезпечує кращу конфіденційність. <br>
+        - Використовує <highlight>виявлення на основі діапазону</highlight>, коли точний номер не знайдено, ігноруючи останні дві цифри. <br>
+        <br>
+        Вебсайт: <a href="%s">%s</a><br>
+        <br>
+        API: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">Ліміт часу перевірки дзвінка становить 5 секунд, з буфером %s мс для неточності функцій часу, загальний ліміт часу насправді становить %s мс. Попередні кроки зайняли %s мс, недостатньо часу, пропускаємо.</string>
+    <string name="action_filter_query_result">Фільтрувати спам</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        Сгенерувати <u>список номерів</u>, що містять спам-номери, ідентифіковані на попередньому кроці, та готові до імпорту до бази даних.
+        ]]>
+    </string>
+    <string name="canceling_thread">Скасування потоку.</string>
+    <string name="auto_detect_cc_permission">Для визначення коду країни потрібен дозвіл READ_PHONE_STATE.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>Проведіть пальцем ліворуч</b></highlight> щоб видалити його.<br>
+        <br>
+        Більшість елементів інтерфейсу у вигляді карток у цьому додатку пов\'язані з жестами проведення пальцем,
+        деякі з яких також підтримують <highlight><b>проведення пальцем праворуч</b></highlight>, наприклад, записи історії.
+        ]]>
+    </string>
+    <string name="bug_number">Якщо це дійсний номер, будь ласка, повідомте про це на GitHub.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; Код країни.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; Внутрішній номер.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; Повний номер, включаючи код країни та внутрішній номер, без початкових + або 0.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; Вихідний номер, який може містити початкові + або 0.<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; Однозначні числа будуть доповнені нулем попереду, наприклад: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; стає <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; Ці значення не будуть доповнені, наприклад: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; стає <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; Їх можна використовувати для симуляції циклу ротації, наприклад: <br>
+        &emsp; <sample>Виконуйте щоденні резервні копії та зберігайте лише сім найновіших.</sample> <br>
+        <br>
+        <warn><b>Примітка:</b></warn><br>
+         Ці мітки часу підтримують прості арифметичні операції, такі як
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         та
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; Текст SMS.<br>
+        ]]>
+    </string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; Екранувати вміст у дужках, використовується для вмісту в лапках. <br>
+        ]]>
+    </string>
+</resources>

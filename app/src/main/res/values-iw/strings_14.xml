@@ -1,0 +1,102 @@
+<resources>
+    <string name="report_number">דיווח על מספר</string>
+    <string name="report_number_require_call_log_permission">
+        כדי למנוע דיווח שגוי של שיחות חוזרות או מספרים שחויגו בחזרה,
+        דיווח מספר דורש הרשאת יומן שיחות.
+    </string>
+    <string name="http_method">שיטה</string>
+    <string name="http_post_body">גוף בקשה</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        תגיות נתמכות:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">השהיה</string>
+    <string name="exclude_services">החרג שירותים</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        אפליקציות מסוימות מפעילות שירותי חזית נוספים, הוסף כאן את שמות השירותים כדי להחריג אותם.<br>
+        <br>
+        כדי למצוא שם שירות:<br>
+        &emsp; 1. הפעל את השירות באפליקציה זו.<br>
+        &emsp; 2. כל שמות השירותים המופעלים יופיעו כאן.<br>
+        &emsp; 3. הקש על שם כדי להוסיף אותו.<br>
+        <br>
+        באפשרותך להוסיף מספר שמות, מופרדים בפסיקים.
+        ]]>
+    </string>
+    <string name="running_services">שירותים פועלים</string>
+    <string name="valid_number">מספר תקין</string>
+    <string name="valid_sms">הודעה טקסט תקינה</string>
+    <string name="fraud">הונאה</string>
+    <string name="promotional">קידום מכירות</string>
+    <string name="survey">סקר</string>
+    <string name="reminder">תזכורת</string>
+    <string name="action_category_config">תצורת קטגוריה</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                רק הקטגוריות הבאות נתמכות:<br>
+                <br>
+                 - <highlight><b>{valid}</b></highlight><br>
+                &ensp; דווח כמספר טלפון תקין, לא כשיחת ספאם.<br>
+                <br>
+                 - <error><b>{fraud}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{survey}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{other}</b></error><br>
+                &ensp; סוג ברירת המחדל של שיחת ספאם, המשמש כאשר אף אחת מהקטגוריות שלעיל אינה חלה.<br>
+                <br>
+                הדבר יוצר את התגית <title>{category}</title>, שבה ניתן להשתמש בבקשות HTTP הבאות. <br>
+                <br>
+                לדוגמה, גוף בקשת POST: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        קטגוריה %s אינה מוגדרת בפעולה %s, אנא הגדר אותה בתצורת ה-API (אם ה-API תומך בקטגוריה זו).
+    </string>
+    <string name="target_text">טקסט יעד</string>
+    <string name="match_found">התאמה נמצאה</string>
+    <string name="match_not_found">התאמה לא נמצאה</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        זה מיועד רק לבדיקה האם ביטוי רגולרי זה מתאים לטקסט, למעט כללים אחרים.<br>
+        כדי לבדוק מול כל הכללים, השתמש במקום זאת בלחצן הבדיקה הצף שבפינה הימנית התחתונה.
+        ]]>
+    </string>
+    <string name="allow">אפשר</string>
+    <string name="block">חסום</string>
+    <string name="seconds_short">שנ\'</string>
+    <string name="within_seconds">תוך שניות</string>
+    <string name="sms_alert">התראת סמס</string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        שירותים מסוימים ישלחו לך הודעת טקסט תחילה כדי להודיע לך על שיחה צפויה, בדרך כלל בתוך דקה.<br>
+        <br>
+        לדוגמה, הודעת SMS כזו:<br>
+        &ensp; <sample>[שירות מסוים] אנו מתקשרים אליך כדי להודיע ..., אנא הרגש חופשי לענות.</sample><br>
+        <br>
+        ביטוי רגולרי עבור הודעה כזו יהיה: <br>
+        &ensp; <highlight><b>.*אנא.*ענה.*</b></highlight> <br>
+        <br>
+        ההגדרה הסטנדרטית <highlight><b>120 שניות</b></highlight> פירושה שכל השיחות יאושרו
+        בשתי הדקות הבאות לאחר קבלת הודעה כזו.<br>
+        <br>
+        זה עובד גם עבור SMS רגיל וגם עבור SMS פלאש (SMS מסוג 0).<br>
+        <br>
+        זה עובד גם בלי שסינון ה-SMS הגלובלי יהיה מופעל.<br>
+        <br>
+        <priority><b>עדיפות: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">תו כללי `*` משמש ללא נקודה קודמת, האם התכוונת ל-`.*` ?</string>
+    <string name="import_as">ייבא כ-</string>
+</resources>

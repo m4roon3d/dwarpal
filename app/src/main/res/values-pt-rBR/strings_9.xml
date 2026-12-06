@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">Regra de Contato</string>
+    <string name="directory_abbrev">Dir.</string>
+    <string name="filename">Nome do Arquivo</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">Dias de Validade</string>
+    <string name="column_mapping">Mapeamento de Colunas</string>
+
+    <string name="no_config_needed">Não precisa de configuração</string>
+    <string name="optional">(opcional)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>Teste</b></highlight><br>
+        Essas ações serão executadas imediatamente, para verificar se foram configuradas corretamente,
+        ou talvez você só queira executar este fluxo de trabalho manualmente.<br>
+        <br>
+        - <title><b>Novo</b></title><br>
+            Crie uma nova ação, várias ações podem ser encadeadas para completar uma tarefa complexa.<br>
+            Esses pontos verdes ou vermelhos entre os itens indicam se eles são encadeáveis ou não.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        Configurações de backup automático. <br>
+        <br>
+        Ele suporta agendamento de rotação, por exemplo: <br>
+        &ensp; <sample>Mantenha apenas os últimos sete backups diários. </sample>
+        ]]>
+    </string>
+    <string name="everyday">Todos os dias</string>
+    <string name="daily">Diariamente</string>
+    <string name="weekly">Semanalmente</string>
+    <string name="periodically">Periodicamente</string>
+    <string name="workdays">Dias úteis</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        O formato do arquivo de backup é json compactado com gzip. <br>
+        <br>
+        A criptografia usa AES-256-GCM com chave derivada de PBKDF2 (600.000 iterações).
+        ]]>
+    </string>
+    <string name="mode">Modo</string>
+    <string-array name="regex_action_add_mode">
+        <item>Criar</item>
+        <item>Substituir</item>
+        <item>Mesclar</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>Criar</b></title><br>
+        &ensp; Sempre crie uma nova regra regex.<br>
+        <br>
+        - <title><b>Substituir</b></title><br>
+        &ensp; Ele tentará encontrar uma regra existente que tenha a mesma <b>descrição</b>. <br>
+        &ensp;&ensp; - Se encontrada, será substituída.<br>
+        &ensp;&ensp; - Se não for encontrada, uma nova regra será criada, da mesma forma que <b>Criar</b>.<br>
+        <br>
+        - <title><b>Mesclar</b></title><br>
+        &ensp;- Se uma regra com a mesma descrição existir, os novos números serão mesclados nela,<br>
+         números duplicados serão removidos automaticamente.<br>
+        &ensp;- Se não existir, uma nova regra será criada, da mesma forma que <b>Criar</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        Cada regra segue a lógica a seguir: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+
+    <string name="action_enable_workflow">Habilitar Fluxo de Trabalho</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        Habilitar ou desabilitar este fluxo de trabalho. Um caso de uso seria fazer um fluxo de trabalho periódico se tornar único.
+        ]]>
+    </string>
+    <string name="action_enable_app">Habilitar Aplicativo</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        Habilitar ou desabilitar o aplicativo. Um caso de uso seria desabilitar temporariamente e reabilitar automaticamente após algumas horas.
+        ]]>
+    </string>
+</resources>

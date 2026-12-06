@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Contatti</string>
+    <string name="non_contact">Non Contatti</string>
+    <string name="contact_name">Nome del contatto</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Consenti i numeri dei contatti. <br>
+        <br>
+        Si applica sia alle chiamate che ai messaggi SMS. <br>
+        <br>
+        <priority><b>Priorità predefinita</b></priority>: <br>
+        &ensp; Consenti: <priority><b>10</b></priority> <br>
+        &ensp; Blocca: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Includi Non Verificati</string>
+    <string name="unverified">Non Verificato</string>
+    <string name="valid">Chiamata Valida</string>
+    <string name="spoof">Chiamata Falsificata</string>
+    <string name="help_stir">
+        <![CDATA[
+        Blocca le chiamate che non superano l\'attestazione STIR/SHAKEN poiché sono molto probabilmente falsificate. <br>
+        <br>
+        Richiede <b>Android 11+</b> e <b>supporto dell\'operatore</b>. <br>
+        <br>
+        <b>Opzioni:</b> <br>
+        <br>
+        <title><b>Includi non verificati</b></title> <br>
+        Blocca anche le chiamate non verificate, il che significa che la chiamata non può essere convalidata, oppure l\'operatore o il tuo dispositivo non supportano l\'attestazione STIR. <br>
+        <br>
+        <b>Caso d\'uso</b>: <br>
+        <sample>
+          &ensp; Per i paesi che impongono l\'attestazione STIR, i numeri non verificati sono probabilmente spam. <br>
+        </sample>
+        <br>
+        <priority><b>Priorità predefinita: 0</b></priority> <br>
+        <br>
+        Un caso d\'uso per personalizzare la priorità:<br>
+        <br>
+        1. Consenti sempre i contatti. <br>
+          &emsp; - Contatti, priorità <priority>12</priority> <br>
+        2. Blocca le chiamate che non superano STIR, anche se si ripetono. <br>
+          &emsp; - STIR, priorità <priority>11</priority> <br>
+        3. Consenti le chiamate che si ripetono. <br>
+          &emsp; - Chiamata ripetuta, priorità <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Campo obbligatorio mancante <b>pattern</b> nel file .csv, controlla il tooltip per una spiegazione dettagliata.
+        ]]>
+    </string>
+</resources>

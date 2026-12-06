@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">Règle de contact</string>
+    <string name="directory_abbrev">Doss.</string>
+    <string name="filename">Nom de fichier</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">Jours d\'expiration</string>
+    <string name="column_mapping">Mappage de colonne</string>
+
+    <string name="no_config_needed">Aucune configuration nécessaire</string>
+    <string name="optional">(facultatif)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>Test</b></highlight><br>
+        Ces actions seront exécutées immédiatement, pour vérifier si elles ont été correctement configurées,
+        ou peut-être que vous voulez simplement exécuter manuellement ce workflow.<br>
+        <br>
+        - <title><b>Nouveau</b></title><br>
+            Créez une nouvelle action, plusieurs actions peuvent être chaînées ensemble pour effectuer une tâche complexe.<br>
+            Ces points verts ou rouges entre les éléments indiquent s\'ils sont chaînables ou non.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        Paramètres de sauvegarde automatique. <br>
+        <br>
+        Il prend en charge un calendrier de rotation, par exemple : <br>
+        &ensp; <sample>Ne conserver que les sept dernières sauvegardes quotidiennes. </sample>
+        ]]>
+    </string>
+    <string name="everyday">Tous les jours</string>
+    <string name="daily">Quotidien</string>
+    <string name="weekly">Hebdomadaire</string>
+    <string name="periodically">Périodiquement</string>
+    <string name="workdays">Jours ouvrables</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        Le format du fichier de sauvegarde est un json compressé gzip. <br>
+        <br>
+        Le chiffrement utilise AES-256-GCM avec une clé PBKDF2 (600 000 itérations).
+        ]]>
+    </string>
+    <string name="mode">Mode</string>
+    <string-array name="regex_action_add_mode">
+        <item>Créer</item>
+        <item>Remplacer</item>
+        <item>Fusionner</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>Créer</b></title><br>
+        &ensp; Créez toujours une nouvelle règle regex.<br>
+        <br>
+        - <title><b>Remplacer</b></title><br>
+        &ensp; Il essaiera de trouver une règle existante ayant la même <b>description</b>. <br>
+        &ensp;&ensp; - Si elle est trouvée, elle sera remplacée.<br>
+        &ensp;&ensp; - Si elle n\'est pas trouvée, une nouvelle règle sera créée, identique à <b>Créer</b>.<br>
+        <br>
+        - <title><b>Fusionner</b></title><br>
+        &ensp;- Si une règle avec la même description existe, les nouveaux numéros seront fusionnés, <br>
+         les numéros dupliqués seront supprimés automatiquement.<br>
+        &ensp;- Si elle n\'existe pas, une nouvelle règle sera créée, identique à <b>Créer</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        Chaque règle suit la logique suivante : <br>
+        <br>
+        %s
+        ]]>
+    </string>
+
+    <string name="action_enable_workflow">Activer le flux de travail</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        Activer ou désactiver ce flux de travail. Un cas d\'utilisation serait de faire d\'un flux de travail périodique un flux de travail unique.
+        ]]>
+    </string>
+    <string name="action_enable_app">Activer l\'application</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        Activer ou désactiver l\'application. Un cas d\'utilisation serait de la désactiver temporairement et de la réactiver automatiquement après quelques heures.
+        ]]>
+    </string>
+</resources>

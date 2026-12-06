@@ -1,0 +1,95 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Ho sentim, l\'aplicació s\'ha bloquejat. <br>
+        <br>
+        Si us plau, copia el contingut següent i informa d\'aquest problema a GitHub,
+        elimina qualsevol informació sensible abans d\'informar.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Dg</item>
+        <item>Dl</item>
+        <item>Dt</item>
+        <item>Dc</item>
+        <item>Dj</item>
+        <item>Dv</item>
+        <item>Ds</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        <translate>Confirma que vols suprimir <error>tots</error> els registres?</translate>
+        ]]>
+    </string>
+    <string name="expiry"><translate>Caducitat</translate></string>
+    <string name="days"><translate>Dies</translate></string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Quan estigui activat, el contingut del SMS també es registrarà a la base de dades i es mostrarà en aquesta llista, no es registrarà a la base de dades quan estigui desactivat.
+        ]]>
+    </string>
+    <string name="copy_number"><translate>Copia el número</translate></string>
+    <string name="add_to_regex_rule"><translate>Afegeix a regla regex</translate></string>
+    <string name="edit_regex_rule"><translate>Edita regla regex</translate></string>
+    <string name="add_to_db"><translate>Afegeix a la base</translate></string>
+    <string name="remove_from_db"><translate>Suprimeix de la base</translate></string>
+
+    <string name="language"><translate>Idioma</translate></string>
+    <string name="help_language">
+        <![CDATA[
+            Les traduccions es generen amb IA, les correccions són benvingudes.
+        ]]>
+    </string>
+    <string name="repeated_call"><translate>Trucada repetida</translate></string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Permetre trucades repetides. <br>
+        <br>
+        Per defecte, es permetrà la segona trucada en un termini de <highlight><b>5 minuts</b></highlight>. <br>
+        <br>
+        <b>Opcions:</b><br>
+        <br>
+        - <title><b>Interval Máx.</b></title> <br>
+        Només les trucades dins d\'aquest interval es consideren repeticions. <br>
+        <br>
+        - <title><b>Interval Mín.</b></title> <br>
+        Si un número truca de nou abans d\'aquest temps, s\'ignorarà. Els bots de trucades spam solen tornar a trucar instantàniament; en aquest cas, augmenteu aquest valor. Configurar el mode de bloqueig en \"Silenci\" també pot ajudar, consulteu la seva descripció emergent per a més detalls. <br>
+        <br>
+        - <title><b>Vegades de Repetició</b></title> <br>
+        El nombre mínim de repeticions. <br>
+        Per exemple: <br>
+        <sample>
+        Quan s\'estableix en 2, una trucada ha de repetir-se dues vegades. En total, calen tres trucades: <br>
+         &ensp; - ignorar <br>
+         &ensp; - ignorar <br>
+         &ensp; - permetre <br>
+        </sample>
+        <br>
+        - <title><b>Incloure SMS</b></title> <br>
+        Quan està activat, rebre missatges SMS d\'aquest número també compta. <br>
+        <br>
+        <priority><b>Prioritat: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min"><translate>Intervalle màxim (min)</translate></string>
+    <string name="min_interval_sec"><translate>Intervalle mínim (seg)</translate></string>
+    <string name="repeat_times"><translate>vegades de repetició</translate></string>
+    <string name="call_repeated_too_soon"><translate>Només %s milisegons des de l\'última trucada d\'aquest número, el mínim requerit són %s milisegons, ignorar.</translate></string>
+    <string name="about"><translate>Quant a</translate></string>
+    <string name="version"><translate>Versió</translate></string>
+    <string name="source_code"><translate>Codi font</translate></string>
+    <string name="dismiss"><translate>Descarta</translate></string>
+    <string name="warning_running_in_work_profile">
+        <translate>És possible que aquesta aplicació no funcioni correctament dins del perfil de treball, instal·la-la al perfil principal en canvi.</translate>
+    </string>
+    <string-array name="import_csv_type">
+        <item>Importa .csv com a una única regla</item>
+        <item>Importa .csv com a múltiples regles</item>
+    </string-array>
+    <string name="open_settings"><translate>Obre la configuració</translate></string>
+</resources>

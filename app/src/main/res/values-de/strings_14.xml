@@ -1,0 +1,101 @@
+<resources>
+    <string name="http_method">Methode</string>
+    <string name="http_post_body">Post-Body</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Unterstützte Tags:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Verzögerung</string>
+    <string name="report_number_require_call_log_permission">
+        Um eine Fehlmeldung wiederholter oder zurückgewählter Anrufe zu verhindern,
+        benötigt die Meldung der Nummer die Berechtigung für Anrufprotokolle.
+    </string>
+    <string name="exclude_services">Dienste ausschließen</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Einige Apps führen zusätzliche Vordergrunddienste aus. Fügen Sie die Dienstnamen hier hinzu, um sie auszuschließen.<br>
+        <br>
+        So finden Sie einen Dienstnamen:<br>
+        &emsp; 1. Aktivieren Sie den Dienst in der App.<br>
+        &emsp; 2. Alle aktivierten Dienstnamen werden hier angezeigt.<br>
+        &emsp; 3. Tippen Sie auf einen Namen, um ihn hinzuzufügen.<br>
+        <br>
+        Sie können mehrere Namen hinzufügen, getrennt durch Kommas.
+        ]]>
+    </string>
+    <string name="running_services">Laufende Dienste</string>
+    <string name="report_number">Nummer melden</string>
+    <string name="valid_number">Gültige Nummer</string>
+    <string name="valid_sms">Gültige SMS</string>
+    <string name="fraud">Betrug</string>
+    <string name="promotional">Werbung</string>
+    <string name="survey">Umfrage</string>
+    <string name="reminder">Erinnerung</string>
+    <string name="action_category_config">Kategorie Konfiguration</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                Es werden nur die folgenden Kategorien unterstützt:<br>
+                <br>
+                 - <highlight><b>{valid}</b></highlight><br>
+                &ensp; Als gültige Telefonnummer melden, nicht als Spam-Anruf.<br>
+                <br>
+                 - <error><b>{fraud}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{survey}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{other}</b></error><br>
+                &ensp; Der Fallback-Typ für Spam-Anrufe, der verwendet wird, wenn keine der oben genannten Kategorien zutrifft.<br>
+                <br>
+                Dadurch wird das Tag <title>{category}</title> erzeugt, das in nachfolgenden HTTP-Anfragen verwendet werden kann. <br>
+                <br>
+                Zum Beispiel, POST-Body: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        Kategorie %s ist in Aktion %s nicht konfiguriert. Bitte konfigurieren Sie sie in der API-Konfiguration (wenn die API diese Kategorie unterstützt).
+    </string>
+    <string name="target_text">Zieltext</string>
+    <string name="match_found">Übereinstimmung gefunden</string>
+    <string name="match_not_found">Keine Übereinstimmung gefunden</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        Dies dient nur zum Testen, ob dieser reguläre Ausdruck mit einem Text übereinstimmt, wobei andere Regeln ausgeschlossen sind.<br>
+        Um gegen alle Regeln zu testen, verwenden Sie stattdessen die schwebende Testtaste in der unteren rechten Ecke.
+        ]]>
+    </string>
+    <string name="allow">Zulassen</string>
+    <string name="block">Blockieren</string>
+    <string name="seconds_short">Sek</string>
+    <string name="within_seconds">Innerhalb von Sekunden</string>
+    <string name="sms_alert"><short>SMS Alarm</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Einige Dienste senden Ihnen zuerst eine SMS, um Sie darüber zu informieren, dass ein Anruf bevorsteht, in der Regel innerhalb einer Minute.<br>
+        <br>
+        Beispielsweise eine SMS wie:<br>
+        &ensp; <sample>[irgendein Dienst] Wir rufen Sie an, um zu informieren…, Sie können gerne antworten.</sample><br>
+        <br>
+        Ein regulärer Ausdruck für eine solche Nachricht wäre:<br>
+        &ensp; <highlight><b>.*bitte.*antworten.*</b></highlight> <br>
+        <br>
+        Die Standardeinstellung <highlight><b>120 Sekunden</b></highlight> bedeutet, dass alle Anrufe in den nächsten zwei Minuten nach Erhalt einer solchen Nachricht zugelassen werden.<br>
+        <br>
+        Es funktioniert sowohl für reguläre SMS als auch für Flash-SMS (Klasse 0 SMS).<br>
+        <br>
+        Es funktioniert, ohne dass die globale SMS-Filterung aktiviert sein muss.<br>
+        <br>
+        <priority><b>Priorität: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">Platzhalter `*` wird ohne vorangestellten Punkt verwendet, meinen Sie `.*`?</string>
+    <string name="import_as">Importieren als</string>
+</resources>

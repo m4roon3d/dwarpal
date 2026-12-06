@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">データベース</string>
+    <string name="total">合計</string>
+    <string name="replace_from">元</string>
+    <string name="replace_to">変換後</string>
+    <string name="regex_pattern">正規表現</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        このデータベース内の電話番号はブロックされます。<br>
+        <br>
+        任意の公開データベースや、複数のデータベースを統合できます。また、ローカルファイルから電話番号をインポートすることも可能です。<br>
+        <br>
+        自動インポートタスクのスケジュール設定については、下記の「自動化」セクションを確認してください。<br>
+        <br>
+        これは通話とSMSメッセージの両方に適用されます。<br>
+        <br>
+        <priority><b>デフォルトの優先度: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        データベース内の迷惑電話番号はN日後に期限切れとなり、期限切れのレコードは自動的に削除されます。<br>
+        <br>
+        無効にすると、番号は自動的に削除されません。
+        ]]>
+    </string>
+    <string name="customize">カスタマイズ</string>
+    <string name="workflow">ワークフロー</string>
+    <string name="workflows">ワークフロー</string>
+    <string name="automation">自動化</string>
+    <string name="help_workflows">
+        <![CDATA[
+        ワークフローはタスクを自動的に実行するために使用でき、スケジュールまたはイベントによってトリガーされます。<br>
+        <br>
+        クイックセットアップのためのプリセットがあり、ゼロから構築することも、他のユーザーと共有されたJSONからインポートすることもできます。<br>
+        <br>
+        ヒント:<br>
+        ワークフローを<b>長押し</b>するとコンテキストメニューを表示できます。時間ベースのワークフローには、最後の実行ログと次回の実行時刻も表示されます。
+        ]]>
+    </string>
+    <string name="manual">手動</string>
+
+    <string name="bot_preset_auto_backup">自動バックアップ</string>
+
+    <string name="action_prune_history_record">履歴を整理</string>
+    <string name="action_http_request">HTTPリクエスト</string>
+    <string name="action_prune_database">データベースを整理</string>
+    <string name="action_backup_export">バックアップエクスポート</string>
+    <string name="action_backup_import">バックアップインポート</string>
+    <string name="action_read_file">ファイルの読み込み</string>
+    <string name="action_write_file">ファイルへの書き込み</string>
+    <string name="action_import_to_spam_db"><translate>スパムデータベースへのインポート</translate></string>
+
+    <string name="help_action_prune_database"><translate>スパムデータベースから期限切れの番号を削除します。</translate></string>
+    <string name="help_action_prune_history_records"><translate>期限切れの履歴レコードを削除します。</translate></string>
+    <string name="action_modify_rules_placeholder">
+        JSON文字列の例:\n
+        {\n
+        \"flags\": 0, // ルールを無効にする\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+</resources>

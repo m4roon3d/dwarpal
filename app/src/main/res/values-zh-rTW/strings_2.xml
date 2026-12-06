@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">聯絡人</string>
+    <string name="non_contact">非聯絡人</string>
+    <string name="contact_name">聯絡人姓名</string>
+    <string name="help_contacts">
+        <![CDATA[
+        允許聯絡人號碼。 <br>
+        <br>
+        適用於通話與簡訊。 <br>
+        <br>
+        <priority><b>預設優先權</b></priority>: <br>
+        &ensp; 允許: <priority><b>10</b></priority> <br>
+        &ensp; 封鎖: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">包含未驗證</string>
+    <string name="unverified">未驗證</string>
+    <string name="valid">有效來電</string>
+    <string name="spoof">偽造來電</string>
+    <string name="help_stir">
+        <![CDATA[
+        阻止未通過 STIR/SHAKEN 驗證的電話，因為它們很可能是偽造的。 <br>
+        <br>
+        需要 <b>Android 11+</b> 和 <b>運營商支援</b>。 <br>
+        <br>
+        <b>選項：</b> <br>
+        <br>
+        <title><b>包含未驗證的電話</b></title> <br>
+        同時阻止未驗證的電話，這表示電話無法驗證，或是運營商或您的裝置不支援 STIR 驗證。 <br>
+        <br>
+        <b>使用情境</b>： <br>
+        <sample>
+          &ensp; 對於實施 STIR 驗證的國家，未驗證的號碼很可能是垃圾電話。 <br>
+        </sample>
+        <br>
+        <priority><b>預設優先權：0</b></priority> <br>
+        <br>
+        自訂優先權的<b>使用情境</b>：<br>
+        <br>
+        1. 永遠允許聯絡人。 <br>
+          &emsp; - 聯絡人，優先權 <priority>12</priority> <br>
+        2. 阻止未通過 STIR 的電話，即使它們重複撥打。 <br>
+          &emsp; - STIR，優先權 <priority>11</priority> <br>
+        3. 允許重複的電話。 <br>
+          &emsp; - 重複電話，優先權 <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        CSV 檔案缺少必要欄位 <b>pattern</b>，請檢查 [號碼規則] 的提示氣泡以取得詳細說明。
+        ]]>
+    </string>
+</resources>

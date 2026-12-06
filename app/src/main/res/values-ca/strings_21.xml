@@ -1,0 +1,92 @@
+<resources>
+    <string name="perm_write_settings">Escriure configuració</string>
+    <string name="ringtone">To de trucada</string>
+    <string name="call_to_test_ringtone">Realitza una trucada real per provar el to de trucada.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Configureu tons de trucada diferents per a les trucades permeses per a diferents funcions.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Apunta a una o més regles regex per descripció. <br>
+        <br>
+        Per exemple, per aplicar això només a la regla regex <sample><b>Feina</b></sample>,
+        introdueix <sample><b>Feina</b></sample> aquí. <br>
+        <br>
+        Toca la <title>icona principal</title> per seleccionar regles en lloc d\'escriure manualment les seves descripcions.
+    ]]>
+    </string>
+
+    <string name="custom">Personalitzat</string>
+    <string name="quick_tile">Rajola ràpida</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Vincula un flux de treball a una Rajola de Configuració Ràpida. En una trucada entrant, el flux de treball s\'executarà
+         si la rajola està activa. <br>
+        <br>
+        Això es pot utilitzar per modificar la configuració al moment; els canvis es faran temporalment a la memòria i no
+        es conservaran a la configuració. <br>
+        <br>
+        <b>Per exemple:</b> <br>
+        Utilitza una rajola per activar/desactivar una regla regex, configurat així: <br>
+        - Rajola ràpida <br>
+        - Trobar Regles <br>
+        - Modificar Regles <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">La rajola ràpida personalitzada està activa.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Personalitza el to de trucada per a una regla regex; el to de trucada especificat es reproduirà quan la trucada sigui permesa per aquesta regla. <br>
+        <br>
+        <b>Cas d\'ús:<b> <br>
+        <sample>
+        &ensp; Estableix tons de trucada diferents per a contactes específics, rangs de números o trucades repetides.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">Configuració Remota</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Configura remotament l\'aplicació per a gent gran. <br>
+        <br>
+        <b>Com funciona:</b> <br>
+        Aquest flux de treball descarrega i aplica automàticament un fitxer de còpia de seguretat des d\'una URL especificada cada dia. <br>
+        Quan vulguis actualitzar alguna cosa remotament, simplement puja un nou fitxer de còpia de seguretat, s\'aplicarà automàticament. <br>
+        <br>
+        <b>Consell:</b> <br>
+        Pots allotjar el fitxer de còpia de seguretat a GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">Reemplaça això</string>
+    <string name="tag_name">Nom de l\'etiqueta</string>
+    <string name="parse_type">Tipus d\'anàlisi</string>
+    <string name="failed_to_parse_tag">No s\'ha pogut analitzar l\'etiqueta.</string>
+    <string name="tag_generated">Etiqueta personalitzada generada: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        El nom de l\'etiqueta no hauria de començar amb {, no cal afegir el claudàtor.
+    ]]>
+    </string>
+    <string name="retry">Reintentar</string>
+    <string name="retry_attempt">Reintentant (intent %s/%s)…</string>
+    <string name="retry_times">Nombre de reintents</string>
+    <string name="retry_delay_millis">Retard de reintent (ms)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Descarrega números de trucades de spam d\'una <a href="%s">instantània</a> del %s i importa\'ls a la base de dades local. <br>
+        <br>
+        El flux de treball s\'executa diàriament, descarrega el conjunt de dades complet de 90 dies en la primera execució i després només realitza actualitzacions incrementals en execucions posteriors. <br>
+        <br>
+        <warn><b>Nota:</b></warn> <br>
+        <sample>&ensp; Normalment, el conjunt de dades s\'actualitza cada dia laborable al voltant del migdia hora de l\'Est. </sample><br>
+        <br>
+        Per tant, està programat a les 18:00, ja que s\'espera que el conjunt de dades estigui disponible per aleshores. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Falta la columna obligatòria %s. Pots utilitzar la capçalera %s per a la columna de números de telèfon, o assignar una capçalera existent a %s a \"Analitzar CSV\".
+    </string>
+</resources>

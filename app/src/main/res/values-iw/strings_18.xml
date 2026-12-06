@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">העתקה אוטומטית</string>
+    <string name="help_auto_copy">העתקה אוטומטית של התוכן ללוח הגזירים ללא צורך בלחיצה על כפתור \"העתק\" בהתראה.</string>
+    <string name="calendar_event">אירוע יומן</string>
+    <string name="event_title">כותרת אירוע</string>
+    <string name="rule_updated_temporarily">כלל הביטוי הרגולרי %s שונה זמנית ל: %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        שנה זמנית כללי regex בהתבסס על אירועי יומן, שינויים מיושמים באופן זמני מבלי לשנות את התצורה. <br>
+        <br>
+        זרימת עבודה כזו תופעל אוטומטית על ידי שיחה נכנסת. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">טרום-סינון SMS</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        זה יופעל אוטומטית בהודעות SMS נכנסות לפני שהן מסוננות.<br>
+        <br>
+        איך זה עובד: <br>
+        - אם מספר ה-SMS והתוכן תואמים, זרימת העבודה תבוצע.<br>
+        - אחרת, זרימת העבודה תופסק.<br>
+        <br>
+        מקרה שימוש: <br>
+        <sample>
+        &ensp; הפעל/השבת כללים מסוימים לאחר קבלת SMS של כוננות או יציאה מכוננות. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">טרום-סינון SMS הופעל: %s</string>
+    <string name="use_global_testing_instead">השתמש בבדיקה הגלובלית במקום זאת.</string>
+    <string name="missing_permissions">ההרשאות הבאות ניתנו בעבר אך חסרות כעת:</string>
+    <string name="grant_permissions">הענק הרשאות</string>
+    <string name="perm_call_screening">סינון שיחות</string>
+    <string name="perm_contacts">אנשי קשר</string>
+    <string name="perm_receive_sms">קבלת SMS</string>
+    <string name="perm_receive_mms">קבלת MMS</string>
+    <string name="perm_answer_calls">מענה לשיחות</string>
+    <string name="perm_call_logs">יומני שיחות</string>
+    <string name="perm_phone_state">מצב טלפון</string>
+    <string name="perm_read_sms">קריאת SMS</string>
+    <string name="perm_read_calendar">קריאת יומן</string>
+    <string name="perm_notification_access">גישה להתראות</string>
+    <string name="perm_usage_stats">סטטיסטיקות שימוש</string>
+    <string name="perm_battery_unrestricted">סוללה ללא הגבלה</string>
+    <string name="include_sms">כלול SMS</string>
+    <string name="minimal_duration">משך מינימלי</string>
+    <string name="answered_number"><short>מספר נענה</short></string>
+    <string name="help_answered">
+        <![CDATA[
+        אפשר שיחות ממספרים שענית עליהם בעבר.<br>
+        <br>
+        <h6><warn>אזהרה</warn></h6>
+        %s<br>
+        <br>
+        <b>אפשרויות:</b><br>
+        <br>
+        <h6><title>- בתוך ימים</title></h6>
+        שיחות שהתרחשו לפני <highlight>%d ימים</highlight> מתעלמים מהן.<br>
+        <br>
+        <h6><title>- משך מינימלי</title></h6>
+        שיחות שנמשכו פחות מ-<highlight>%d שניות</highlight> מתעלמים מהן.<br>
+        <br>
+        <priority><b>עדיפות: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">אין להפעיל תכונה זו עבור קשישים או כל מי שפחות מסוגל לזהות שיחות הונאה, מכיוון שזה עלול לחשוף אותם לשיחות הונאה חוזרות ונשנות.</string>
+    <string name="acknowledged">הבנתי</string>
+    <string name="warning">אזהרה</string>
+    <string name="calendar_event_is_triggered">אירוע יומן %s הופעל.</string>
+    <string name="rule_updated">כלל רגולרי %s שונה ל: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        שנה זמנית כללי regex בהתבסס על אירועי יומן. <br>
+        <br>
+        <b>תרחיש שימוש</b>:<br>
+        &ensp; <sample>עובד משמרות עובד משמרת יום במשך יומיים,
+          ואז משמרת לילה בשני הימים הבאים.<br>
+        &ensp; יש צורך להשבית או להפעיל כללים מסוימים במהלך שעות העבודה המשתנות.</sample><br>
+        <br>
+        פעולה זו תיצור גם כלל regex וגם זרימת עבודה, הכלל יופעל באופן מיידי במהלך אירוע היומן הספציפי. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">זה אמור להתאים לאירוע היומן, שניתן ליצור באפליקציית היומן.</string>
+    <string name="working">פעיל</string>
+</resources>

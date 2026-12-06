@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">Copie automatique</string>
+    <string name="help_auto_copy">Copie automatiquement le contenu dans le presse-papiers sans avoir à appuyer sur le bouton \"Copier\" dans la notification.</string>
+    <string name="calendar_event">Événement du calendrier</string>
+    <string name="event_title">Titre de l\'événement</string>
+    <string name="rule_updated_temporarily">La règle Regex %s est temporairement modifiée en : %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        Modifie temporairement les règles d\'expression régulière en fonction des événements de calendrier, les modifications sont appliquées temporairement sans altérer la configuration. <br>
+        <br>
+        Un tel flux de travail sera automatiquement déclenché par un appel entrant. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">Pré-filtrage SMS</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        Cela sera automatiquement déclenché sur les messages SMS entrants avant qu\'ils ne soient filtrés.<br>
+        <br>
+        Comment ça marche : <br>
+        - Si le numéro SMS et le contenu correspondent, le flux de travail sera exécuté.<br>
+        - Sinon, le flux de travail se terminera.<br>
+        <br>
+        Cas d\'utilisation : <br>
+        <sample>
+        &ensp; Basculer certaines règles après avoir reçu des SMS de garde ou de fin de garde. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">Pré-filtrage SMS déclenché : %s</string>
+    <string name="use_global_testing_instead">Utilisez plutôt le test global.</string>
+    <string name="missing_permissions">Les autorisations suivantes étaient précédemment accordées mais sont actuellement manquantes :</string>
+    <string name="grant_permissions">Accorder les autorisations</string>
+    <string name="perm_call_screening">Filtrage des appels</string>
+    <string name="perm_contacts">Contacts</string>
+    <string name="perm_receive_sms">Recevoir des SMS</string>
+    <string name="perm_receive_mms">Recevoir des MMS</string>
+    <string name="perm_answer_calls">Répondre aux appels</string>
+    <string name="perm_call_logs">Journaux d\'appels</string>
+    <string name="perm_phone_state">État du téléphone</string>
+    <string name="perm_read_sms">Lire les SMS</string>
+    <string name="perm_read_calendar">Lire le calendrier</string>
+    <string name="perm_notification_access">Accès aux notifications</string>
+    <string name="perm_usage_stats">Statistiques d\'utilisation</string>
+    <string name="perm_battery_unrestricted">Batterie illimitée</string>
+    <string name="include_sms">Inclure les SMS</string>
+    <string name="minimal_duration">Durée minimale</string>
+    <string name="answered_number">Numéro répondu</string>
+    <string name="help_answered">
+        <![CDATA[
+        Autoriser les appels provenant de numéros précédemment répondus.<br>
+        <br>
+        <h6><warn>Avertissement</warn></h6>
+        %s<br>
+        <br>
+        <b>Options :</b><br>
+        <br>
+        <h6><title>- Dans les jours</title></h6>
+        Les appels qui ont eu lieu avant <highlight>%d jours</highlight> sont ignorés.<br>
+        <br>
+        <h6><title>- Durée minimale</title></h6>
+        Les appels d\'une durée inférieure à <highlight>%d secondes</highlight> sont ignorés.<br>
+        <br>
+        <priority><b>Priorité : 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">N\'activez pas cette fonction pour les personnes âgées ou toute personne moins apte à identifier les appels frauduleux, car cela pourrait les exposer à des appels frauduleux répétés.</string>
+    <string name="acknowledged">Reconnu</string>
+    <string name="warning">Avertissement</string>
+    <string name="calendar_event_is_triggered">L\'événement du calendrier %s est déclenché.</string>
+    <string name="rule_updated">La règle Regex %s est modifiée en : %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        Modifie temporairement les règles d\'expression régulière en fonction des événements de calendrier. <br>
+        <br>
+        <b>Cas d\'utilisation</b>:<br>
+        &ensp; <sample>Un travailleur posté travaille de jour pendant deux jours,
+          puis de nuit pendant les deux suivants.<br>
+        &ensp; Certaines règles doivent être désactivées ou activées pendant les heures de travail variables.</sample><br>
+        <br>
+        Cela créera à la fois une règle d\'expression régulière et un flux de travail, la règle sera activée à la volée pendant l\'événement de calendrier spécifique. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">Cela doit correspondre à l\'événement de calendrier, qui peut être créé dans l\'application Calendrier.</string>
+    <string name="working">Travail</string>
+</resources>

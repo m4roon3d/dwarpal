@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        Pastikan untuk <error><b>mematikan notifikasi aplikasi SMS</b></error> di pengaturan sistem
+         untuk menghindari notifikasi ganda. <br>
+        <br>
+        Jika aplikasi SMS memberlakukan izin notifikasi, Anda dapat tetap memberikannya
+         dan mematikan semua <b>saluran notifikasi</b> sebagai gantinya.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        Untuk SMS, aplikasi ini mengambil alih notifikasi SMS, aplikasi ini hanya menyaringnya, pesan spam
+         akan tetap ada di aplikasi SMS. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>Nama Penelepon</b></title>:<br>
+        &ensp; Regex akan cocok dengan nama tampilan penelepon (CNAP). <br>
+        <br>
+        Dalam log riwayat panggilan, nama penelepon akan muncul setelah nomor telepon dalam tanda kurung jika ada, seperti: <br>
+        &ensp; <sample>12345 (Nama Tampilan)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">Nama Penelepon</string>
+    <string name="caller_name_rule">Aturan Nama Penelepon</string>
+    <string name="filter">Filter</string>
+    <string name="geolocation">Lokasi Geo</string>
+    <string name="geolocation_rule">Aturan Lokasi Geo</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>Lokasi Geo</b></title>:<br>
+        &ensp; Regex akan mencocokkan lokasi geo nomor. <br>
+        <br>
+        &ensp; Ini bergantung pada pustaka Google <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         sebuah basis data offline yang menyediakan informasi geografis untuk nomor telepon. <br>
+        <br>
+        Contohnya: <br>
+        &ensp; Blokir nomor dari <no_translate><sample>San Francisco, CA</sample></no_translate> dengan regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">Tampilkan/Sembunyikan</string>
+    <string name="allowed_records">Catatan Diizinkan</string>
+    <string name="blocked_records">Catatan Diblokir</string>
+    <string name="non_local_number">Nomor Non-lokal</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        Blokir panggilan nonlokal. Panggilan lokal tidak diizinkan secara eksplisit di sini; panggilan tersebut ditangani oleh aturan lain atau diizinkan secara default. <br>
+        <br>
+        Ganti <sample>Milan</sample> dengan wilayah Anda yang sebenarnya. <br>
+        <br>
+        Sintaks <error>(?!Milan$).*</error> berarti: <br>
+        &ensp; Cocokkan teks apa pun yang bukan <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

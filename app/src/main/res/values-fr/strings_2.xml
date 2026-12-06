@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Contact</string>
+    <string name="non_contact">Non Contact</string>
+    <string name="contact_name">Nom du contact</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Autoriser les numéros de contact. <br>
+        <br>
+        Cela s\'applique aux appels et aux messages SMS. <br>
+        <br>
+        <priority><b>Priorité par défaut</b></priority>: <br>
+        &ensp; Autoriser: <priority><b>10</b></priority> <br>
+        &ensp; Bloquer: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Inclure Non Vérifié</string>
+    <string name="unverified">Non vérifié</string>
+    <string name="valid">Appel valide</string>
+    <string name="spoof">Appel falsifié</string>
+    <string name="help_stir">
+        <![CDATA[
+        Bloquez les appels qui échouent à l\'attestation STIR/SHAKEN car ils sont très probablement usurpés. <br>
+        <br>
+        Nécessite <b>Android 11+</b> et <b>prise en charge par l\'opérateur</b>. <br>
+        <br>
+        <b>Options :</b> <br>
+        <br>
+        <title><b>Inclure les non vérifiés</b></title> <br>
+        Bloquez également les appels non vérifiés, ce qui signifie que l\'appel ne peut pas être validé, ou que l\'opérateur ou votre appareil ne prend pas en charge l\'attestation STIR. <br>
+        <br>
+        <b>Cas d\'utilisation</b> : <br>
+        <sample>
+          &ensp; Pour les pays qui imposent l\'attestation STIR, les numéros non vérifiés sont probablement du spam. <br>
+        </sample>
+        <br>
+        <priority><b>Priorité par défaut : 0</b></priority> <br>
+        <br>
+        Un <b>cas d\'utilisation</b> pour personnaliser la priorité :<br>
+        <br>
+        1. Autoriser toujours les contacts. <br>
+          &emsp; - Contacts, priorité <priority>12</priority> <br>
+        2. Bloquer les appels qui échouent STIR, même s\'ils se répètent. <br>
+          &emsp; - STIR, priorité <priority>11</priority> <br>
+        3. Autoriser les appels qui se répètent. <br>
+          &emsp; - Appel répété, priorité <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Champ obligatoire manquant <b>pattern</b> dans le fichier .csv, consultez l\'info-bulle pour une explication détaillée.
+        ]]>
+    </string>
+</resources>

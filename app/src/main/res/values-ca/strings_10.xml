@@ -1,0 +1,55 @@
+<resources>
+    <string name="help_number_rules">
+        <![CDATA[
+        Les regles de números s\'apliquen tant al número de la trucada entrant com al número del SMS.<br>
+        <br>
+        <h5><title> - Exemples</title></h5>
+        Hi ha alguns exemples a la <a href="https://github.com/aj3423/SpamBlocker/wiki/Regex-Templates">pàgina Wiki</a>.<br>
+        <br>
+        <h5><title> - Optimització de Regex</title></h5>
+        Per simplificar l\'expressió regular,
+          <error><b>+</b></error> i <error><b>els zeros inicials</b></error>
+          s\'eliminen abans de comprovar, per exemple:<br>
+        &emsp; Tots aquests formats:<br>
+        &emsp;&emsp; 123456789 &emsp;(número normal)<br>
+        &emsp;&emsp; <error><b>+</b></error>123456789 &emsp;(amb <error><b>+</b></error> inicial)<br>
+        &emsp;&emsp; <error><b>0</b></error>123456789 &emsp;(amb prefix de tronc nacional <error><b>0</b></error>)<br>
+        &emsp;&emsp; <error><b>00</b></error>123456789 &emsp;(dos <error><b>0</b></error>s)<br>
+        &emsp; <b>Tots</b> es comproven com a 123456789 i es poden coincidir amb <highlight><b>123.*</b></highlight><br>
+        Aquesta optimització del número es pot <b>desactivar</b> amb el flag regex `Raw Number`.<br>
+        <br>
+        <h5><title> - Alguns patrons típics</title></h5>
+        &ensp; - Qualsevol número: <highlight><b>.*</b></highlight> (l\'expressió regular .* és equivalent al caràcter comodí * en altres aplicacions) <br>
+        &ensp; - Número exacte: <highlight><b>12345</b></highlight> <br>
+        &ensp; - Comença amb 400: <highlight><b>400.*</b></highlight> <br>
+        &ensp; - Acaba amb 123: <highlight><b>.*123</b></highlight> <br>
+        &ensp; - 7 dígits: <highlight><b>.{7}</b></highlight> <br>
+        &ensp; - Més curt que 5: <highlight><b>.{0,4}</b></highlight> <br>
+        &ensp; - Més llarg que 10: <highlight><b>.{11,}</b></highlight> <br>
+        &ensp; - Número desconegut/privat/buit: <highlight><b>.{0}</b></highlight> o <highlight><b>^$</b></highlight> <br>
+        &ensp; - Coincideix amb qualsevol dels patrons: <highlight><b>(12.*|.*89)</b></highlight> <br>
+        &ensp; - Comença amb 400, amb el codi de país 11 o no: <highlight><b>(?:11)?400.*</b></highlight> <br>
+        <br>
+        <h5><title> - Relacionat amb la IU</title></h5>
+        Desmarqueu les caselles de selecció per desactivar la regla, <error><b>llisqueu cap a l\'esquerra per suprimir</b></error>.<br>
+        <br>
+        La llista es <b>mostra</b> en ordre descendent de prioritat, descripció ascendent i patró ascendent.<br>
+        <br>
+        <h5><title> - Importa regles des de .csv</title></h5>
+        Mantingueu premut el botó `Afegeix` per importar números des del fitxer .csv.<br>
+        <br>
+        ]]>
+    </string>
+    <string name="import_csv_columns">
+        <![CDATA[
+         Columnes admeses:<br>
+         - <no_translate><b>pattern</b></no_translate>: L\'expressió regular (<b>obligatòria</b>)<br>
+         - <no_translate><b>description</b></no_translate>: Descripció<br>
+         - <no_translate><b>priority</b></no_translate>: Prioritat, per defecte 1<br>
+         - <no_translate><b>flags</b></no_translate>: 1 (S\'aplica a la trucada), 2 (S\'aplica als SMS), 3 (ambdós), per defecte 3<br>
+         - <no_translate><b>isBlacklist</b></no_translate>: Llista negra o llista blanca. <no_translate>true</no_translate> o <no_translate>false</no_translate>, per defecte <no_translate>true</no_translate><br>
+         - <no_translate><b>blockType</b></no_translate>: Tipus de bloqueig. 0~2 corresponent als 3 tipus de bloqueig, per defecte 0<br>
+         - <no_translate><b>importance</b></no_translate>: Tipus de notificació. 0~4 corresponent als 5 tipus de notificació, per defecte 2<br>
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,95 @@
+<resources>
+    <string name="call_screening_not_enabled">未启用来电筛选。</string>
+    <string name="sms_screening_not_enabled">未启用短信筛选。</string>
+    <string name="category_mapping">类别映射</string>
+    <string name="help_category_mapping">
+    <![CDATA[
+        某些API返回数字作为结果，例如<b>1</b>代表<b>广告</b>，<b>2</b>代表<b>诈骗</b>。它们可以映射到人类可读的文本。
+    ]]>
+    </string>
+    <string name="category_mapping_placeholder">
+        {\n
+        \"1\": \"广告\",\n
+        \"2\": \"诈骗\",\n
+        …\n
+        }
+    </string>
+    <string name="call_throttling">通话节流</string>
+    <string name="call_throttling_triggered">通话节流已触发</string>
+    <string name="count_limit">计数限制</string>
+    <string name="duration_in_seconds">持续时间（秒）</string>
+    <string name="help_call_throttling">
+    <![CDATA[
+    其作用是将默认行为从<b>默认允许</b>切换到<b>默认阻止</b>一段时间，通过一个临时激活的正则表达式规则来阻止所有通话。<br>
+    <br>
+    典型设置包括: <br>
+    &ensp; - 一个号码正则表达式规则，用于阻止特定号码或联系人组的短信，该规则已禁用并将即时激活。<br>
+    &ensp; - 一个<b>通话节流</b>工作流。<br>
+    <br>
+    <b>选项:</b> <br>
+    <br>
+    - <title><b>持续时间</b></title> <br>
+    在此期间（以秒为单位）通话将被阻止。<br>
+    <br>
+    - <title><b>包括已阻止</b></title> <br>
+    此功能将在任何通话被阻止后激活。<br>
+    <br>
+    - <title><b>包括已接听</b></title> <br>
+    - <title><b>最短通话时长</b></title> <br>
+    此功能将在通话接听但通话时长过短后激活，因为此类通话也被视为垃圾电话。<br>
+    ]]>
+    </string>
+    <string name="help_call_throttling_template">
+    <![CDATA[
+    在阻止一次通话后，在一段时间内也阻止所有绕过规则的后续通话。<br>
+    <br>
+    <b>用例:</b> <br>
+    <sample> &ensp; 一些垃圾电话号码使用常见的号码前缀，可以通过正则表达式规则阻止。在第一次通话被阻止后，它们会切换到随机号码，拨打可能绕过所有规则的电话。</sample><br>
+    <br>
+    <warn><b>注意:</b></warn> <br>
+      这也存在阻止有效通话的风险，这是一种权衡。<br>
+    <br>
+    这将同时创建<b>一个正则表达式规则</b>和<b>一个工作流</b>，有关详细说明，请参阅内部操作<b>通话节流</b>的提示。<br>
+    ]]>
+    </string>
+    <string name="help_sms_throttling">
+    <![CDATA[
+    在一段时间内，静音来自同一号码的连续短信通知。<br>
+    <br>
+    典型设置包括：<br>
+    &ensp; - 一个号码正则表达式规则，用于阻止所有号码，它默认禁用并会即时激活。<br>
+    &ensp; - 一个<b>短信限流</b>工作流。<br>
+    <br>
+    <b>选项：</b><br>
+    <br>
+    - <title><b>持续时间</b></title><br>
+    在此期间（以秒为单位），短信消息将被阻止。<br>
+    <br>
+    - <title><b>计数限制</b></title><br>
+    允许前N个通知。<br>
+    <br>
+    - <title><b>包括已接听的</b></title><br>
+    - <title><b>最小通话时长</b></title><br>
+    如果接听的电话太短，它也被视为骚扰电话并会激活此功能。<br>
+    ]]>
+    </string>
+    <string name="help_sms_throttling_template">
+    <![CDATA[
+    在一段时间内，静音来自同一号码的连续短信通知。<br>
+    <br>
+    <b>用例:</b> <br>
+    <sample>允许来自某个号码的前三条通知，并在一分钟内静音其余通知。</sample> <br>
+    <br>
+    这将同时创建<b>一个正则表达式规则</b>和<b>一个工作流</b>，有关详细说明，请参阅内部操作<b>短信节流</b>的提示。<br>
+    ]]>
+    </string>
+    <string name="including_answered">包括已接听</string>
+    <string name="including_blocked">包括已阻止</string>
+    <string name="minimal_call_duration">最短通话时长</string>
+    <string name="seconds_template">%d 秒</string>
+    <string name="sms_throttling">短信节流</string>
+    <string name="sms_throttling_triggered">短信节流已触发</string>
+    <string name="target_rule_desc">目标规则描述</string>
+    <string name="throttled_call">已节流通话</string>
+    <string name="throttled_sms">已节流短信</string>
+</resources>

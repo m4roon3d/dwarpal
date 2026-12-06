@@ -1,0 +1,84 @@
+<resources>
+    <string name="auto_copy">نسخ تلقائي</string>
+    <string name="help_auto_copy">نسخ المحتوى تلقائيًا إلى الحافظة دون الحاجة إلى النقر على زر \"نسخ\" في الإشعار.</string>
+    <string name="calendar_event">حدث التقويم</string>
+    <string name="event_title">عنوان الحدث</string>
+    <string name="rule_updated_temporarily">تم تعديل قاعدة التعبير النمطي %s مؤقتًا إلى: %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        تعديل قواعد التعبير النمطي مؤقتًا بناءً على أحداث التقويم، ويتم تطبيق التغييرات مؤقتًا دون تعديل التكوين. <br>
+        <br>
+        سيتم تشغيل سير العمل هذا تلقائيًا بواسطة مكالمة واردة. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">فحص ما قبل SMS</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        سيتم تشغيله تلقائيًا عند وصول الرسائل النصية الواردة قبل فحصها.<br>
+        <br>
+        كيف يعمل: <br>
+        - إذا تطابق رقم الرسالة النصية ومحتواها، فسيتم تنفيذ سير العمل.<br>
+        - وإلا، فسيتوقف سير العمل.<br>
+        <br>
+        حالة الاستخدام: <br>
+        <sample>
+        &ensp; تبديل بعض القواعد بعد تلقي رسائل نصية (SMS) للتواجد في الخدمة أو الخروج منها. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">تم تشغيل فحص ما قبل SMS: %s</string>
+    <string name="use_global_testing_instead">استخدم الاختبار العام بدلاً من ذلك.</string>
+    <string name="missing_permissions">الأذونات التالية مُنحت سابقًا ولكنها مفقودة حاليًا:</string>
+    <string name="grant_permissions">منح الأذونات</string>
+    <string name="perm_call_screening">فحص المكالمات</string>
+    <string name="perm_contacts">جهات الاتصال</string>
+    <string name="perm_receive_sms">استلام الرسائل النصية</string>
+    <string name="perm_receive_mms">استلام رسائل الوسائط المتعددة</string>
+    <string name="perm_answer_calls">الرد على المكالمات</string>
+    <string name="perm_call_logs">سجلات المكالمات</string>
+    <string name="perm_phone_state">حالة الهاتف</string>
+    <string name="perm_read_sms">قراءة الرسائل النصية</string>
+    <string name="perm_read_calendar">قراءة التقويم</string>
+    <string name="perm_notification_access">الوصول إلى الإشعارات</string>
+    <string name="perm_usage_stats">إحصائيات الاستخدام</string>
+    <string name="perm_battery_unrestricted">البطارية غير مقيدة</string>
+    <string name="include_sms">تضمين الرسائل القصيرة</string>
+    <string name="minimal_duration">الحد الأدنى للمدة</string>
+    <string name="answered_number"><short>رقم مجاب</short></string>
+    <string name="help_answered">
+        <![CDATA[
+        السماح بالمكالمات من الأرقام التي تم الرد عليها سابقًا.<br>
+        <br>
+        <h6><warn>تحذير</warn></h6>
+        %s<br>
+        <br>
+        <b>الخيارات:</b><br>
+        <br>
+        <h6><title>- خلال أيام</title></h6>
+        يتم تجاهل المكالمات التي حدثت قبل <highlight>%d أيام</highlight>.<br>
+        <br>
+        <h6><title>- المدة الدنيا</title></h6>
+        يتم تجاهل المكالمات التي استمرت أقل من <highlight>%d ثانية</highlight>.<br>
+        <br>
+        <priority><b>الأولوية: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">لا تمكّن هذه الميزة لكبار السن أو أي شخص أقل قدرة على تحديد المكالمات الاحتيالية، حيث قد يعرضهم ذلك لمكالمات احتيالية متكررة.</string>
+    <string name="acknowledged">تم الإقرار</string>
+    <string name="warning">تحذير</string>
+    <string name="calendar_event_is_triggered">تم تشغيل حدث التقويم %s.</string>
+    <string name="rule_updated">تم تعديل قاعدة التعبير النمطي %s إلى: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        تعديل قواعد التعبير النمطي مؤقتًا بناءً على أحداث التقويم. <br>
+        <br>
+        <b>حالة الاستخدام</b>:<br>
+        &ensp; <sample>يعمل عامل المناوبات نوبة النهار لمدة يومين، ثم نوبة الليل لليومين التاليين.<br>
+        &ensp; يجب تعطيل أو تمكين بعض القواعد خلال ساعات العمل المتغيرة.</sample><br>
+        <br>
+        سيؤدي هذا إلى إنشاء قاعدة تعبير نمطي وسير عمل، وسيتم تمكين القاعدة تلقائيًا أثناء حدث التقويم المحدد. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">يجب أن يطابق هذا حدث التقويم، والذي يمكن إنشاؤه في تطبيق التقويم.</string>
+    <string name="working">قيد العمل</string>
+</resources>

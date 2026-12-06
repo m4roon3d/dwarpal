@@ -1,0 +1,91 @@
+<resources>
+    <string name="perm_write_settings">Ayarları Yaz</string>
+    <string name="ringtone">Zil Sesi</string>
+    <string name="call_to_test_ringtone">Zil sesini test etmek için gerçek bir arama yapın.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Farklı özellikler tarafından izin verilen aramalar için farklı zil sesleri ayarlayın.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Açıklamaya göre bir veya daha fazla regex kuralını hedefleyin. <br>
+        <br>
+        Örneğin, bunu yalnızca <sample><b>İş</b></sample> regex kuralına uygulamak için
+        buraya <sample><b>İş</b></sample> girin. <br>
+        <br>
+        Açıklamalarını manuel olarak yazmak yerine kuralları seçmek için <title>baştaki simgeye</title> dokunun.
+    ]]>
+    </string>
+
+    <string name="custom">Özel</string>
+    <string name="quick_tile">Hızlı Döşeme</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Bir iş akışını Hızlı Ayarlar Döşemesi\'ne bağlayın. Gelen bir aramada, döşeme aktifse iş akışı yürütülecektir. <br>
+        <br>
+        Bu, ayarları anında değiştirmek için kullanılabilir, değişiklikler geçici olarak bellekte gerçekleşecek ve yapılandırmaya kalıcı olarak kaydedilmeyecektir. <br>
+        <br>
+        <b>Örneğin:</b> <br>
+        Bir regex kuralını etkinleştirmek/devre dışı bırakmak için bir döşeme kullanın, kurulum şöyle: <br>
+        - Hızlı Döşeme <br>
+        - Kuralları Bul <br>
+        - Kuralları Değiştir <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">Özel hızlı döşeme etkin.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Bir regex kuralı için zil sesini özelleştirin, arama bu kural tarafından izin verildiğinde belirtilen zil sesi çalacaktır. <br>
+        <br>
+        <b>Kullanım senaryosu:<b> <br>
+        <sample>
+        &ensp; Belirli kişiler, numara aralıkları veya tekrarlanan aramalar için farklı zil sesleri ayarlayın.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">Uzaktan Kurulum</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Uygulamayı yaşlılar için uzaktan yapılandırın. <br>
+        <br>
+        <b>Nasıl Çalışır:</b> <br>
+        Bu iş akışı, her gün belirtilen bir URL\'den bir yedekleme dosyasını otomatik olarak indirir ve uygular. <br>
+        Bir şeyi uzaktan güncellemek istediğinizde, yeni bir yedekleme dosyası yüklemeniz yeterlidir, otomatik olarak uygulanacaktır. <br>
+        <br>
+        <b>İpucu:</b> <br>
+        Yedekleme dosyasını GitHub\'da barındırabilirsiniz.
+    ]]>
+    </string>
+    <string name="replace_this">Bunu Değiştir</string>
+    <string name="tag_name">Etiket Adı</string>
+    <string name="parse_type">Ayrıştırma Türü</string>
+    <string name="failed_to_parse_tag">Etiket ayrıştırılamadı.</string>
+    <string name="tag_generated">Özel etiket oluşturuldu: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        Etiket adı { ile başlamamalıdır, süslü parantez eklemeye gerek yoktur.
+    ]]>
+    </string>
+    <string name="retry">Yeniden Dene</string>
+    <string name="retry_attempt">Yeniden deneniyor (Deneme %s/%s)…</string>
+    <string name="retry_times">Yeniden Deneme Sayısı</string>
+    <string name="retry_delay_millis">Yeniden Deneme Gecikmesi (Milisaniye)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Spam numaralarını %s\'in bir <a href="%s">anlık görüntüsünden</a> indirip yerel veritabanına aktarın. <br>
+        <br>
+        İş akışı günlük çalışır, ilk çalıştırmada tam 90 günlük veri kümesini indirir, sonraki çalıştırmalarda ise yalnızca artımlı güncellemeler yapar. <br>
+        <br>
+        <warn><b>Not:</b></warn> <br>
+        <sample>&ensp; Veri kümesi genellikle her iş gününde öğlen civarı Doğu saatine göre güncellenir. </sample><br>
+        <br>
+        Bu nedenle saat 18:00\'de planlanmıştır, çünkü veri kümesinin o saatlerde mevcut olması beklenmektedir. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Gerekli %s sütunu eksik. Numara sütunu için %s başlığını kullanabilir veya mevcut bir
+        başlığı \"CSV Ayrıştırma\" bölümünde %s ile eşleştirebilirsiniz.
+    </string>
+</resources>

@@ -1,0 +1,94 @@
+<resources>
+    <string name="perm_write_settings">Einstellungen schreiben</string>
+    <string name="ringtone">Klingelton</string>
+    <string name="call_to_test_ringtone">Führen Sie einen tatsächlichen Anruf durch, um den Klingelton zu testen.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Legen Sie unterschiedliche Klingeltöne für Anrufe fest, die durch verschiedene Funktionen zugelassen werden.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Zielen Sie auf eine oder mehrere Regex-Regeln anhand der Beschreibung ab. <br>
+        <br>
+        Um dies beispielsweise nur auf die Regex-Regel <sample><b>Arbeit</b></sample> anzuwenden,
+        geben Sie hier <sample><b>Arbeit</b></sample> ein. <br>
+        <br>
+        Tippen Sie auf das <title>vorangestellte Symbol</title>, um Regeln auszuwählen, anstatt deren Beschreibungen manuell einzugeben.
+    ]]>
+    </string>
+
+    <string name="custom">Benutzerdefiniert</string>
+    <string name="quick_tile">Schnelleinstellung</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Verknüpfen Sie einen Workflow mit einer Schnelleinstellungs-Kachel. Bei einem eingehenden Anruf wird der Workflow ausgeführt,
+         wenn die Kachel aktiv ist. <br>
+        <br>
+        Dies kann verwendet werden, um Einstellungen spontan zu ändern; Änderungen erfolgen temporär im Speicher und werden
+        nicht in der Konfiguration gespeichert. <br>
+        <br>
+        <b>Zum Beispiel:</b> <br>
+        Verwenden Sie eine Kachel, um eine Regex-Regel zu aktivieren/deaktivieren, eingerichtet wie folgt: <br>
+        - Schnelleinstellung <br>
+        - Regeln suchen <br>
+        - Regeln ändern <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">Benutzerdefinierte Schnelleinstellung ist aktiv.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Passen Sie den Klingelton für eine Regex-Regel an; der angegebene Klingelton wird abgespielt, wenn der Anruf durch diese Regel
+        erlaubt ist. <br>
+        <br>
+        <b>Anwendungsfall:<b> <br>
+        <sample>
+        &ensp; Legen Sie unterschiedliche Klingeltöne für bestimmte Kontakte, Nummernbereiche oder wiederholte Anrufe fest.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">Remote-Einrichtung</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Konfigurieren Sie die App für Senioren per Fernzugriff. <br>
+        <br>
+        <b>Funktionsweise:</b> <br>
+        Dieser Workflow lädt täglich automatisch eine Sicherungsdatei von einer angegebenen URL herunter und wendet sie an. <br>
+        Wenn Sie etwas remote aktualisieren möchten, laden Sie einfach eine neue Sicherungsdatei hoch; sie wird automatisch angewendet. <br>
+        <br>
+        <b>Tipp:</b> <br>
+        Sie können die Sicherungsdatei auf GitHub hosten.
+    ]]>
+    </string>
+    <string name="replace_this">Dies ersetzen</string>
+    <string name="tag_name">Tag-Name</string>
+    <string name="parse_type">Parsertyp</string>
+    <string name="failed_to_parse_tag">Tag konnte nicht geparst werden.</string>
+    <string name="tag_generated">Benutzerdefiniertes Tag generiert: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        Der Tag-Name sollte nicht mit { beginnen, die geschweifte Klammer muss nicht hinzugefügt werden.
+    ]]>
+    </string>
+    <string name="retry">Wiederholen</string>
+    <string name="retry_attempt">Wird wiederholt (Versuch %s/%s)…</string>
+    <string name="retry_times">Wiederholungen</string>
+    <string name="retry_delay_millis">Wiederholungsverzögerung (ms)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Lade Spam-Nummern von einem <a href="%s">Snapshot</a> des %s herunter und importiere sie in die lokale Datenbank. <br>
+        <br>
+        Der Arbeitsablauf läuft täglich, er lädt beim ersten Durchlauf den vollständigen 90‑Tage‑Datensatz herunter und führt bei nachfolgenden Durchläufen nur inkrementelle Updates durch. <br>
+        <br>
+        <warn><b>Hinweis:</b></warn> <br>
+        <sample>&ensp; Der Datensatz wird in der Regel an jedem Werktag gegen Mittag Eastern Time aktualisiert. </sample><br>
+        <br>
+        Daher ist es für 18:00 Uhr geplant, da der Datensatz bis dahin voraussichtlich verfügbar sein wird. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Erforderliche Spalte %s fehlt. Sie können den Header %s für die Rufnummernspalte verwenden oder einen vorhandenen
+        Header in \"CSV analysieren\" auf %s abbilden.
+    </string>
+</resources>

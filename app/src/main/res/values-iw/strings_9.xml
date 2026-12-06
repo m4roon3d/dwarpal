@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">כלל איש קשר</string>
+    <string name="directory_abbrev">תיקייה</string>
+    <string name="filename">שם קובץ</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">ימי תפוגה</string>
+    <string name="column_mapping">מיפוי עמודות</string>
+
+    <string name="no_config_needed">אין צורך בהגדרה</string>
+    <string name="optional">(אופציונלי)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>בדיקה</b></highlight><br>
+        פעולות אלה יבוצעו באופן מיידי, כדי לבדוק אם הן הוגדרו נכון,
+        או שאולי תרצה להפעיל זרימת עבודה זו באופן ידני.<br>
+        <br>
+        - <title><b>חדש</b></title><br>
+            צור פעולה חדשה, ניתן לשרשר פעולות מרובות יחד כדי להשלים משימה מורכבת.<br>
+            הנקודות הירוקות או האדומות בין הפריטים מציינות אם ניתן לשרשר אותן או לא.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        הגדרות גיבוי אוטומטי. <br>
+        <br>
+        הוא תומך בלוח זמנים של סיבוב, לדוגמה: <br>
+        &ensp; <sample>שמור רק את שבעת הגיבויים היומיים האחרונים. </sample>
+        ]]>
+    </string>
+    <string name="everyday">כל יום</string>
+    <string name="daily">יומי</string>
+    <string name="weekly">שבועי</string>
+    <string name="periodically">מעת לעת</string>
+    <string name="workdays">ימי עבודה</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        פורמט קובץ הגיבוי הוא JSON דחוס ב-gzip. <br>
+        <br>
+        ההצפנה משתמשת ב-AES-256-GCM עם מפתח PBKDF2‏ (600,000 חזרות).
+        ]]>
+    </string>
+    <string name="mode">מצב</string>
+    <string-array name="regex_action_add_mode">
+        <item>צור</item>
+        <item>החלף</item>
+        <item>מזג</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>צור</b></title><br>
+        &ensp; צור תמיד כלל ביטוי רגולרי חדש.<br>
+        <br>
+        - <title><b>החלף</b></title><br>
+        &ensp; הוא ינסה למצוא כלל קיים בעל אותו <b>תיאור</b>. <br>
+        &ensp;&ensp; - אם נמצא, הוא יוחלף.<br>
+        &ensp;&ensp; - אם לא נמצא, כלל חדש ייווצר, בדומה ל<b>צור</b>.<br>
+        <br>
+        - <title><b>מזג</b></title><br>
+        &ensp;- אם קיים כלל עם אותו תיאור, המספרים החדשים ימוזגו לתוכו,<br>
+         מספרים כפולים יוסרו אוטומטית.<br>
+        &ensp;- אם לא קיים, כלל חדש ייווצר, בדומה ל<b>צור</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        כל כלל פועל לפי הלוגיקה הבאה: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="action_enable_workflow">הפעל זרימת עבודה</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        הפעל או השבת זרימת עבודה זו. מקרה שימוש יכול להיות הפיכת זרימת עבודה תקופתית לחד פעמית.
+        ]]>
+    </string>
+    <string name="action_enable_app">הפעל יישום</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        הפעל או השבת את היישום. מקרה שימוש יכול להיות השבתה זמנית שלו והפעלה אוטומטית מחדש לאחר מספר שעות.
+        ]]>
+    </string>
+
+</resources>

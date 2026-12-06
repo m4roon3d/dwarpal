@@ -1,0 +1,101 @@
+<resources>
+    <string name="report_number">گزارش شماره</string>
+    <string name="report_number_require_call_log_permission">
+        برای جلوگیری از گزارش نادرست تماس‌های مکرر یا شماره‌های برگشتی،
+        گزارش شماره نیاز به مجوز لاگ تماس دارد.
+    </string>
+    <string name="http_method">روش</string>
+    <string name="http_post_body">متن ارسال</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        تگ‌های پشتیبانی شده:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">تأخیر</string>
+    <string name="exclude_services">سرویس‌های مستثنی</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        برخی از برنامه‌ها سرویس‌های پیش‌زمینه اضافی را اجرا می‌کنند، نام‌های سرویس را در اینجا اضافه کنید تا آن‌ها را حذف کنید.<br>
+        <br>
+        برای یافتن نام سرویس:<br>
+        &emsp; 1. سرویس را در آن برنامه فعال کنید.<br>
+        &emsp; 2. تمام نام‌های سرویس فعال شده در اینجا ظاهر می‌شوند.<br>
+        &emsp; 3. روی یک نام ضربه بزنید تا آن را اضافه کنید.<br>
+        <br>
+        می‌توانید چندین نام را با کاما از هم جدا کنید.
+        ]]>
+    </string>
+    <string name="running_services">سرویس‌های در حال اجرا</string>
+    <string name="valid_number">شماره معتبر</string>
+    <string name="valid_sms">پیامک معتبر</string>
+    <string name="fraud">کلاهبرداری</string>
+    <string name="promotional">تبلیغاتی</string>
+    <string name="survey">نظرسنجی</string>
+    <string name="reminder">یادآوری</string>
+    <string name="action_category_config">تنظیمات دسته</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                فقط دسته‌های زیر پشتیبانی می‌شوند:<br>
+                <br>
+                 - <highlight><b>{valid}</b></highlight><br>
+                &ensp; به عنوان یک شماره تلفن معتبر گزارش کنید، نه تماس مزاحم.<br>
+                <br>
+                 - <error><b>{fraud}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{survey}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{other}</b></error><br>
+                &ensp; نوع جایگزین تماس مزاحم که وقتی هیچ‌یک از دسته‌های بالا اعمال نمی‌شوند استفاده می‌شود.<br>
+                <br>
+                برچسب <title>{category}</title> را ایجاد می‌کند که می‌توان از آن در درخواست‌های HTTP بعدی استفاده کرد. <br>
+                <br>
+                برای مثال، بدنه درخواست POST: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        دسته %s در اکشن %s پیکربندی نشده است، لطفاً آن را در پیکربندی API پیکربندی کنید (اگر API از این دسته پشتیبانی می‌کند).
+    </string>
+    <string name="target_text">متن هدف</string>
+    <string name="match_found">مطابقت یافت شد</string>
+    <string name="match_not_found">مطابقت یافت نشد</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        این فقط برای آزمایش این است که آیا این عبارت باقاعده با یک متن مطابقت دارد یا خیر، بدون در نظر گرفتن قوانین دیگر.<br>
+        برای آزمایش در برابر همه قوانین، به جای آن از دکمه تست شناور در گوشه پایین سمت راست استفاده کنید.
+        ]]>
+    </string>
+    <string name="allow">اجازه</string>
+    <string name="block">مسدود کردن</string>
+    <string name="seconds_short">ث</string>
+    <string name="within_seconds">در عرض ثانیه</string>
+    <string name="sms_alert"><short>هشدار پیامکی</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        برخی از سرویس‌ها ابتدا به شما پیامک می‌دهند تا به شما اطلاع دهند که یک تماس قریب الوقوع است، معمولاً در عرض یک دقیقه.<br>
+        <br>
+        به عنوان مثال، یک پیامک مانند:<br>
+        &ensp; <sample>[سرویس]</sample><br>
+        <br>
+        یک عبارت باقاعده برای چنین پیامی عبارت است از:<br>
+        &ensp; <highlight><b><translate>.*لطفا.*پاسخ.*</translate></b></highlight> <br>
+        <br>
+        تنظیم پیش‌فرض <highlight><b>120 ثانیه</b></highlight> به این معنی است که تمام تماس‌ها در دو دقیقه آینده پس از دریافت چنین پیامی مجاز خواهند بود.<br>
+        <br>
+        برای هر دو پیامک معمولی و پیامک فوری (پیامک کلاس 0) کار می‌کند.<br>
+        <br>
+        بدون فعال بودن غربالگری سراسری پیامک هم کار می‌کند.<br>
+        <br>
+        <priority><b>اولویت: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">کاراکتر وحشی `*` بدون نقطه قبل از آن استفاده شده است، آیا منظورتان `.*` است؟</string>
+    <string name="import_as">وارد کردن به عنوان</string>
+</resources>

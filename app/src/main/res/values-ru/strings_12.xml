@@ -1,0 +1,114 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        Запросить входящий номер онлайн в реальном времени. <br>
+        <br>
+        Будут одновременно запрошены несколько конечных точек API, при этом будет использован первый полученный результат, а все последующие игнорируются. <br>
+        <br>
+        По умолчанию имеет наименьший приоритет, то есть будет срабатывать только после того, как звонок пройдет все локальные правила.<br>
+        <br>
+        <priority><b>Приоритет по умолчанию: -1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query">Мгновенный запрос</string>
+    <string name="query">Запрос</string>
+    <string name="negative_identifier">Отрицательный идентификатор</string>
+    <string name="hint_negative_identifier">
+        Например: (\"valid\":false)
+    </string>
+    <string name="help_negative_identifier">
+        Номер будет идентифицирован как спам, если этот шаблон регулярного выражения найден в результате.
+    </string>
+    <string name="positive_identifier">Положительный идентификатор</string>
+    <string name="hint_positive_identifier">
+        Например: (\"valid\":true)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        Номер будет идентифицирован как не спам, если этот шаблон регулярного выражения найден в результате, это необязательно.<br>
+        <br>
+        Обычно это <b>не нужно</b>, некоторые API-провайдеры идентифицируют неизвестные номера как не спам,<br>
+        используйте это только если API действительно точен.
+        ]]>
+    </string>
+    <string name="category_identifier">Идентификатор категории</string>
+    <string name="hint_category_identifier">
+        Например: \"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        Извлеките <title>категорию</title> из результата запроса, чтобы отображать ее в уведомлении и журнале истории. (необязательно)<br>
+        <br>
+        Например, для этого результата запроса: <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        Извлеките ее с помощью: <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result">Обработать результат</string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        Обработка результата запроса, номер будет идентифицирован как спам, если результат содержит определённый шаблон регулярного выражения.<br>
+        <br>
+        Дополнительное регулярное выражение может использоваться для извлечения категории спама. (необязательно)
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number">Разобрать номер</string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        Номер входящего звонка будет разобран на разные теги:<br>
+        <br>
+        %s
+        <br>
+        Эти теги можно использовать в последующих HTTP-запросах.<br>
+        ]]>
+    </string>
+    <string name="content_filter">Фильтр содержимого</string>
+    <string name="help_content_filter">
+        <![CDATA[
+        Хотя правила SMS уже отфильтровали этот контент, вы можете использовать этот дополнительный фильтр для дальнейшего сужения.
+        ]]>  
+    </string>
+    <string name="action_parse_incoming_sms">Разобрать SMS</string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        Содержимое входящего SMS будет разобрано в следующие теги для использования в последующих шагах: <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; Содержимое SMS
+        ]]>
+    </string>
+    <string name="query_api">API запроса</string>
+    <string name="report_api">API отчётов</string>
+    <string name="number_filter">Фильтр номеров</string>
+    <string name="help_number_filter">
+        <![CDATA[
+        Некоторые API-сервисы поддерживают только международные номера, а некоторые только внутренние.<br>
+        <br>
+        Это регулярное выражение фильтрует номера соответствующим образом, входящие номера, которые не соответствуют этому регулярному выражению, будут пропущены.<br>
+        <br>
+        - Проверять только <b>международные номера</b>:<br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        - Проверять только <b>внутренние номера</b>:<br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        - Проверять <b>любые номера</b>:<br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="skip_for_testing">Пропустить для тестирования.</string>
+    <string name="allowed_by">Разрешено: %s</string>
+    <string name="blocked_by_template">Заблокировано: %s</string>
+    <string name="android_ver_lower_than_11">Версия Android ниже 11, пропуск.</string>
+
+
+</resources>

@@ -1,0 +1,107 @@
+<resources>
+    <string name="last_log">Last Log</string>
+    <string name="executed_at">Executed at:</string>
+    <string name="not_executed_yet">Not executed yet</string>
+    <string name="rule_indicator">Rule Indicator</string>
+    <string name="help_show_rule_indicator">
+        <![CDATA[
+        Show icons before the number to indicate whether it exists in the spam database or matches any regex rule. <br>
+        <br>
+        At a quick glance, you can effortlessly verify if the history records are covered by the rules, so you don\'t need to test them individually. <br>
+        <br>
+        <b>Examples:</b> <br>
+        <br>
+        <img src=\'ic_history_indicator_1\'/> <br>
+        &ensp; - The first green number icon indicates this number will be allowed by a number rule. <br>
+        &ensp; - The second red SMS icon indicates this SMS content will be blocked by a content rule. <br>
+        &ensp; - The third red database icon indicates this number exists in the spam number database. <br>
+        <br>
+        These icons are arranged by <priority><b>priority</b></priority>, the <b>first</b> icon indicates
+        the overall result. That number rule has a higher priority, the SMS message will eventually be allowed by it.<br>
+        <br>
+        <img src=\'ic_history_indicator_2\'/> <br>
+        &ensp; - It will be allowed by a content rule. <br>
+        &ensp; - It will be blocked by a number rule. <br>
+        &ensp; - It exists in the spam number database. <br>
+        <br>
+        The <b>first</b> icon indicates the message will eventually be allowed by the content rule.<br>
+        <br>
+        <img src=\'ic_history_indicator_3\'/> <br>
+        No number rule matches it, only an SMS rule and the database match. It will be blocked by an SMS rule.<br>
+        <br>
+        <br>
+        <warn>Note</warn> <br>
+        Always adjust rules based on the leading icons, not the number color (<img src=\'ic_history_indicator_4\'/>).
+         The number color only reflects the past screening result and will never change.
+        ]]>
+    </string>
+    <string name="help_enable_for_mms">
+        <![CDATA[
+        MMS messages are usually spam, so this does not need to be enabled unless you actually use MMS.<br>
+        <br>
+        <warn>Note:</warn><br>
+        Group messages are MMS, not SMS.<br>
+        <br>
+        MMS will be treated as SMS, only text content will be processed,
+        multimedia content, such as image and audio, will be ignored.<br>
+        <br>
+        Two permissions are required: RECEIVE_MMS and READ_SMS
+        ]]>
+    </string>
+    <string name="sms_bomb"><short>SMS Bomb</short></string>
+    <string name="help_sms_bomb">
+        <![CDATA[
+        Anti SMS Bombing.<br>
+        <br>
+        Prevent massive, continuous floods of SMS messages, which are often composed primarily
+          of OTP (One-Time Password) verifications.<br>
+        <br>
+        For example, SMS messages like:<br>
+        &ensp; <sample>Your OTP is: 1234.</sample><br>
+        &ensp; <sample>This is your verification code: 1234.</sample><br>
+        &ensp; <sample>1234 is your validation code.</sample><br>
+        <br>
+        <h5><title>- Content regex</title></h5>
+        This feature applies only to messages that match this regex, a typical regex would be: <br>
+        <error>.*(otp|code).*</error><br>
+        <br>
+        <h5><title>- Interval</title></h5>
+        If a subsequent OTP message arrives within this time interval, it is considered
+          part of the bombing attack and will be blocked.<br>
+        (default: 30 seconds)<br>
+        <br>
+        This will block all following bombs, except for the first one.<br>
+        <br>
+        <h5><title>- Lockscreen protection</title></h5>
+        Enable this to block all bombs in lockscreen mode, including the first one. <br>
+        <br>
+        Usually, your screen should have been unlocked while waiting for a verification code.
+        When such messages arrive while the device is in lockscreen mode, they are likely to be bombs.<br>
+        <br>
+        <priority><b>Priority: 20</b></priority>
+        ]]>
+    </string>
+    <string name="lockscreen_protection"><short>Lockscreen protection</short></string>
+    <string name="help_history_logging">
+        <![CDATA[
+            When disabled, calls and SMS messages will not be logged and will not be displayed here.
+        ]]>
+    </string>
+    <string name="help_history_expiry">
+        <![CDATA[
+            When enabled, history records will be automatically deleted after N days. <br>
+            The cleanup task runs daily at 00:00.
+        ]]>
+    </string>
+    <string name="never_expire"><short>Never Expire</short></string>
+    <string name="enable_history_logging">Log</string>
+    <string name="help_rcs_message">
+        <![CDATA[
+            RCS is not supported.<br>
+            <br>
+            Despite being a standard protocol, RCS is implemented differently by each messaging app.<br>
+            <br>
+            A workaround is to switch to SMS.
+        ]]>
+    </string>
+</resources>

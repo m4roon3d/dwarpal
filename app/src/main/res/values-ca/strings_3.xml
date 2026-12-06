@@ -1,0 +1,57 @@
+<resources>
+    <string name="help_sms_content_filter">
+        <![CDATA[
+        Aquestes regles s\'apliquen al contingut dels SMS.<br>
+        <br>
+        <title><b> - Alguns patrons típics</b></title>:<br>
+        &ensp; - Conté \"verificació\": <highlight><b>.*verificació.*</b></highlight><br>
+        &ensp; - Conté alguna de les paraules: <highlight><b>.*(policia|hospital|verificació).*</b></highlight>
+        ]]>
+    </string>
+    <string name="help_quick_copy">
+        <![CDATA[
+        Una manera ràpida de copiar contingut de missatges SMS o números de telèfon, facilitant la presa de codis de verificació o números entrants.<br>
+        <br>
+        Quan coincideix, apareixerà un botó com <title><b>Copia: 123456</b></title> a la notificació.<br>
+        <br>
+        Una regla d\'exemple per extreure codis de verificació:<br>
+        &emsp; Utilitzant un grup de captura:<br>
+        &emsp;&emsp; <highlight><b>code.*?(\\d+) </b></highlight><br>
+        &emsp; Un altre enfocament utilitzant lookaround:<br>
+        &emsp;&emsp; <highlight><b>(?&lt;=code.{0,3})\\d+</b></highlight>
+        ]]>
+    </string>
+    <string name="help_apply_to_call_sms">
+        <![CDATA[
+        Activa aquesta regla per a trucades, SMS o ambdós.<br>
+        Desmarca aquestes caselles per desactivar la regla sense suprimir-la.
+        ]]>
+    </string>
+    <string name="help_apply_to_number_and_message">
+        <![CDATA[
+        Quan <title><b>Número</b></title> està marcat, aquesta regla extraurà el contingut del número entrant.
+        Per exemple, utilitza <b>(.*)</b> per copiar el número de telèfon.<br>
+        <br>
+        Quan <title><b>Contingut</b></title> està marcat, aquesta regla extraurà el contingut del cos del missatge SMS,
+        com ara codis de verificació.
+        ]]>
+    </string>
+    <string name="help_apply_to_passed_and_blocked">
+        <![CDATA[
+        Quan <highlight><b>Permès</b></highlight> està marcat, aquesta regla s\'aplicarà a les trucades i els missatges permesos.<br>
+        <br>
+        Quan <error><b>Bloquejat</b></error> està marcat, aquesta regla s\'aplicarà a les trucades i els missatges bloquejats.
+        ]]>
+    </string>
+    <string name="title_rule_testing">Prova de la regla</string>
+    <string name="help_test_rules">
+        <![CDATA[
+        Això ajuda a comprovar si les regles estan configurades com s\'esperava.<br>
+        <br>
+        És només una simulació i no apareixerà realment una trucada entrant (o un missatge de text).<br>
+        <br>
+        El resultat es mostra aquí, i al registre d\'historial, amb notificació.
+        ]]>
+    </string>
+
+</resources>

@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">Datenbank</string>
+    <string name="total">Gesamt</string>
+    <string name="replace_from">Von</string>
+    <string name="replace_to">Zu</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Nummern in dieser Datenbank werden blockiert.<br>
+        <br>
+        Sie können jede öffentliche Datenbank, oder sogar mehrere Datenbanken, integrieren. Sie können auch Nummern aus lokalen Dateien importieren.<br>
+        <br>
+        Sehen Sie im Abschnitt \"Automatisierung\" unten nach, wie Sie eine automatische Importaufgabe planen können.<br>
+        <br>
+        Dies gilt sowohl für Anrufe als auch für SMS-Nachrichten.<br>
+        <br>
+        <priority><b>Standardpriorität: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Spam-Nummern in der Datenbank laufen nach N Tagen ab, abgelaufene Datensätze werden automatisch gelöscht.<br>
+        <br>
+        Wenn diese Option deaktiviert ist, werden Nummern nie automatisch gelöscht.
+        ]]>
+    </string>
+    <string name="customize">Anpassen</string>
+    <string name="workflow">Workflow</string>
+    <string name="workflows">Workflows</string>
+    <string name="automation">Automatisierung</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Workflows können verwendet werden, um Aufgaben automatisch auszuführen, sie können durch Zeitpläne oder Ereignisse ausgelöst werden. <br>
+        <br>
+        Es gibt Voreinstellungen für eine schnelle Einrichtung, Sie können sie auch von Grund auf neu erstellen oder aus einem JSON importieren, das von anderen Benutzern geteilt wurde.<br>
+        <br>
+        Tipp:<br>
+        <b>Drücken Sie lange</b> auf einen Workflow, um das Kontextmenü anzuzeigen. Zeitbasierte Workflows zeigen außerdem das Protokoll der letzten Ausführung und die nächste Ausführungszeit an.
+        ]]>
+    </string>
+    <string name="manual">Manuell</string>
+
+    <string name="bot_preset_auto_backup">Automatische Sicherung</string>
+
+    <string name="action_prune_history_record">Verlauf bereinigen</string>
+    <string name="action_http_request">HTTP-Anfrage</string>
+    <string name="action_prune_database">Datenbank bereinigen</string>
+    <string name="action_backup_export">Sicherung exportieren</string>
+    <string name="action_backup_import">Sicherung importieren</string>
+    <string name="action_read_file">Datei lesen</string>
+    <string name="action_write_file">Datei schreiben</string>
+    <string name="action_import_to_spam_db">In die Spam-Datenbank importieren</string>
+
+    <string name="help_action_prune_database">Abgelaufene Telefonnummern aus der Spam-Datenbank löschen.</string>
+    <string name="help_action_prune_history_records">Abgelaufene Verlaufseinträge löschen.</string>
+    <string name="action_modify_rules_placeholder">
+        Ein JSON-String, zum Beispiel:\n
+        {\n
+        \"flags\": 0, // Regel deaktivieren\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }
+    </string>
+</resources>

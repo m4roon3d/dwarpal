@@ -1,0 +1,135 @@
+<resources>
+    <string name="workflow_actions">Actions</string>
+    <string name="work_state_template">État : %s</string>
+    <string name="stop_reason_template">Motif d\'arrêt : %s</string>
+    <string name="any">N\'importe quelle</string>
+    <string name="sim_card">Carte SIM</string>
+    <string name="sim_slot_template">SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        Appliquez cette règle à toutes les cartes SIM ou seulement à la carte SIM sélectionnée. <br>
+        <br>
+        Pas besoin de modifier ceci si vous n\'utilisez qu\'une seule carte SIM ou si vous n\'avez pas besoin de faire de distinction entre plusieurs cartes SIM. <br>
+        <br>
+        Nécessite Android 12+.
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        Pas besoin de modifier ceci si vous n\'utilisez qu\'une seule carte SIM ou si vous n\'avez pas besoin de faire de distinction entre plusieurs cartes SIM. <br>
+        <br>
+        Lorsque réglé sur \"N\'importe quelle\", toutes les règles seront vérifiées, tous les paramètres de carte SIM par règle seront ignorés. <br>
+        Lorsqu\'une carte SIM est sélectionnée, l\'appel/SMS sera simulé sur la carte SIM sélectionnée. <br>
+        <br>
+        Nécessite Android 12+.
+        ]]>
+    </string>
+    <string name="missing_permission">L\'autorisation %s est requise mais n\'a pas été accordée.</string>
+    <string name="copy_verification_code_regex">code.*?(\\d+)</string>
+    <string name="foreign_number">Numéro étranger</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        Autoriser les SMS contenant \"code de vérification\" ou \"code de validation\".
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        Extraire les chiffres après le mot \"code\". <br>
+        <br>
+        Cette expression régulière n\'a pas besoin d\'être très stricte puisque le message a déjà été filtré par les règles SMS.
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        Bloquez tous les appels internationaux sauf ceux de votre propre pays avec l\'expression régulière <error><b>\\+(?!39).*</b></error>,
+          les appels passant cette règle ne seront pas immédiatement autorisés, ils seront vérifiés par d\'autres règles. <br>
+        <br>
+        <warn>Changez</warn> <b>39</b> par votre code de pays. <br>
+        <br>
+<b>Analyse de l\'expression régulière</b> <br>
+        &ensp; - Le drapeau d\'expression régulière <b>Numéro Brut</b> conserve le <b>+</b> initial, sinon, il sera supprimé avant la vérification. <br>
+        &ensp; - <error><b>\\+(?!39)</b></error> correspond à tout numéro commençant par <b>+</b> qui n\'est pas suivi de <b>39</b> (numéros étrangers). <br>
+        <br>
+        <b>Conseil</b><br>
+        Si vous recevez des appels internationaux de vos contacts, augmentez la priorité des Contacts à plus de 20 pour contourner cette règle.
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        Également connu sous le nom de <b>Numéro Inconnu</b> ou <b>Numéro Vide</b>, ce sont des chaînes vides qui
+         peuvent être mises en correspondance par l\'un des éléments suivants : <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; un champ d\'expression régulière <error>vide</error>. <br>
+        <br>
+        La <priority>priorité</priority> est définie sur <priority>20</priority> pour remplacer d\'autres fonctionnalités comme l\'<b>Appel Répété</b>,
+        de sorte qu\'ils sont toujours bloqués même s\'ils se répètent.
+        ]]>
+    </string>
+    <string name="verification_code">Code de vérification</string>
+    <string name="verification_code_regex">.*(vérification|validation).*code.*</string>
+    <string name="private_number">Numéro privé</string>
+    <string name="always">Toujours</string>
+    <string name="sim_icon">Icône SIM</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        Nécessite l\'autorisation \"État du téléphone\". <br>
+        <br>
+        <b>Auto</b> <br>
+        &ensp; Afficher uniquement les icônes SIM lorsque plusieurs cartes SIM sont utilisées. <br>
+        <br>
+        <b>Toujours</b> <br>
+        &ensp; Toujours afficher les icônes SIM.
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        Cet interrupteur permet de désactiver rapidement l\'application, utile lorsque vous attendez un appel ou un message particulier. <br>
+        <br>
+        Vous pouvez également l\'activer/le désactiver depuis les <minor><b>Paramètres rapides déroulants</b></minor>. <br>
+        <br>
+        Le filtrage des appels et des SMS doit également être activé séparément ci-dessous, ils ne fonctionnent que lorsque ceci est activé.
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">Filtrage</string>
+    <string name="custom_tile">Tuile personnalisée</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        Activez/désactivez rapidement les règles à l\'aide de la tuile de paramètres rapides <title><b>Personnalisée</b></title>. Alors que la tuile globale active/désactive toute l\'application,
+         cette tuile personnalisée peut cibler des règles spécifiques. <br>
+        <br>
+        Cette configuration montre comment activer/désactiver rapidement le blocage des non-contacts : <br>
+        <sample>
+        &ensp; Bloquer les numéros inconnus par défaut,
+         mais les autoriser temporairement tout en les maintenant filtrés par des filtres comme STIR et API.<br>
+        </sample>
+        <br>
+        Cette configuration implique à la fois une règle regex et un flux de travail. Lorsque la tuile est : <br>
+        &ensp; - <highlight><b>Activée</b></highlight> <br>
+        &emsp;  Ce flux de travail sera exécuté avant le filtrage des appels, il activera la règle regex. <br>
+        <br>
+        &ensp; - <sample><b>Désactivée</b></sample> <br>
+        &emsp;  Ce flux de travail ne s\'exécutera jamais, la règle ne fonctionnera jamais. <br>
+        <br>
+        En bref, <b>lorsque la tuile est activée, la règle est activée, et vice versa</b>.
+        ]]>
+    </string>
+    <string name="detected_sim_count">Seule %s carte SIM est détectée.</string>
+    <string name="requires_min_android_ver">Nécessite Android %s ou supérieur.</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        Autoriser les contacts sur la SIM 2 et bloquer tout le reste. <br>
+        <br>
+        Nécessite Android 12 ou supérieur. <br>
+        <br>
+        Ceci ajoutera deux règles pour la SIM 2 : <br>
+        &ensp; - Autoriser les contacts, <priority>priorité 12</priority>. <br>
+        &ensp; - Bloquer tout le reste, <priority>priorité 11</priority>.
+        Cela remplace les paramètres comme Appel répété, ils seront donc toujours bloqués même s\'ils se répètent.
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">Non-contacts SIM 2</string>
+    <string name="sim_2_contacts">Contacts SIM 2</string>
+</resources>

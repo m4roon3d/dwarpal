@@ -1,0 +1,146 @@
+<resources>
+    <string name="pre_call_screening">Ön Çağrı Taraması</string>
+    <string name="pre_call_screening_is_triggered">Ön Çağrı Taraması tetiklendi: %s</string>
+    <string name="help_pre_call_screening">
+        <![CDATA[
+        Gelen numara, kurallar tarafından kontrol edilmeden önce ön işleme tabi tutulur, bu da kuralları anında değiştirmeyi mümkün kılar.<br>
+        <br>
+        Böyle bir iş akışı, gelen bir çağrı ile otomatik olarak tetiklenir.<br>
+        <br>
+        Kullanım senaryosu: <br>
+        <sample>
+          &ensp; Bazı operatörler tek SIM kartta çift numarayı desteklediği için, numara taranmadan önce baştaki fazladan karakterleri kaldırın. <br>
+        </sample>
+        <br>
+        Tipik bir kurulum:<br>
+        - Ön Çağrı Taraması <br>
+        - Ön Çağrı Taraması
+        ]]>
+    </string>
+    <string name="action_modify_number">Numarayı Düzenle</string>
+    <string name="modify_number_template">Gelen telefon numarası %s, %s olarak düzenlendi.</string>
+    <string name="help_action_modify_number">
+        <![CDATA[
+        Gelen çağrı telefon numarasını, kurallar tarafından kontrol edilmeden önce düzenleyin.<br>
+        <br>
+        <title><b>Bir kullanım durumu</b>:</title><br>
+        &ensp; Bazı mobil şebeke operatörleri aynı SIM kart için çift telefon numarasını destekler, ikincil numaraya fazladan ön ek basamakları eklerler.<br>
+        &ensp;   Örneğin: 3312345679, <sample>123</sample>3312345679 olabilir. <br>
+        &ensp; Öndeki <sample>123</sample>\'ün kontrol edilmeden önce kaldırılması gerekir. <br>
+        <br>
+        <title><b>Tipik bir kurulum:</b></title> <br>
+        - <b>Çağrı Taramasından Önce</b> <br>
+        - <b>Numarayı Değiştir</b> <br>
+        &emsp; kaynak: <sample>^123</sample> <br>
+        &emsp; hedef: <sample>boş bırakın</sample> <br>
+        ]]>
+    </string>
+    <string name="blocked">Engellendi</string>
+    <string name="allowed">İzin Verildi</string>
+    <string name="help_notification">
+        <![CDATA[
+        Dahili bildirim kanalları: <br>
+        <br>
+        <title><b>Hiçbiri</b></title> &ensp; <img src=\'ic_bell_mute\'/> <br>
+        &ensp; Hiç bildirim yok. <br>
+        <br>
+        <title><b>Düşük</b></title> &ensp; <img src=\'ic_statusbar_shade\'/>  <br>
+        &ensp; Durum çubuğunda ve bildirim gölgesinde görünür. <br>
+        <br>
+        <title><b>Orta</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/> <br>
+        &ensp; Durum çubuğunda ve bildirim gölgesinde bir sesle görünür. <br>
+        <br>
+        <title><b>Yüksek</b></title> &ensp; <img src=\'ic_bell_ringing\'/><img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; Durum çubuğunda, bildirim gölgesinde ve sesli bir baş üstü açılır pencere olarak görünür. <br>
+        <br>
+        <title><b>Yüksek (Sessiz)</b></title> &ensp; <img src=\'ic_statusbar_shade\'/><img src=\'ic_heads_up\'/> <br>
+        &ensp; <b>Yüksek</b>\'e benzer ancak sesi kapatır. <br>
+        &ensp; Sürekli seslerin rahatsız edici olabileceği aktif <highlight><b>SMS Sohbeti</b></highlight> için idealdir. <br>
+          Ekranın kilidi açık olduğunda ve SMS uygulaması ön planda açık olduğunda aktif <highlight><b>SMS Sohbeti</b></highlight> olarak kabul edilir. <br>
+        ]]>
+    </string>
+    <string name="none">Hiçbiri</string>
+    <string name="low">Düşük</string>
+    <string name="high">Yüksek</string>
+    <string name="sms_chat">SMS Sohbeti</string>
+    <string name="call_channel">Çağrı Kanalı</string>
+    <string name="sms_channel">SMS Kanalı</string>
+    <string name="channel_id">Kanal Kimliği</string>
+    <string name="help_channel_id">
+        <![CDATA[
+        Bu kimlik, sistem ayarlarında bildirim kanalı olarak görünecektir. <br>
+        <br>
+        Oluşturulduktan sonra kimlik düzenlenemez.
+        ]]>
+    </string>
+    <string name="channel_importance">Önem Derecesi</string>
+    <string name="channel_group">Kanal Grubu</string>
+    <string name="help_channel_group">
+        <![CDATA[
+        Boş bırakıldığında, bildirimler otomatik olarak üç kategoriye ayrılır:<br>
+        <br>
+        - Spam çağrı <br>
+        - Spam SMS <br>
+        - Geçerli SMS <br>
+        <br>
+        Bir grup belirtilirse, ayrı ayrı gruplandırılacaklardır.
+        ]]>
+    </string>
+    <string name="mute">Sessize Al</string>
+    <string name="sound">Ses</string>
+    <string name="help_sound">
+        <![CDATA[
+        Ses yalnızca yeni bir kanal oluşturulurken ayarlanabilir,
+         oluşturulduktan sonra yalnızca sistem ayarlarında değiştirilebilir. <br>
+        <br>
+        <b>Özel Ses</b><br>
+        Bazı telefonlar özel zil seslerinin uygulama aracılığıyla doğrudan içe aktarılmasına izin verir.
+        Diğerleri için sistem ayarları aracılığıyla içe aktarın ve ardından uygulamada seçin. <br>
+        ]]>
+    </string>
+    <string name="default_">Varsayılan</string>
+    <string name="select_notification_sound">Bildirim sesi seç</string>
+    <string name="unknown">Bilinmeyen</string>
+    <string name="icon_color">Simge Rengi</string>
+    <string name="confirm_to_delete">Silmeyi onayla?</string>
+    <string name="help_create_notification_channel">
+        <![CDATA[
+        Yeni bir bildirim kanalı oluşturun. <br>
+        <br>
+        <highlight><b>Uzun basın</b></highlight> bu açılır listedeki bir bildirim kanalını düzenlemek için.
+        ]]>
+    </string>
+    <string name="warning_delete_channel">
+        <![CDATA[
+        Bu kanal şu anda aşağıdaki kurallar tarafından kullanılmaktadır. <br>
+        <br>
+        %s<br>
+        <br>
+        Bu kanalı sildikten sonra bunları güncellediğinizden emin olun. <br>
+        ]]>
+    </string>
+    <string name="help_mute_channel">
+        <![CDATA[
+        Bildirim kanalı, yüksek önemde yapılandırılmış olsa bile zorla sessize alınacaktır.
+        ]]>
+    </string>
+    <string name="led">LED</string>
+    <string name="led_color">LED Rengi</string>
+    <string name="help_led_color">
+        <![CDATA[
+        Işık rengi yalnızca yeni bir kanal oluşturulurken ayarlanabilir,
+         oluşturulduktan sonra yalnızca sistem ayarlarında değiştirilebilir. <br>
+        ]]>
+    </string>
+    <string name="icon">Simge</string>
+    <string name="automatic">Otomatik</string>
+    <string name="medium">Orta</string>
+    <string name="high_muted">Yüksek (Sessiz)</string>
+    <string name="help_channel_importance">
+        <![CDATA[
+        Önem derecesi yalnızca yeni bir kanal oluşturulurken ayarlanabilir,
+         oluşturulduktan sonra yalnızca sistem ayarlarında değiştirilebilir. <br>
+        ]]>
+    </string>
+    <string name="tap_text_to_edit_color">ARGB metnine dokunarak manuel olarak düzenleyin.</string>
+</resources>

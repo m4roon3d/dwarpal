@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Désolé, l\'application a planté. <br>
+        <br>
+        Veuillez copier le contenu ci-dessous et signaler ce problème sur GitHub,
+        supprimez toute information sensible avant de le signaler.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Dim</item>
+        <item>Lun</item>
+        <item>Mar</item>
+        <item>Mer</item>
+        <item>Jeu</item>
+        <item>Ven</item>
+        <item>Sam</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        Confirmer la suppression de <error>tous</error> les enregistrements ?
+        ]]>
+    </string>
+    <string name="expiry">Expiration</string>
+    <string name="days">Jours</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Lorsque cette option est activée, le contenu des SMS sera également enregistré dans la base de données et affiché dans cette liste, il ne sera pas enregistré dans la base de données lorsqu\'elle est désactivée.
+        ]]>
+    </string>
+
+
+
+    <string name="language">Langue</string>
+    <string name="help_language">
+        <![CDATA[
+            Les traductions sont générées par l\'IA, les corrections sont les bienvenues.
+        ]]>
+    </string>
+    <string name="repeated_call">Appel répété</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Autoriser les appels répétés. <br>
+        <br>
+        Par défaut, le deuxième appel dans un délai de <highlight><b>5 minutes</b></highlight> sera autorisé. <br>
+        <br>
+        <b>Options :</b><br>
+        <br>
+        - <title><b>Intervalle Max</b></title> <br>
+        Seuls les appels dans ce délai sont considérés comme des répétitions. <br>
+        <br>
+        - <title><b>Intervalle Min</b></title> <br>
+        Si un numéro appelle à nouveau avant ce délai, il sera ignoré. Les bots d\'appels spam rappellent généralement instantanément ; dans ce cas, augmentez cette valeur. Le réglage du mode de blocage sur \"Silence\" peut également aider, consultez son info-bulle pour plus de détails. <br>
+        <br>
+        - <title><b>Nombre de répétitions</b></title> <br>
+        Le nombre minimal de répétitions. <br>
+        Par exemple : <br>
+        <sample>
+        Lorsqu\'il est réglé sur 2, un appel doit se répéter deux fois. Au total, il faut trois appels : <br>
+         &ensp; - ignorer <br>
+         &ensp; - ignorer <br>
+         &ensp; - autoriser <br>
+        </sample>
+        <br>
+        - <title><b>Inclure les SMS</b></title> <br>
+        Lorsqu\'il est activé, la réception de SMS de ce numéro compte également. <br>
+        <br>
+        <priority><b>Priorité : 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Intervalle max (min)</string>
+    <string name="min_interval_sec">Intervalle min (sec)</string>
+    <string name="repeat_times">Nombre de répétitions</string>
+    <string name="call_repeated_too_soon">Seulement %s millisecondes depuis le dernier appel de ce numéro, le minimum requis est de %s millisecondes, ignorer.</string>
+    <string name="about">À propos</string>
+    <string name="version">Version</string>
+    <string name="source_code">Code source</string>
+    <string name="dismiss">Rejeter</string>
+    <string name="warning_running_in_work_profile">
+        Cette application peut ne pas fonctionner correctement dans le profil professionnel, veuillez l\'installer dans le profil principal à la place.
+    </string>
+    <string-array name="import_csv_type">
+        <item>Importer .csv comme une seule règle</item>
+        <item>Importer .csv comme plusieurs règles</item>
+    </string-array>
+    <string name="open_settings">Ouvrir les paramètres</string>
+    <string name="remove_from_db">Retirer de la base</string>
+    <string name="copy_number">Copier le numéro</string>
+    <string name="add_to_regex_rule">Ajouter à règle regex</string>
+    <string name="edit_regex_rule">Modifier règle regex</string>
+    <string name="add_to_db">Ajouter à la base</string>
+</resources>

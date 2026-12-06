@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        務必在系統設定中<error><b>關閉簡訊應用程式的通知</b></error>，
+ 以避免重複通知。<br>
+<br>
+如果簡訊應用程式強制要求通知權限，您可以保持授予該權限，
+ 但改為關閉所有<b>通知管道</b>。
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        對於簡訊，此應用程式會接管簡訊通知，它只會過濾這些訊息，垃圾訊息
+ 仍會出現在簡訊應用程式中。<br>
+<br>
+%s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>來電者名稱</b></title>:<br>
+        &ensp; 正規表示式將針對來電者顯示名稱(CNAP)進行比對。 <br>
+        <br>
+        在通話記錄中，如果存在，來電者名稱將會出現在電話號碼之後的括號中，例如: <br>
+        &ensp; <sample>12345 (顯示名稱)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">來電者名稱</string>
+    <string name="caller_name_rule">來電者名稱規則</string>
+    <string name="filter">篩選</string>
+    <string name="geolocation">發話位置</string>
+    <string name="geolocation_rule">發話位置規則</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>發話位置</b></title>:<br>
+        &ensp; 此正則表達式將對電話號碼的發話位置進行匹配。 <br>
+        <br>
+        &ensp; 這依賴於 Google 的函式庫 <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         一個離線資料庫，可提供電話號碼的地理資訊。 <br>
+        <br>
+        例如：<br>
+        &ensp; 使用正則 <no_translate><error>san fr.*</error></no_translate> 封鎖來自 <no_translate><sample>San Francisco, CA</sample></no_translate> 的號碼。 <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">顯示/隱藏</string>
+    <string name="allowed_records">允許的記錄</string>
+    <string name="blocked_records">已封鎖的記錄</string>
+    <string name="non_local_number">非地區號碼</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        封鎖非本地來電。本地來電不會在此處明確允許，而是由其他規則處理或預設允許。 <br>
+        <br>
+        將 <sample>Milan</sample> 替換為您實際需要設定的發話地點區域。 <br>
+        <br>
+        語法 <error>(?!Milan$).*</error> 表示： <br>
+        &ensp; 匹配任何不是 <error>Milan</error> 的文字。
+        ]]>
+    </string>
+</resources>

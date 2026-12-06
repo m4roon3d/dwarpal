@@ -1,0 +1,43 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        When enabled, all calls (messages) will be allowed during this time period. Usually there are no spam calls at night. <br>
+        <br>
+        If the start time is greater than the end time, for example, 20:00 -> 07:00, it means the period from 20:00 in the evening to 07:00 the next morning. <br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            These flags change the matching behavior of the regex. <br>
+            <br>
+
+            <title><b>Raw Number</b></title>: <br>
+            &ensp; When enabled, the number will not be optimized, <highlight><b>+</b></highlight>
+            and <highlight><b>leading 0s</b></highlight> will remain, useful for differentiating domestic numbers.<br>
+            <br>
+
+            <title><b>Ignore Country Code</b></title>: <br>
+            &ensp; When enabled, the leading <error>+</error> and the <error>country code</error>
+             will be removed from an international number.<br>
+            <br>
+            For example, both <error>+33</error><highlight>12345</highlight> and
+            <error>+44</error><highlight>12345</highlight> will become <highlight>12345</highlight>,
+            this allows you to use simpler regex `123.*` instead of `(33|44)*123.*` to match international numbers.<br>
+            <br>
+
+            <title><b>Case Sensitive</b></title>:<br>
+            &ensp; By default, the regex matching is case-insensitive, <highlight><b>a</b></highlight>
+              would match both <highlight><b>a</b></highlight> and <highlight><b>A</b></highlight>. <br>
+            &ensp; Enable this to make it case-sensitive. <br>
+        ]]>
+    </string>
+    <string-array name="regex_flags_list">
+        <item>Raw Number</item>
+        <item>Ignore Country Code</item>
+        <item>Case Sensitive</item>
+    </string-array>
+    <string name="disable_number_optimization">This optimization can be disabled using the regex flag \"Raw Number\", tap the flag icon on the right to enable it.</string>
+</resources>

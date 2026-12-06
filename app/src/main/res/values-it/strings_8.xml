@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">Database</string>
+    <string name="total">Totale</string>
+    <string name="replace_from">Da</string>
+    <string name="replace_to">A</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        I numeri in questo database verranno bloccati.<br>
+        <br>
+        Puoi integrare qualsiasi database pubblico, o anche più database, puoi anche importare numeri da file locali.<br>
+        <br>
+        Controlla la sezione \"Automazione\" di seguito per sapere come pianificare un\'attività di importazione automatica.<br>
+        <br>
+        Si applica sia alle chiamate che ai messaggi SMS.<br>
+        <br>
+        <priority><b>Priorità predefinita: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        I numeri di spam nel database scadranno dopo N giorni, i record scaduti verranno eliminati automaticamente.<br>
+        <br>
+        Quando disabilitato, i numeri non verranno mai eliminati automaticamente.
+        ]]>
+    </string>
+    <string name="customize">Personalizza</string>
+    <string name="workflow">Workflow</string>
+    <string name="workflows">Workflow</string>
+    <string name="automation">Automazione</string>
+    <string name="help_workflows">
+        <![CDATA[
+        I flussi di lavoro possono essere utilizzati per eseguire attività automaticamente, possono essere attivati da una pianificazione o da eventi. <br>
+        <br>
+        Ci sono preimpostazioni per una configurazione rapida, puoi anche crearli da zero, o importarli da un JSON condiviso da altri utenti.<br>
+        <br>
+        Suggerimento:<br>
+        <b>Premi a lungo</b> un workflow per visualizzare il menu contestuale. I workflow basati sul tempo mostreranno anche il registro dell\'ultima esecuzione e il prossimo orario di esecuzione.
+        ]]>
+    </string>
+    <string name="manual">Manuale</string>
+
+    <string name="bot_preset_auto_backup">Backup Automatico</string>
+
+    <string name="action_prune_history_record">Pulisci Cronologia</string>
+    <string name="action_http_request">Richiesta HTTP</string>
+    <string name="action_prune_database">Pulisci Database</string>
+    <string name="action_backup_export">Esporta Backup</string>
+    <string name="action_backup_import">Importa Backup</string>
+    <string name="action_read_file">Leggi File</string>
+    <string name="action_write_file">Scrivi File</string>
+    <string name="action_import_to_spam_db">Importa nel Database Spam</string>
+    <string name="action_modify_rules_placeholder">
+        Una stringa json, per esempio:\n
+        {\n
+        \"flags\": 0, // Disabilita la regola\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+
+    <string name="help_action_prune_database">Elimina i numeri scaduti dal database spam.</string>
+    <string name="help_action_prune_history_records">Elimina i record della cronologia scaduti.</string>
+</resources>

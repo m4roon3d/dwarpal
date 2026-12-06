@@ -1,0 +1,93 @@
+<resources>
+    <string name="perm_write_settings">Modifier les paramètres</string>
+    <string name="ringtone">Sonnerie</string>
+    <string name="call_to_test_ringtone">Effectuez un véritable appel pour tester la sonnerie.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Configurez différentes sonneries pour les appels autorisés par différentes fonctionnalités.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Ciblez une ou plusieurs règles d\'expression régulière par description. <br>
+        <br>
+        Par exemple, pour appliquer ceci uniquement à la règle d\'expression régulière <sample><b>Travail</b></sample>,
+        entrez <sample><b>Travail</b></sample> ici. <br>
+        <br>
+        Appuyez sur l\'<title>icône de tête</title> pour sélectionner des règles au lieu de saisir manuellement leurs descriptions.
+    ]]>
+    </string>
+
+    <string name="custom">Personnalisé</string>
+    <string name="quick_tile">Tuile rapide</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Lier un flux de travail à une Tuile de réglages rapides. Lors d\'un appel entrant, le flux de travail sera exécuté
+         si la tuile est active. <br>
+        <br>
+        Ceci peut être utilisé pour modifier les paramètres à la volée, les changements se produiront temporairement en mémoire et ne
+        persisteront pas dans la configuration. <br>
+        <br>
+        <b>Par exemple :</b> <br>
+        Utilisez une tuile pour activer/désactiver une règle d\'expression régulière, configuré comme : <br>
+        - Tuile rapide <br>
+        - Rechercher des règles <br>
+        - Modifier les règles <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">La tuile rapide personnalisée est active.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Personnalisez la sonnerie pour une règle d\'expression régulière ; la sonnerie spécifiée sera jouée lorsque l\'appel est
+        autorisé par cette règle. <br>
+        <br>
+        <b>Cas d\'utilisation :<b> <br>
+        <sample>
+        &ensp; Définissez des sonneries différentes pour des contacts particuliers, des plages de numéros ou des appels répétés.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">Configuration à distance</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Configurez l\'application à distance pour les seniors. <br>
+        <br>
+        <b>Comment ça marche :</b> <br>
+        Ce flux de travail télécharge et applique automatiquement un fichier de sauvegarde depuis une URL spécifiée chaque jour. <br>
+        Lorsque vous souhaitez mettre à jour quelque chose à distance, téléchargez simplement un nouveau fichier de sauvegarde, il sera appliqué automatiquement. <br>
+        <br>
+        <b>Conseil :</b> <br>
+        Vous pouvez héberger le fichier de sauvegarde sur GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">Remplacer ceci</string>
+    <string name="tag_name">Nom de la balise</string>
+    <string name="parse_type">Type d\'analyse</string>
+    <string name="failed_to_parse_tag">Échec de l\'analyse de la balise.</string>
+    <string name="tag_generated">Balise personnalisée générée : %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        Le nom de la balise ne doit pas commencer par {, il n\'est pas nécessaire d\'ajouter l\'accolade.
+    ]]>
+    </string>
+    <string name="retry">Réessayer</string>
+    <string name="retry_attempt">Nouvel essai (Tentative %s/%s)…</string>
+    <string name="retry_times">Nombre de tentatives</string>
+    <string name="retry_delay_millis">Délai de nouvelle tentative (ms)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Téléchargez les numéros de spam à partir d\'un <a href="%s">instantané</a> du %s et importez-les dans la base de données locale. <br>
+        <br>
+        Le flux de travail s\'exécute quotidiennement, il télécharge l\'ensemble complet de données de 90 jours lors de la première exécution, puis effectue uniquement des mises à jour incrémentielles lors des exécutions suivantes. <br>
+        <br>
+        <warn><b>Note :</b></warn> <br>
+        <sample>&ensp; L\'ensemble de données est généralement mis à jour chaque jour de la semaine aux alentours de midi, heure de l\'Est. </sample><br>
+        <br>
+        Il est donc programmé à 18 h, car l\'ensemble de données devrait être disponible d\'ici là. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Colonne requise %s manquante. Vous pouvez utiliser l\'en-tête %s pour la colonne des numéros de téléphone, ou mapper un en-tête existant à %s dans \"Analyser le CSV\".
+    </string>
+</resources>

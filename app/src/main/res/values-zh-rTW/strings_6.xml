@@ -1,0 +1,95 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        抱歉，應用程式已崩潰。 <br>
+        <br>
+        請複製以下內容並在 GitHub 上回報此問題，
+        回報前請移除任何敏感資訊。
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>週日</item>
+        <item>週一</item>
+        <item>週二</item>
+        <item>週三</item>
+        <item>週四</item>
+        <item>週五</item>
+        <item>週六</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        確定要刪除<error>所有</error>記錄嗎？
+        ]]>
+    </string>
+    <string name="expiry">有效期限</string>
+    <string name="days">天</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        啟用時，簡訊內容也會記錄在資料庫中並顯示在此清單中，停用時則不會記錄在資料庫中。
+        ]]>
+    </string>
+    <string name="copy_number">複製號碼</string>
+    <string name="add_to_regex_rule">加入正規規則</string>
+    <string name="edit_regex_rule">編輯正規規則</string>
+    <string name="add_to_db">加入資料庫</string>
+    <string name="remove_from_db">從資料庫移除</string>
+
+    <string name="language">語言</string>
+    <string name="help_language">
+        <![CDATA[
+            使用 AI 生成的翻譯，歡迎指正。
+        ]]>
+    </string>
+    <string name="repeated_call">重複來電</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        允許重複來電。 <br>
+        <br>
+        預設情況下，5 分鐘內的第二次來電將被允許。 <br>
+        <br>
+        <b>選項：</b><br>
+        <br>
+        - <title><b>最大間隔</b></title> <br>
+        只有在此時間範圍內的來電被視為重複來電。 <br>
+        <br>
+        - <title><b>最小間隔</b></title> <br>
+        如果號碼在此時間之前再次來電，將被忽略。垃圾電話機器人通常會立即重新撥號，在這種情況下，請增加此值。將攔截模式設置為「靜音」也可以提供幫助，詳情請查看其工具提示。 <br>
+        <br>
+        - <title><b>重複次數</b></title> <br>
+        最小重複次數。 <br>
+        例如： <br>
+        <sample>
+        設置為 2 時，來電必須重複兩次。總共需要三次來電： <br>
+         &ensp; - 忽略 <br>
+         &ensp; - 忽略 <br>
+         &ensp; - 允許 <br>
+        </sample>
+        <br>
+        - <title><b>包含簡訊</b></title> <br>
+        啟用後，接收來自該號碼的簡訊也將計入。 <br>
+        <br>
+        <priority><b>優先順序：10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">最大間隔 (分)</string>
+    <string name="min_interval_sec">最小間隔 (秒)</string>
+    <string name="repeat_times">重複次數</string>
+    <string name="call_repeated_too_soon">距離該號碼上次通話僅過去 %s 毫秒，所需最小值是 %s 毫秒，忽略。</string>
+    <string name="about">關於</string>
+    <string name="version">版本</string>
+    <string name="source_code">原始碼</string>
+    <string name="dismiss">關閉</string>
+    <string name="warning_running_in_work_profile">
+        此應用程式在工作設定檔中可能無法正常運作，請改為安裝在主要設定檔中。
+    </string>
+    <string-array name="import_csv_type">
+        <item>將 CSV 匯入為單一規則</item>
+        <item>將 CSV 匯入為多個規則</item>
+    </string-array>
+    <string name="open_settings">開啟設定</string>
+</resources>

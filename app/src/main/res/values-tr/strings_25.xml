@@ -1,0 +1,114 @@
+<resources>
+    <string name="report_bug">Raporla</string>
+    <string name="generate_tag">Etiket Oluştur</string>
+    <string name="bot_preset_phoneblock"><no_translate>🇩🇪 🌐 PhoneBlock</no_translate></string>
+    <string name="help_bot_preset_phoneblock">
+    <![CDATA[
+        %s adresinden spam numaralarını indir ve yerel veritabanına aktar. <br>
+        <br>
+        İş akışı günlük çalışır, ilk çalıştırmada tüm listeyi indirir, sonraki çalıştırmalarda yalnızca artımlı güncellemeler yapar.
+    ]]>
+    </string>
+    <string name="workflow_not_saved">İş akışı kaydedilmedi, önce kaydedin.</string>
+    <string name="default_value">Varsayılan Değer</string>
+    <string name="save_tag">Etiketi Kaydet</string>
+    <string name="help_save_tag">
+    <![CDATA[
+        Bir etiket değerini gelecekteki iş akışı çalıştırmalarında yeniden kullanmak için kaydedin. <br>
+        <br>
+        İş akışıyla ilişkilidir ve iş akışı silindiğinde otomatik olarak silinecektir. <br>
+        <br>
+        <b>Kullanım durumu</b>: <br>
+        <sample>
+          &ensp; Artımlı güncellemeler içeren senaryolarda, işaretçi benzeri bir değişkenin kaydedilmesi ve ardışık çalıştırmalarda yeniden kullanılması gerekir.
+        </sample>
+    ]]>
+    </string>
+    <string name="load_tag">Etiketi Yükle</string>
+    <string name="help_load_tag">
+    <![CDATA[
+        Daha önce kaydedilmiş bir etiketi yükleyin.
+    ]]>
+    </string>
+    <string name="tag_is_set_to">Etiket %s, %s olarak ayarlandı</string>
+    <string name="tag_is_saved_as">Etiket %s, %s olarak kaydedildi</string>
+    <string name="set_tag">Etiketi Ayarla</string>
+    <string name="help_set_tag">
+    <![CDATA[
+        Bir etiket değerini manuel olarak ayarlayın.
+    ]]>
+    </string>
+    <string name="tag_value">Etiket Değeri</string>
+    <string name="help_generate_tag">
+    <![CDATA[
+        Önceki adımdan içeriği çıkarın ve sonraki adımlarda yeniden kullanmak için özel bir etikete kaydedin. <br>
+        <br>
+        <b>Seçenekler</b> <br>
+        <br>
+        <title><b>Parse Type</b></title> <br>
+        Etiket değerini ayrıştırın, regex ve xpath destekler. <br>
+        <br>
+        <title><b>Tag Name</b></title> <br>
+        Oluşturulacak etiket adı. <br>
+        Örneğin, etiket adı <highlight>my_token</highlight>,
+         sonraki HTTP sorgularında <highlight>{my_token}</highlight> kullanabilirsiniz. <br>
+    ]]>
+    </string>
+    <string name="max"><short>Maks</short></string>
+    <string name="exporting_database">
+    <![CDATA[
+        Veritabanından %s numara dışa aktarılıyor, bu yaklaşık %s saniye sürebilir.
+    ]]>
+    </string>
+    <string name="time_color">Zaman Rengi</string>
+    <string name="help_time_color">
+    <![CDATA[
+        Kaydın ne kadar yeni olduğuna göre zaman damgasını farklı renklerde vurgulayın. <br>
+        <br>
+        <b>Kullanım durumu</b>: <br>
+        &ensp; <sample>Tüm kayıtları mavi zaman damgası ile kontrol ederek gece bugün yapılan aramaları gözden geçirin. </sample>
+    ]]>
+    </string>
+    <string name="help_time_color_values">
+    <![CDATA[
+        Ya <title><no_translate>today</no_translate></title> olmalı ya da
+        bir sayı <b><no_translate>min</no_translate></b> ile
+        (ör. <title><no_translate>5min</no_translate></title>,
+        <title><no_translate>120min</no_translate></title>)
+    ]]>
+    </string>
+    <string name="invalid_value_see_tooltip">Geçersiz değer, yardım için araç ipucuna bakın</string>
+    <string name="faq"><short>SSS</short></string>
+    <string name="faq_priority">
+    <![CDATA[
+        Her filtre, terimin de belirttiği gibi, öncelik değerine sahiptir ve bu, aramanın kontrol edildiği sırayı belirler. <br>
+        <br>
+        Varsayılan olarak, <br>
+        <br>
+        - <highlight>Whitelist rules</highlight> önceliği <priority>10</priority> <br>
+        &ensp; <sample>Örn. Kişiler, TekrarlananArama, SonUygulamalar, vb </sample><br>
+        <br>
+        - <error>Blacklist rules</error> önceliği <priority>0</priority> <br>
+        &ensp; <sample>Örn. STIR, Veritabanı, vb </sample> <br>
+        <br>
+        Her ikisi de etkin olduğunda, whitelist kuralları blacklist kurallarını 10 > 0 olduğu için geçersiz kılar. <br>
+        <br>
+        Regex kuralları için öncelik, <priority>-2147483648</priority> ile <priority>2147483647</priority> arasında herhangi bir numaraya ayarlanabilir. <br>
+        Farklı kurallar aynı türde oldukları sürece aynı önceliğe sahip olabilir, ancak <warn><b>whitelist ve blacklist kurallarına aynı önceliği asla atamayın</b></warn>, bu rastgele davranışa neden olabilir. <br>
+        <br>
+        <title>Meeting Mode</title> özelliği, varsayılan olarak önceliği <priority>20</priority>’dir, çünkü toplantı sırasında tüm aramaları engellemesi gerekir. <br>
+        Ve <priority>-1</priority> <title>Instant Query</title> için, böylece arama tüm yerel filtrelerden geçtiğinde kontrol edilir. <br>
+        <br>
+        <b>Önceliği özelleştirmenin kullanım durumları</b>: <br>
+        <br>
+        - <sample>Tekrarlansa da belirli bir numarayı her zaman engelle</sample> <br>
+         &ensp; <title>Repeated Call</title> kuralını geçersiz kılmak için önceliği > 10 bir kural ayarlayın. <br>
+        <br>
+        - <sample>Bir numarayı her zaman izin ver</sample> <br>
+         &ensp; <title>Meeting Mode</title>’u geçersiz kılmak için önceliği > 20 yapın. <br>
+        <br>
+        - <sample>Bir regex kuralını test et</sample> <br>
+         &ensp; Diğer tüm filtreleri geçersiz kılmak için önceliği 999 yapın, böylece tek tek geçici olarak devre dışı bırakmanız gerekmez.
+    ]]>
+    </string>
+</resources>

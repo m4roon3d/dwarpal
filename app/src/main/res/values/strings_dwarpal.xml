@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dwarpal: India-specific presets (fork additions) -->
+<resources>
+    <string name="in_telemarketing">India: Telemarketing (140)</string>
+    <string name="in_bank_service">India: Bank service calls (1600)</string>
+    <string name="help_in_telemarketing"><![CDATA[
+        Adds two rules for Indian numbering:<br>
+        - <b>Allow</b> 1600-series numbers, which TRAI assigns to banks, insurers and other financial institutions for service calls.<br>
+        - <b>Block</b> 140-series numbers, which are used for promotional telemarketing calls.<br>
+        Works with or without the +91 prefix.
+    ]]></string>
+    <string name="in_promo_sms">India: Promotional SMS (-P)</string>
+    <string name="help_in_promo_sms"><![CDATA[
+        Blocks SMS from business senders whose header ends in <b>-P</b> (promotional), e.g. <tt>JD-SHOPNM-P</tt>.<br>
+        Service (-S), transactional (-T) and government (-G) senders are not affected.
+    ]]></string>
+    <string name="in_scam_sms">India: Scam SMS</string>
+    <string name="help_in_scam_sms"><![CDATA[
+        Flags messages that look like common Indian SMS scams:<br>
+        - a link <b>plus</b> a scam trigger such as KYC, PAN/Aadhaar update, account blocked, electricity disconnection, refund, parcel/customs, reward points, prize/lottery, traffic challan or income tax;<br>
+        - any message pointing to an <b>.apk</b> file;<br>
+        - any mention of "digital arrest".<br>
+        Blocked messages remain visible in the history tab, so nothing is lost if a genuine message is caught. Edit the regex to tune it.
+    ]]></string>
+    <string name="in_scam_sms_regex" translatable="false">(?=.*(?:https?://|www\\.|bit\\.ly|tinyurl|wa\\.me|\\b[a-z0-9-]+\\.(?:in|com|xyz|top|cc|link|info|site|online)/))(?=.*\\b(?:kyc|pan\\s*(?:card)?\\s*(?:update|link|expir)|aadhaa?r\\s*(?:update|link|expir)|account\\s+(?:will\\s+be\\s+)?(?:blocked|suspended|closed|deactivated|frozen)|electricity|power\\s+(?:will\\s+be\\s+)?(?:cut|disconnected)|refund|parcel|customs|courier|reward\\s*points?|redeem|lottery|prize|you\\s+(?:have\\s+)?won|traffic\\s+challan|e-?challan|income\\s+tax|it\\s+refund|update\\s+now|verify\\s+now)\\b).*|.*\\.apk\\b.*|.*digital\\s+arrest.*</string>
+</resources>

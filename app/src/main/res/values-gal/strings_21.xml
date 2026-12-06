@@ -1,0 +1,93 @@
+<resources>
+    <string name="perm_write_settings">Escribir configuración</string>
+    <string name="ringtone">Ton de chamada</string>
+    <string name="call_to_test_ringtone">Realiza unha chamada real para probar o ton de chamada.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Configure diferentes tons de chamada para as chamadas permitidas por diferentes funcións.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Apunta a unha ou máis regras regex por descrición. <br>
+        <br>
+        Por exemplo, para aplicar isto só á regra regex <sample><b>Traballo</b></sample>,
+        introduce <sample><b>Traballo</b></sample> aquí. <br>
+        <br>
+        Toca a <title>icona inicial</title> para seleccionar regras en vez de escribir as súas descricións manualmente.
+    ]]>
+    </string>
+
+    <string name="custom">Personalizado</string>
+    <string name="quick_tile">Mosaico rápido</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Vincula un fluxo de traballo a un Mosaico de Axustes Rápidos. Nunha chamada entrante, o fluxo de traballo executarase
+         se o mosaico está activo. <br>
+        <br>
+        Isto pode usarse para modificar axustes sobre a marcha, os cambios ocorrerán temporalmente na memoria e non
+        persistirán na configuración. <br>
+        <br>
+        <b>Por exemplo:</b> <br>
+        Usa un mosaico para activar/desactivar unha regra de expresión regular, configúrao así: <br>
+        - Mosaico Rápido <br>
+        - Buscar Regras <br>
+        - Modificar Regras <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">O mosaico rápido personalizado está activo.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Personaliza o ton de chamada para unha regra de expresión regular; o ton de chamada especificado reproducirase cando a chamada sexa
+        permitida por esta regra. <br>
+        <br>
+        <b>Caso de uso:<b> <br>
+        <sample>
+        &ensp; Establece tons de chamada diferentes para contactos específicos, rangos de números ou chamadas repetidas.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">Configuración Remota</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Configura a aplicación de forma remota para persoas maiores. <br>
+        <br>
+        <b>Como funciona:</b> <br>
+        Este fluxo de traballo descarga e aplica automaticamente un ficheiro de copia de seguridade dunha URL especificada todos os días. <br>
+        Cando queiras actualizar algo de forma remota, simplemente carga un novo ficheiro de copia de seguridade, aplicarase automaticamente. <br>
+        <br>
+        <b>Consello:</b> <br>
+        Podes aloxar o ficheiro de copia de seguridade en GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">Substituír isto</string>
+    <string name="tag_name">Nome da etiqueta</string>
+    <string name="parse_type">Tipo de análise</string>
+    <string name="failed_to_parse_tag">Non se puido analizar a etiqueta.</string>
+    <string name="tag_generated">Etiqueta personalizada xerada: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        O nome da etiqueta non debería comezar con {, non é necesario engadir as chaves.
+    ]]>
+    </string>
+    <string name="retry">Reintentar</string>
+    <string name="retry_attempt">Reintentando (Intento %s/%s)…</string>
+    <string name="retry_times">Veces a Reintentar</string>
+    <string name="retry_delay_millis">Atraso de Reintento (Milisegundos)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Descarga números de spam dende un <a href="%s">instantánea</a> do %s e impórtaos na base de datos local. <br>
+        <br>
+        O fluxo de traballo execútase diariamente, descarga o conxunto de datos completo de 90 días na primeira execución e, a partir da segunda, só realiza actualizacións incrementais. <br>
+        <br>
+        <warn><b>Nota:</b></warn> <br>
+        <sample>&ensp; O conxunto de datos actualízase normalmente cada día laborable ao redor do mediodía hora do Leste. </sample><br>
+        <br>
+        Así que está programado ás 18:00, xa que se espera que o conxunto de datos estea dispoñible para esa hora. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Falta a columna requirida %s. Podes usar o cabeceiro %s para a columna do número, ou mapear un cabeceiro existente a %s en \"Analizar CSV\".
+    </string>
+</resources>

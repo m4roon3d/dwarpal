@@ -1,0 +1,116 @@
+<resources>
+    <string name="report_bug">Melden</string>
+    <string name="generate_tag">Tag erzeugen</string>
+    <string name="bot_preset_phoneblock"><no_translate>🇩🇪 🌐 PhoneBlock</no_translate></string>
+    <string name="help_bot_preset_phoneblock">
+    <![CDATA[
+        Lade Spam-Nummern von %s herunter und importiere sie in die lokale Datenbank. <br>
+        <br>
+        Der Workflow wird täglich ausgeführt, er lädt die gesamte Liste beim ersten Durchlauf herunter und führt anschließend nur inkrementelle Updates bei allen weiteren Durchläufen durch.
+    ]]>
+    </string>
+    <string name="workflow_not_saved">Workflow nicht gespeichert, speichere ihn zuerst.</string>
+    <string name="default_value">Standardwert</string>
+    <string name="save_tag">Tag speichern</string>
+    <string name="help_save_tag">
+    <![CDATA[
+        Speichere einen Tag-Wert, um ihn in zukünftigen Workflow-Durchläufen wiederzuverwenden. <br>
+        <br>
+        Er ist an den Workflow gebunden und wird automatisch gelöscht, wenn der Workflow gelöscht wird. <br>
+        <br>
+        <b>Anwendungsfall</b>: <br>
+        <sample>
+          &ensp; In Szenarien mit inkrementellen Updates muss eine zeigerähnliche Variable gespeichert und über aufeinanderfolgende Durchläufe hinweg wiederverwendet werden.
+        </sample>
+    ]]>
+    </string>
+    <string name="load_tag">Tag laden</string>
+    <string name="help_load_tag">
+    <![CDATA[
+        Lade einen Tag, der zuvor gespeichert wurde.
+    ]]>
+    </string>
+    <string name="tag_is_set_to">Tag %s ist auf %s gesetzt</string>
+    <string name="tag_is_saved_as">Tag %s ist als %s gespeichert</string>
+    <string name="set_tag">Tag festlegen</string>
+    <string name="help_set_tag">
+    <![CDATA[
+        Manuell einen Tag-Wert festlegen.
+    ]]>
+    </string>
+    <string name="tag_value">Tag-Wert</string>
+    <string name="help_generate_tag">
+    <![CDATA[
+        Extrahieren Sie Inhalte aus dem vorherigen Schritt und speichern Sie sie in einem benutzerdefinierten Tag zur Wiederverwendung in nachfolgenden Schritten. <br>
+        <br>
+        <b>Optionen</b> <br>
+        <br>
+        <title><b>Parsertyp</b></title> <br>
+        Analysieren Sie den Tag-Wert, es unterstützt Regex und XPath. <br>
+        <br>
+        <title><b>Tag-Name</b></title> <br>
+        Der zu generierende Tag-Name. <br>
+        Wenn der Tag-Name beispielsweise <highlight>my_token</highlight> ist,
+         dann können Sie <highlight>{my_token}</highlight> in nachfolgenden HTTP-Anfragen verwenden. <br>
+    ]]>
+    </string>
+    <string name="max"><short>Max</short></string>
+    <string name="exporting_database">
+    <![CDATA[
+        Exportiere %s Nummern aus der Datenbank, das kann etwa %s Sekunden dauern.
+    ]]>
+    </string>
+    <string name="time_color">Zeitfarbe</string>
+    <string name="help_time_color">
+    <![CDATA[
+        Markieren Sie den Zeitstempel in verschiedenen Farben, basierend darauf, wie aktuell der Eintrag ist. <br>
+        <br>
+        <b>Anwendungsfall</b>: <br>
+        &ensp; <sample>Überprüfen Sie die heutigen Anrufe nachts, indem Sie alle Einträge mit einem blauen Zeitstempel prüfen. </sample>
+    ]]>
+    </string>
+    <string name="help_time_color_values">
+    <![CDATA[
+        Muss entweder <title><no_translate>today</no_translate></title> oder
+        eine Zahl gefolgt von <b><no_translate>min</no_translate></b>
+        (z. B. <title><no_translate>5min</no_translate></title>,
+        <title><no_translate>120min</no_translate></title>)
+    ]]>
+    </string>
+    <string name="invalid_value_see_tooltip">Ungültiger Wert, siehe den Tooltip für Hilfe</string>
+    <string name="faq"><short>FAQ</short></string>
+    <string name="faq_priority">
+    <![CDATA[
+        Jeder Filter hat einen Prioritätswert, wie der Begriff impliziert, bestimmt er die Reihenfolge, in der der Anruf geprüft wird. <br>
+        <br>
+        Standardmäßig, <br>
+        <br>
+        - <highlight>Whitelist-Regeln</highlight> haben Priorität <priority>10</priority> <br>
+        &ensp; <sample>z. B. Kontakte, RepeatedCall, RecentApps, usw. </sample><br>
+        <br>
+        - <error>Blacklist-Regeln</error> haben Priorität <priority>0</priority> <br>
+        &ensp; <sample>z. B. STIR, Datenbank, usw. </sample> <br>
+        <br>
+        Wenn beide aktiviert sind, überschreiben Whitelist-Regeln die Blacklist-Regeln, da 10 > 0. <br>
+        <br>
+        Für Regex-Regeln kann die Priorität auf jede Zahl zwischen <priority>-2147483648</priority>
+          und <priority>2147483647</priority> gesetzt werden. <br>
+        Verschiedene Regeln können dieselbe Priorität haben, solange sie vom gleichen Typ sind, jedoch <warn><b>niemals dieselbe Priorität sowohl für Whitelist- als auch für Blacklist-Regeln vergeben</b></warn>, da dies zu zufälligem Verhalten führen kann. <br>
+        <br>
+        Die Funktion <title>Meeting Mode</title> hat standardmäßig Priorität <priority>20</priority>, weil sie alle Anrufe während einer Besprechung blockieren soll. <br>
+        Und <priority>-1</priority> für <title>Instant Query</title>,
+          sodass sie erst geprüft wird, nachdem der Anruf alle lokalen Filter durchlaufen hat. <br>
+        <br>
+        <b>Anwendungsfälle</b> für die Anpassung der Priorität: <br>
+        <br>
+        - <sample>Immer eine bestimmte Nummer blockieren, egal ob sie wiederholt wird</sample> <br>
+         &ensp; Setze eine Regel mit Priorität > 10, um <title>Repeated Call</title> zu überschreiben. <br>
+        <br>
+        - <sample>Immer eine Nummer zulassen</sample> <br>
+         &ensp; Setze sie auf > 20, um <title>Meeting Mode</title> zu überschreiben. <br>
+        <br>
+        - <sample>Eine Regex-Regel testen</sample> <br>
+         &ensp; Setze sie auf 999, um alle anderen Filter zu überschreiben, damit du sie nicht einzeln temporär deaktivieren musst.
+    ]]>
+    </string>
+</resources>

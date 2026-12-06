@@ -1,0 +1,140 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        Netejant la base de dades de l\'historial, suprimint els registres anteriors a la marca de temps: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        Netejant la base de dades de correu brossa, suprimint %s registres anteriors a la marca de temps: %s\".
+    </string>
+    <string name="resolved_url">URL resolta: %s</string>
+    <string name="time_cost">Temps emprat: %s mil·lisegons.</string>
+    <string name="parsed_n_rules">Analitzades %s regles.</string>
+    <string name="adding_numbers_to_spam_db">S\'estan afegint números a la base de dades…</string>
+    <string name="added_n_numbers_to_spam_db">S\'han afegit %s números a la base de dades.</string>
+    <string name="nothing_to_import">La llista de números està buida, no hi ha res per importar.</string>
+    <string name="importing_n_numbers">S\'estan important %s números.</string>
+    <string name="imported_n_rules">S\'han importat %s regles.</string>
+    <string name="create_rule_with_numbers">Creant regla amb %s números.</string>
+    <string name="replace_rule_with_desc">Substituint la regla per la descripció: %s.</string>
+    <string name="rule_with_desc_not_found">No s\'ha trobat cap regla amb la descripció %s.</string>
+    <string name="merging_rule_with_desc">Combinant la regla amb la descripció: %s.</string>
+    <string name="regex_count_after_merge">Nombre de regex abans: %s, després: %s.</string>
+    <string name="replace_number_from_to">Substituint el número de %s a %s.</string>
+    <string name="find_rule_with_desc">S\'han trobat %s regles amb la descripció %s.</string>
+    <string name="modify_n_rules">Modificant %s regles.</string>
+    <string name="number_not_match_filter">El número %s no coincideix amb el filtre %s, s\'omet.</string>
+    <string name="content_not_match_filter">El contingut no coincideix amb el filtre, s\'omet.</string>
+    <string name="fail_detect_cc">No s\'ha pogut detectar el codi de país.</string>
+    <string name="identified_as_spam">Identificat com a número de telèfon spam, categoria: %s, comentari: %s.</string>
+    <string name="identified_as_valid">Identificat com a número de telèfon vàlid, categoria: %s, comentari: %s.</string>
+    <string name="unidentified_number">Número no identificat.</string>
+    <string name="auto_detect_cc_permission">Es requereix el permís READ_PHONE_STATE per detectar el codi de país.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; El codi de país.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; La part domèstica.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; El número complet, incloent tant el codi de país com la part domèstica, sense \'+\' o \'0\'s inicials.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; El número original que pot contenir \'+\' o \'0\'s inicials.<br>
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; El contingut del SMS.<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; Els números d\'un sol dígit s\'ompliran amb un zero al principi, p. ex.: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; es converteix en <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; Aquests valors no s\'ompliran, p. ex.: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; es converteix en <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; Aquests es poden utilitzar per simular un programa de rotació, per exemple: <br>
+        &emsp; <sample>Realitza còpies de seguretat diàries i conserva només les set còpies de seguretat més recents.</sample> <br>
+        <br>
+        <warn><b>Nota:</b></warn><br>
+         Aquestes etiquetes de temps admeten operacions aritmètiques simples, com ara
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         i
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="help_http_url">
+        <![CDATA[
+        Etiquetes admeses:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        Dissenyat principalment per al FRITZ!Box alemany, també funciona amb números de telèfon d\'altres països.<br>
+        <br>
+        <b>Aspectes destacats</b>: <br>
+        - <highlight>Consultes per hash</highlight> en comptes del número de telèfon real, proporcionant una millor privacitat. <br>
+        - Utilitza <highlight>detecció basada en rangs</highlight> quan no es troba el número exacte, ignorant els dos últims dígits. <br>
+        <br>
+        Lloc web: <a href="%s">%s</a><br>
+        <br>
+        API: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">
+        El límit de temps per al filtratge de trucades és de 5 segons, amb un buffer de %s ms
+        per a la imprecisió de les funcions de temps, el límit de temps total és en realitat de %s ms.
+        Els passos anteriors han costat %s ms, no queda temps suficient, s\'omet.
+    </string>
+    <string name="action_filter_query_result">Filtrar Correu Brossa</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        Genera una <u>llista de números</u> que conté el número de correu brossa identificat al pas anterior i està a punt per ser importat a la base de dades.
+        ]]>
+    </string>
+    <string name="canceling_thread">Cancel·lant fil d\'execució.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>Llisca cap a l\'esquerra</b></highlight> per suprimir-lo.<br>
+        <br>
+        La majoria d\'elements de la interfície d\'usuari semblants a targetes d\'aquesta aplicació estan associats a gestos de lliscament,
+        alguns dels quals també admeten <highlight><b>lliscament cap a la dreta</b></highlight>, per exemple, els registres de l\'historial.
+        ]]>
+    </string>
+    <string name="bug_number">Si aquest és un número vàlid, informa\'l a GitHub.</string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; Escapa el contingut entre els claudàtors, utilitzat per al contingut dins de les cometes. <br>
+        ]]>
+    </string>
+</resources>

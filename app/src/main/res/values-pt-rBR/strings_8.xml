@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">Banco de dados</string>
+    <string name="total">Total</string>
+    <string name="replace_from">De</string>
+    <string name="replace_to">Para</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Os números nesta base de dados serão bloqueados.<br>
+        <br>
+        Você pode integrar qualquer banco de dados público, ou até múltiplos bancos de dados, você também pode importar números de arquivos locais.<br>
+        <br>
+        Verifique a seção \"Automação\" abaixo para saber como agendar uma tarefa de importação automática.<br>
+        <br>
+        Aplica-se a chamadas e mensagens SMS.<br>
+        <br>
+        <priority><b>Prioridade Padrão: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Números de spam no banco de dados irão expirar após N dias, registros expirados serão deletados automaticamente.<br>
+        <br>
+        Quando desabilitado, números nunca serão deletados automaticamente.
+        ]]>
+    </string>
+    <string name="customize">Personalizar</string>
+    <string name="workflow">Fluxo de trabalho</string>
+    <string name="workflows">Fluxos de trabalho</string>
+    <string name="automation">Automação</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Fluxos de trabalho podem ser usados para executar tarefas automaticamente, eles podem ser acionados por agendamento ou eventos. <br>
+        <br>
+        Existem predefinições para uma configuração rápida, você também pode construí-lo do zero ou importar de um JSON compartilhado por outros usuários.<br>
+        <br>
+        Dica:<br>
+        <b>Pressione e segure</b> um fluxo de trabalho para ver o menu de contexto. Os fluxos de trabalho baseados em tempo também mostrarão o registro da última execução e o próximo horário de execução.
+        ]]>
+    </string>
+    <string name="manual">Manual</string>
+
+    <string name="bot_preset_auto_backup">Backup Automático</string>
+
+    <string name="action_prune_history_record">Limpar Histórico</string>
+    <string name="action_http_request">Requisição HTTP</string>
+    <string name="action_prune_database">Limpar Banco de Dados</string>
+    <string name="action_backup_export">Exportar Backup</string>
+    <string name="action_backup_import">Importar Backup</string>
+    <string name="action_read_file">Ler Arquivo</string>
+    <string name="action_write_file">Escrever Arquivo</string>
+    <string name="action_import_to_spam_db">Importar para o Banco de Dados de Spam</string>
+
+    <string name="help_action_prune_database">Excluir números expirados do banco de dados de spam.</string>
+    <string name="help_action_prune_history_records">Excluir registros de histórico expirados.</string>
+    <string name="action_modify_rules_placeholder">
+        Uma string JSON, por exemplo:\n
+        {\n
+        \"flags\": 0, // Desativar a regra\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+</resources>

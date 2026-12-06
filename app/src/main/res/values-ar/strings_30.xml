@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">سجلات التاريخ</string>
+    <string name="repeat">تكرار</string>
+    <string name="repeat_interval_min">الفاصل الزمني للتكرار (دقيقة)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        يتكرر حتى يتم الإقرار به حتى لا تفوتك الإشعارات المهمة. <br>
+        <br>
+        <warn>ملاحظة</warn> <br>
+        إنه يوقظ الهاتف بشكل متكرر ويمكن أن يتسبب في استهلاك المزيد من البطارية.
+        ]]>
+    </string>
+    <string name="schedule_alarm">جدولة المنبه</string>
+    <string name="search_engine">محرك البحث</string>
+    <string name="search_online">البحث عبر الإنترنت</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; الرقم الوارد
+        ]]>
+    </string>
+    <string name="sending_request">جارٍ إرسال الطلب…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        تمكين الإبلاغ التلقائي حصريًا لقواعد regex محددة من خلال مطابقة <highlight><b>أوصاف</b></highlight> القواعد. <br>
+        <br>
+        مثال: <br>
+        &ensp; القاعدة 1: <error>.*won.*claim.*</error> <br>
+        &emsp; الوصف: <highlight><b>scam</b></highlight> <br>
+        &ensp; القاعدة 2: <error>.*balance.*bank.*</error> <br>
+        &emsp; الوصف: <highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; يؤدي تعيين هذا الفلتر إلى <minor><b>scam</b></minor> إلى ضمان الإبلاغ التلقائي فقط عن المكالمات المحظورة بواسطة القاعدة 1. <br>
+        <br>
+        الإعداد الافتراضي <minor><b>.*</b></minor> يتيح الإبلاغ التلقائي للمكالمات المحظورة بأي قاعدة regex. <br>
+        <br>
+        نصيحة: <br>
+        هذا حقل regex، يمكنك مطابقة عدة قواعد باستخدام نمط مثل <minor>(scam|ads|political)</minor>.
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        يتم حفظ السجلات فقط لسير العمل الذي يحتوي على نوع المشغل <highlight>جدول</highlight>.
+        ]]>
+    </string>
+    <string name="api_tokens">رموز API</string>
+    <string name="local_ai">ذكاء اصطناعي محلي</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        صنّف بعض رسائل SMS يدويًا لتدريب مرشح البريد العشوائي الخاص بك، يعمل محليًا بالكامل. <br>
+        <br>
+        الخوارزمية: Complement Naive Bayes. <br>
+        <br>
+        <priority><b>الأولويات:</b></priority> <br>
+        &ensp; <priority><b>1</b></priority> لـ <highlight>السماح</highlight> <br>
+        &ensp; <priority><b>-1</b></priority> لـ <error>الحظر</error> <br>
+        هذه القيم الافتراضية أقل من الفلاتر مثل
+          <highlight>جهات الاتصال</highlight>(<priority><b>10</b></priority>) و <error>قواعد Regex</error>(<priority><b>0</b></priority>)،
+        والتي لها الأسبقية بسبب موثوقيتها العالية.
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        Train on at least 10 messages, including at least 1 <highlight>الرسائل الموثوقة</highlight> message(e.g., an OTP). The more samples you train it on, the more accurate it will be. <br>
+        <br>
+        <minor><b>التدريب</b></minor> <br>
+        <br>
+        1. يعرض حوالي 1000 سجل رسائل قصيرة حديثة من أرقام مجهولة،
+          ويتم استثناء الرسائل من جهات الاتصال لأنها مسموح بها دائمًا. <br>
+        <br>
+        2. اسحب بعض السجلات لتدريب النموذج. <br>
+        &emsp;  اسحب نحو <error>اليسار</error> - وضع علامة كـ <error>بريد عشوائي</error> <br>
+        &emsp;  اسحب نحو <highlight>اليمين</highlight> - وضع علامة كـ <highlight>رسالة موثوقة</highlight> <br>
+        &emsp;  <sample>انقر</sample> عليها - إلغاء العلامة <br>
+        &ensp; كل سحبة تدرب النموذج فورًا، ويدل <b>لون الحدود</b> على تصنيفها. <br>
+        <br>
+        3. انقر على زر <highlight><b>اختبار</b></highlight>، وسيتم تصنيف جميع الرسائل بواسطة النموذج المدرب. <br>
+        <br>
+        4. راجع <b>لون النص</b>. إذا كان أي منها غير صحيح، فحاول تدريب المزيد من العينات. <br>
+        &ensp; الأرقام مثل <sample>0.5000</sample> هي احتمالات البريد العشوائي.
+        ]]>
+    </string>
+    <string name="spam">بريد عشوائي</string>
+    <string name="ham">رسائل موثوقة</string>
+    <string name="unlabeled">غير مصنف</string>
+    <string name="search">بحث</string>
+    <string name="train_it_first">النموذج غير مدرب بعد، قم بتدريبه أولاً.</string>
+    <string name="training">التدريب</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        سيؤدي هذا إلى حذف النموذج المدرب بشكل دائم و<error><b>جميع التصنيفات اليدوية</b></error>.<br>
+        <br>
+        هل تريد المتابعة؟
+        ]]>
+    </string>
+    <string name="conflicts">تعارضات</string>
+</resources>
+

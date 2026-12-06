@@ -1,0 +1,99 @@
+<resources>
+    <string name="dialed_number"><short>Numéro composé</short></string>
+    <string name="find_apps">Trouver des applications</string>
+
+    <string name="confirm_delete_all_rule">Confirmer la suppression de toutes les règles ?</string>
+
+    <string name="notification">Notification</string>
+    <string name="type">Type</string>
+
+    <plurals name="days">
+        <item quantity="one">%d jour</item>
+        <item quantity="two">%d jours</item>
+        <item quantity="few">%d jours</item>
+        <item quantity="many">%d jours</item>
+        <item quantity="other">%d jours</item>
+    </plurals>
+    <string name="min">Min</string>
+    <string name="within_minutes">Dans les minutes</string>
+    <string name="within_days">Dans les jours</string>
+    <string name="phone_number">Numéro de téléphone</string>
+    <string name="phone_number_abbrev">Numéro</string>
+    <string name="sms_content">Contenu du SMS</string>
+    <string name="regex_flags">Drapeaux regex</string>
+    <string name="off_time">Heure d’arrêt</string>
+    <string name="schedule">Planification</string>
+    <string name="workday">Jour ouvrable</string>
+    <string name="weekend">Week-end</string>
+    <string name="entire_day">Journée entière</string>
+    <string name="block_type">Type de blocage</string>
+    <string name="for_particular_number">Pour le numéro</string>
+    <string name="help_for_particular_number">Lorsque cette option est activée, la règle s’applique uniquement lorsque le numéro et le contenu correspondent.</string>
+    <string name="help_dialed">
+        <![CDATA[
+        Autoriser les appels provenant des numéros précédemment composés.<br>
+        <br>
+        <b>Options :</b><br>
+        <br>
+        <h6><title>- Plage de temps</title></h6>
+        &ensp; - <minor>Tout le temps</minor> <br>
+        &emsp; Autoriser toujours les numéros composés.<br>
+        &ensp; - <minor>Dans les jours</minor> <br>
+        &emsp; Les appels antérieurs à X jours sont ignorés.<br>
+        <br>
+        <h6><title>- Inclure SMS</title></h6>
+        Lorsqu\'activé, l\'envoi de SMS à ce numéro est également pris en compte.<br>
+        <br>
+        <priority><b>Priorité : 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        Tout appel serait autorisé si une application de la liste a été utilisée récemment.<br>
+        <br>
+        Cas d\'utilisation :<br>
+        <sample>
+          &ensp; Une commande PizzaApp déclenche un appel de remboursement immédiat en raison de la fermeture du restaurant, cet appel passe si PizzaApp est activé ici. <br>
+        </sample>
+        <br>
+        Le paramètre par défaut <highlight><b>5 Min</b></highlight> signifie que tous les appels passent si l\'une des applications a été utilisée dans les 5 minutes, par « <b>utilisée</b> » cela signifie : <highlight>activée, désactivée, réduite ou terminée</highlight>.<br>
+        <br>
+        S\'applique uniquement aux appels, pas aux messages texte. <br>
+        <br>
+        <priority><b>Priorité : 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_hang_up_delay">Le délai avant que l\'appel ne soit raccroché.</string>
+    <string-array name="block_type_list">
+        <item>Rejeter</item>
+        <item>Mettre en silence</item>
+        <item>Raccrocher</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>Rejeter</b></title> : <br>
+         Équivalent à appuyer sur le bouton de refus. Fonctionne en toute discrétion, l\'écran de verrouillage ne s\'allumera pas.<br>
+        <br>
+        - <title><b>Mettre en silence</b></title> : <br>
+        L\'appel est instantanément rejeté de votre côté mais continue de sonner pour l\'appelant, donnant l\'impression que vous n\'êtes pas disponible. <br>
+        <br>
+        Cela peut également aider à réduire les appels indésirables répétés. Cela prolonge la durée de l\'appel, les rendant moins efficaces et potentiellement décourageant les spameurs de vous rappeler.<br>
+        <br>
+        - <title><b>Raccrocher</b></title> : <br>
+        Répondre puis raccrocher l\'appel pour l\'empêcher d\'aller à la messagerie vocale. <br>
+        <br>
+        Lorsqu\'un appel de spam est reçu pendant un appel en cours, le système passera en mode \"Rejeter\"
+         pour éviter de raccrocher l\'appel en cours. <br>
+        <br>
+        <warn>Note</warn> L\'écran de verrouillage peut s\'allumer brièvement,
+        vous pourriez également entendre une tonalité de fin d\'appel (certains téléphones offrent une option pour désactiver ce son). <br>
+        <br>
+        - Le <b>délai</b> : <br>
+        &emsp; Par défaut, il y a un délai de 1 seconde avant que l\'appel ne soit raccroché,
+        pour éviter que les appels n\'aillent accidentellement à la messagerie vocale en raison d\'une déconnexion rapide.<br>
+        &emsp; Si vous souhaitez enregistrer des appels, installez une application d\'enregistrement d\'appels et augmentez le délai en conséquence.
+        ]]>
+    </string>
+    <string name="time_range">Plage de temps</string>
+    <string name="all_time">Tout le temps</string>
+</resources>

@@ -1,0 +1,94 @@
+<resources>
+    <string name="perm_write_settings">כתוב הגדרות</string>
+    <string name="ringtone">צלצול</string>
+    <string name="call_to_test_ringtone">בצע שיחה בפועל כדי לבדוק את הצלצול.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        הגדר צלצולים שונים לשיחות המותרות על ידי תכונות שונות.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        כוון לכלל ביטוי רגולרי אחד או יותר לפי תיאור. <br>
+        <br>
+        לדוגמה, כדי להחיל זאת רק על כלל הביטוי הרגולרי <sample><b>עבודה</b></sample>,
+        הזן <sample><b>עבודה</b></sample> כאן. <br>
+        <br>
+        הקש על ה<title>אייקון המוביל</title> כדי לבחור כללים במקום להקליד את התיאורים שלהם באופן ידני.
+    ]]>
+    </string>
+
+    <string name="custom">מותאם אישית</string>
+    <string name="quick_tile">אריח מהיר</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        קשר זרימת עבודה לאריח הגדרות מהירות. בשיחה נכנסת, זרימת העבודה תבוצע
+         אם האריח פעיל. <br>
+        <br>
+        ניתן להשתמש בזה כדי לשנות הגדרות באופן מיידי, שינויים יתרחשו באופן זמני בזיכרון ולא
+        יישמרו בתצורה. <br>
+        <br>
+        <b>לדוגמה:</b> <br>
+        השתמש באריח כדי להפעיל/להשבית כלל ביטוי רגולרי, הגדר כך: <br>
+        - אריח מהיר <br>
+        - מצא כללים <br>
+        - שנה כללים <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">אריח מהיר מותאם אישית פעיל.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        התאם אישית את הרינגטון עבור כלל ביטוי רגולרי, הרינגטון שצוין יתנגן כאשר השיחה
+        מותרת על ידי כלל זה. <br>
+        <br>
+        <b>מקרה שימוש:<b> <br>
+        <sample>
+        &ensp; הגדר צלצולים שונים לאנשי קשר מסוימים, טווח מספרים או שיחות חוזרות.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">הגדרה מרחוק</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        הגדר את האפליקציה מרחוק עבור מבוגרים. <br>
+        <br>
+        <b>כיצד זה עובד:</b> <br>
+        זרימת עבודה זו מורידה ומחילת קובץ גיבוי מכתובת URL שצוינה באופן אוטומטי כל יום. <br>
+        כאשר ברצונך לעדכן משהו מרחוק, פשוט העלה קובץ גיבוי חדש, והוא יוחל אוטומטית. <br>
+        <br>
+        <b>טיפ:</b> <br>
+        ניתן לארח את קובץ הגיבוי ב-GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">החלף זאת</string>
+    <string name="tag_name">שם תגית</string>
+    <string name="parse_type">סוג ניתוח</string>
+    <string name="failed_to_parse_tag">נכשל ניתוח התגית.</string>
+    <string name="tag_generated">תגית מותאמת אישית נוצרה: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        שם התגית לא צריך להתחיל עם {, אין צורך להוסיף את הסוגריים המסולסלים.
+    ]]>
+    </string>
+    <string name="retry">נסה שוב</string>
+    <string name="retry_attempt">מנסה שוב (ניסיון %s/%s)...</string>
+    <string name="retry_times">מספר ניסיונות חוזרים</string>
+    <string name="retry_delay_millis">השהיית ניסיון חוזר (אלפיות שניה)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        הורד מספרי ספאם מ<a href="%s">תמונת מצב</a> של %s וייבא אותם למסד הנתונים המקומי. <br>
+        <br>
+        התהליך פועל יומיומית, הוא מוריד את ערכת הנתונים המלאה של 90 יום בריצה הראשונה, ולאחר מכן מבצע רק עדכונים מצטברים בריצות הבאות. <br>
+        <br>
+        <warn><b>הערה:</b></warn> <br>
+        <sample>&ensp; ערכת הנתונים מתעדכנת בדרך כלל בכל יום חול סביב הצהריים זמן מזרחי. </sample><br>
+        <br>
+        לכן הוא מתוזמן ל‑18:00, מכיוון שצפוי שערכת הנתונים תהיה זמינה עד אז. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        חסרה עמודה נדרשת %s. תוכל להשתמש בכותרת %s עבור עמודת מספרי הטלפון, או למפות כותרת קיימת
+        ל- %s ב\"ניתוח CSV\".
+    </string>
+</resources>

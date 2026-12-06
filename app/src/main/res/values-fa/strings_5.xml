@@ -1,0 +1,98 @@
+<resources>
+    <string name="dialed_number"><short>شماره گرفته شده</short></string>
+    <string name="find_apps">یافتن برنامه‌ها</string>
+
+    <string name="confirm_delete_all_rule">آیا از حذف همه قوانین مطمئن هستید؟</string>
+
+    <string name="notification">اعلان</string>
+    <string name="type">نوع</string>
+
+    <plurals name="days">
+        <item quantity="one">%d روز</item>
+        <item quantity="two">%d روز</item>
+        <item quantity="few">%d روز</item>
+        <item quantity="many">%d روز</item>
+        <item quantity="other">%d روز</item>
+    </plurals>
+    <string name="min">دقیقه</string>
+    <string name="within_minutes">در عرض چند دقیقه</string>
+    <string name="within_days">در عرض چند روز</string>
+    <string name="phone_number">شماره تلفن</string>
+    <string name="phone_number_abbrev">شماره</string>
+    <string name="sms_content">محتوای پیامک</string>
+    <string name="regex_flags">پرچم‌های عبارت باقاعده</string>
+    <string name="off_time"><short>زمان خاموش</short></string>
+    <string name="schedule">برنامه</string>
+    <string name="workday">روزهای کاری</string>
+    <string name="weekend">آخر هفته</string>
+    <string name="entire_day">تمام روز</string>
+    <string name="block_type">نوع مسدود سازی</string>
+    <string name="for_particular_number">برای شماره</string>
+    <string name="help_for_particular_number">هنگامی که فعال است، این قانون فقط زمانی اعمال می‌شود که هم شماره و هم محتوا مطابقت داشته باشند.</string>
+    <string name="help_hang_up_delay">تأخیر قبل از قطع تماس (به ثانیه).</string>
+    <string name="help_dialed">
+        <![CDATA[
+        تماس‌های مجاز از شماره‌هایی که قبلاً شماره‌گیری شده‌اند.<br>
+        <br>
+        <b>گزینه‌ها:</b><br>
+        <br>
+        <h6><title>- محدوده زمانی</title></h6>
+        &ensp; - <minor>همیشه</minor> <br>
+        &emsp; همیشه شماره‌های شماره‌گیری‌شده مجاز هستند.<br>
+        &ensp; - <minor>در بازه روزها</minor> <br>
+        &emsp; تماس‌های قبل از X روز نادیده گرفته می‌شوند.<br>
+        <br>
+        <h6><title>- شامل پیامک</title></h6>
+        در صورت فعال‌سازی، ارسال پیامک به آن شماره نیز محسوب می‌شود.<br>
+        <br>
+        <priority><b>اولویت: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        هر تماس در صورتی عبور می‌کند که هر برنامه‌ای در فهرست به‌تازگی استفاده شده باشد.<br>
+        <br>
+        مثال استفاده:<br>
+        <sample>
+          &ensp; سفارشی از PizzaApp باعث تماس بازپرداخت فوری به دلیل بسته شدن رستوران می‌شود، این تماس در صورتی عبور می‌کند که PizzaApp در اینجا فعال باشد. <br>
+        </sample>
+        <br>
+        تنظیم پیش‌فرض <highlight><b>۵ دقیقه</b></highlight> به این معنی است که تمام تماس‌ها در صورتی عبور می‌کنند که هر یک از برنامه‌ها در مدت ۵ دقیقهٔ گذشته استفاده شده باشد، واژهٔ \"<b>استفاده شده</b>\" به معنای هر یک از: <highlight>فعال‌سازی، غیرفعال‌سازی، به‌حداقل‌کردن یا خاتمه</highlight>.<br>
+        <br>
+        فقط برای تماس‌ها اعمال می‌شود، نه برای پیامک‌ها. <br>
+        <br>
+        <priority><b>اولویت: ۱۰</b></priority>
+        ]]>
+    </string>
+    <string-array name="block_type_list">
+        <item>رد کردن</item>
+        <item>بی‌صدا کردن</item>
+        <item>قطع کردن</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>رد کردن</b></title>: <br>
+         همانند فشردن دکمه رد تماس است. کاملاً بی‌صدا عمل می‌کند و صفحه قفل روشن نمی‌شود.<br>
+        <br>
+        - <title><b>بی‌صدا کردن</b></title>: <br>
+        تماس در سمت شما فوراً رد می‌شود اما برای تماس‌گیرنده همچنان بوق می‌خورد و این تصور را ایجاد می‌کند که شما در دسترس نیستید. <br>
+        <br>
+        این کار همچنین می‌تواند به کاهش تماس‌های اسپم مکرر کمک کند. مدت زمان تماس را طولانی‌تر می‌کند و باعث می‌شود برای اسپمرها ناکارآمدتر شود و احتمالاً آن‌ها را از تماس دوباره با شما دلسرد کند.<br>
+        <br>
+        - <title><b>قطع کردن</b></title>: <br>
+        تماس را پاسخ داده و سپس قطع می‌کند تا از رفتن آن به صندوق صوتی جلوگیری شود. <br>
+        <br>
+        زمانی که یک تماس مزاحم (spam call) در حین یک تماس جاری دریافت شود، برای جلوگیری از قطع تماس جاری، به حالت \"رد کردن\" تغییر می‌یابد. <br>
+        <br>
+        <warn>توجه</warn> صفحه قفل ممکن است برای مدت کوتاهی روشن شود،
+        همچنین ممکن است صدای پایان تماس را بشنوید (برخی گوشی‌ها گزینه‌ای برای بی‌صدا کردن این صدا ارائه می‌دهند). <br>
+        <br>
+        - <b>تأخیر</b>: <br>
+        &emsp; به طور پیش‌فرض، یک تأخیر 1 ثانیه‌ای قبل از قطع شدن تماس وجود دارد،
+        تا از رفتن تصادفی تماس‌ها به صندوق صوتی به دلیل قطع ارتباط سریع جلوگیری شود.<br>
+        &emsp; اگر می‌خواهید تماس‌ها را ضبط کنید، یک برنامه ضبط تماس نصب کرده و تأخیر را بر اساس آن افزایش دهید.
+        ]]>
+    </string>
+    <string name="time_range">محدوده زمانی</string>
+    <string name="all_time">همیشه</string>
+</resources>

@@ -1,0 +1,100 @@
+<resources>
+    <string name="dialed_number"><short>Набраний номер</short></string>
+    <string name="find_apps">Знайти додатки</string>
+
+    <string name="confirm_delete_all_rule">Підтвердити видалення всіх правил?</string>
+
+    <string name="notification">Сповіщення</string>
+    <string name="type">Тип</string>
+
+    <plurals name="days">
+        <item quantity="one">%d День</item>
+        <item quantity="two">%d Дні</item>
+        <item quantity="few">%d Дні</item>
+        <item quantity="many">%d Днів</item>
+        <item quantity="other">%d Днів</item>
+    </plurals>
+    <string name="min">Хв</string>
+    <string name="within_minutes">Протягом хвилин</string>
+    <string name="within_days">Протягом днів</string>
+    <string name="phone_number">Номер телефону</string>
+    <string name="phone_number_abbrev">Номер</string>
+    <string name="sms_content">Зміст SMS</string>
+    <string name="regex_flags">Прапори Regex</string>
+    <string name="off_time">Час відключення</string>
+    <string name="schedule">Розклад</string>
+    <string name="workday">Робочий день</string>
+    <string name="weekend">Вихідний</string>
+    <string name="entire_day">Весь день</string>
+    <string name="block_type">Тип блокування</string>
+    <string name="for_particular_number">Для номеру</string>
+    <string name="help_for_particular_number">Коли ввімкнено, правило застосовується лише тоді, коли збігаються як номер, так і вміст.</string>
+    <string name="help_dialed">
+        <![CDATA[
+        Дозволяти дзвінки з попередньо набраних номерів.<br>
+        <br>
+        <b>Параметри:</b><br>
+        <br>
+        <h6><title>- Період часу</title></h6>
+        &ensp; - <minor>Увесь час</minor> <br>
+        &emsp; Завжди дозволяти набрані номери.<br>
+        &ensp; - <minor>Протягом днів</minor> <br>
+        &emsp; Дзвінки, здійснені більше ніж Х днів тому, ігноруються.<br>
+        <br>
+        <h6><title>- Включити SMS</title></h6>
+        Якщо ввімкнено, відправлення SMS цим номером також враховується.<br>
+        <br>
+        <priority><b>Пріоритет: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        Будь-який виклик буде пропущений, якщо будь-яка програма зі списку була використана нещодавно.<br>
+        <br>
+        Приклад використання:<br>
+        <sample>
+          &ensp; Замовлення в PizzaApp викликає миттєвий дзвінок про повернення через закриття ресторану, цей дзвінок буде пропущений, якщо PizzaApp увімкнено тут. <br>
+        </sample>
+        <br>
+        Типове налаштування <highlight><b>5 хв</b></highlight> означає, що всі виклики будуть пропущені, якщо будь-яка з програм була використана протягом 5 хвилин,
+        під словом \"<b>used</b>\" мається на увазі будь-що з: <highlight>активовано, деактивовано, згорнуто або завершено</highlight>.<br>
+        <br>
+        Застосовується лише до викликів, не до текстових повідомлень. <br>
+        <br>
+        <priority><b>Пріоритет: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_hang_up_delay">Затримка перед скиданням дзвінка.</string>
+    <string-array name="block_type_list">
+        <item>Відхилити</item>
+        <item>Тихий режим</item>
+        <item>Роз\'єднати</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>Відхилити</b></title>: <br>
+         Те саме, що натиснути кнопку відхилення. Працює абсолютно беззвучно, екран блокування не вмикається.<br>
+        <br>
+        - <title><b>Тихий режим</b></title>: <br>
+        Виклик миттєво відхиляється на вашій стороні, але продовжує йти гудок для того, хто телефонує, створюючи враження, що ви недоступні. <br>
+        <br>
+        Це також може допомогти зменшити кількість повторних спам-дзвінків. Це збільшує тривалість виклику, роблячи їх менш ефективними та, можливо, відбиваючи у спамерів бажання телефонувати вам знову.<br>
+        <br>
+        - <title><b>Роз\'єднати</b></title>: <br>
+        Відповісти та роз\'єднати дзвінок, щоб запобігти переходу його на голосову пошту. <br>
+        <br>
+        Коли спам-дзвінок надходить під час поточного дзвінка, він переключиться на \"Відхилити\",
+         щоб уникнути роз\'єднання поточного дзвінка. <br>
+        <br>
+        <warn>Примітка</warn> Екран блокування може увімкнутися на короткий час,
+        ви також можете почути сигнал завершення виклику (деякі телефони пропонують опцію вимкнення цього звуку). <br>
+        <br>
+        - <b>Затримка</b>: <br>
+        &emsp; За замовчуванням, є 1-секундна затримка перед роз\'єднанням дзвінка,
+        щоб запобігти випадковому переходу дзвінків на голосову пошту через швидке роз\'єднання.<br>
+        &emsp; Якщо ви хочете записувати дзвінки, встановіть програму для запису дзвінків і відповідно збільште затримку.
+        ]]>
+    </string>
+    <string name="time_range">Період часу</string>
+    <string name="all_time">Увесь час</string>
+</resources>

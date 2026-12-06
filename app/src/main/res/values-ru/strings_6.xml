@@ -1,0 +1,95 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Извините, приложение завершило работу с ошибкой. <br>
+        <br>
+        Пожалуйста, скопируйте содержимое ниже и сообщите об этой проблеме на GitHub,
+        удалите любую конфиденциальную информацию перед отправкой.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Вс</item>
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        Подтвердить удаление <error>всех</error> записей?
+        ]]>
+    </string>
+    <string name="expiry">Срок действия</string>
+    <string name="days">Дней</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        При включении содержание SMS также будет записываться в базу данных и отображаться в этом списке, при отключении оно не будет записываться в базу данных.
+        ]]>
+    </string>
+    <string name="copy_number">Скопировать номер</string>
+    <string name="add_to_regex_rule">Добавить в рег. выражение</string>
+    <string name="edit_regex_rule">Изменить рег. выражение</string>
+    <string name="add_to_db">Добавить в базу</string>
+    <string name="remove_from_db">Удалить из базы</string>
+
+    <string name="language">Язык</string>
+    <string name="help_language">
+        <![CDATA[
+            Переводы генерируются с помощью ИИ, исправления приветствуются.
+        ]]>
+    </string>
+    <string name="repeated_call">Повторный звонок</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Разрешить повторные звонки. <br>
+        <br>
+        По умолчанию второй звонок в течение <highlight><b>5 минут</b></highlight> будет разрешен. <br>
+        <br>
+        <b>Опции:</b><br>
+        <br>
+        - <title><b>Макс. интервал</b></title> <br>
+        Только звонки в этот промежуток времени считаются повторными. <br>
+        <br>
+        - <title><b>Мин. интервал</b></title> <br>
+        Если номер позвонит снова быстрее, чем через этот интервал, звонок будет проигнорирован. Спам-боты обычно перезванивают мгновенно, в этом случае увеличьте это значение. Установка режима блокировки «Бесшумный» также может помочь, подробности см. в подсказке. <br>
+        <br>
+        - <title><b>Кол-во повторов</b></title> <br>
+        Минимальное количество повторов. <br>
+        Например: <br>
+        <sample>
+        Если установлено значение 2, звонок должен повториться дважды. Всего потребуется три звонка: <br>
+         &ensp; - игнорировать <br>
+         &ensp; - игнорировать <br>
+         &ensp; - разрешить <br>
+        </sample>
+        <br>
+        - <title><b>Включая SMS</b></title> <br>
+        Если включено, получение SMS-сообщений с этого номера также учитывается. <br>
+        <br>
+        <priority><b>Приоритет: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Макс. интервал (мин)</string>
+    <string name="min_interval_sec">Мин. интервал (сек)</string>
+    <string name="repeat_times">Кол-во повторов</string>
+    <string name="call_repeated_too_soon">Прошло всего %s миллисекунд с последнего звонка с этого номера, минимально требуемое время — %s миллисекунд, игнорировать.</string>
+    <string name="about">О приложении</string>
+    <string name="version">Версия</string>
+    <string name="source_code">Исходный код</string>
+    <string name="dismiss">Закрыть</string>
+    <string name="warning_running_in_work_profile">
+        Это приложение может работать некорректно в рабочем профиле, установите его в основной профиль.
+    </string>
+    <string-array name="import_csv_type">
+        <item>Импортировать .csv как одно правило</item>
+        <item>Импортировать .csv как несколько правил</item>
+    </string-array>
+    <string name="open_settings">Открыть настройки</string>
+</resources>

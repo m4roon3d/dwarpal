@@ -1,0 +1,101 @@
+<resources>
+    <string name="http_method">Yöntem</string>
+    <string name="http_post_body">Gönderi Gövdesi</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Desteklenen etiketler:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Gecikme</string>
+    <string name="report_number_require_call_log_permission">
+        Tekrarlanan aramaların veya geri aranan numaraların yanlış raporlanmasını önlemek için,
+        numara raporlaması arama günlüğü iznine ihtiyaç duyar.
+    </string>
+    <string name="exclude_services">Hizmetleri Hariç Tut</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Bazı uygulamalar ekstra ön plan hizmetleri çalıştırır, bunları hariç tutmak için hizmet adlarını buraya ekleyin.<br>
+        <br>
+        Bir hizmet adı bulmak için:<br>
+        &emsp; 1. Uygulamada hizmeti etkinleştirin.<br>
+        &emsp; 2. Tüm etkinleştirilmiş hizmet adları burada görünecektir.<br>
+        &emsp; 3. Eklemek için bir adıma dokunun.<br>
+        <br>
+        Virgülle ayırarak birden fazla ad ekleyebilirsiniz.
+        ]]>
+    </string>
+    <string name="running_services">Çalışan Hizmetler</string>
+    <string name="report_number">Numarayı Bildir</string>
+    <string name="valid_number">Geçerli Numara</string>
+    <string name="valid_sms">Geçerli SMS</string>
+    <string name="fraud">Sahtekarlık</string>
+    <string name="promotional">Promosyon</string>
+    <string name="survey">Anket</string>
+    <string name="reminder">Hatırlatıcı</string>
+    <string name="action_category_config">Kategori Yapılandırması</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                Yalnızca aşağıdaki kategoriler desteklenir:<br>
+                <br>
+                 - <highlight><b>{geçerli}</b></highlight><br>
+                &ensp; Geçerli bir telefon numarası olarak bildirin, spam araması olarak değil.<br>
+                <br>
+                 - <error><b>{sahtekarlık}</b></error><br>
+                 - <error><b>{promosyon}</b></error><br>
+                 - <error><b>{anket}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{diğer}</b></error><br>
+                &ensp; Yukarıdaki kategorilerden hiçbiri uymadığında kullanılan yedek spam araması türü.<br>
+                <br>
+                Bu, sonraki HTTP isteklerinde kullanılabilecek <title>{category}</title> etiketini oluşturur. <br>
+                <br>
+                Örneğin, POST gövdesi: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        %s kategorisi %s eyleminde yapılandırılmadı, lütfen API yapılandırmasında yapılandırın (API bu kategoriyi destekliyorsa).
+    </string>
+    <string name="target_text">Hedef Metin</string>
+    <string name="match_found">Eşleşme bulundu</string>
+    <string name="match_not_found">Eşleşme bulunamadı</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        Bu, yalnızca diğer kuralları hariç tutarak bu düzenli ifadenin bir metinle eşleşip eşleşmediğini test etmek içindir.<br>
+        Tüm kurallara karşı test etmek için, bunun yerine sağ alt köşedeki yüzen test düğmesini kullanın.
+        ]]>
+    </string>
+    <string name="allow">İzin Ver</string>
+    <string name="block">Engelle</string>
+    <string name="seconds_short">Sn</string>
+    <string name="within_seconds">Saniye İçinde</string>
+    <string name="sms_alert"><short>SMS Uyarısı</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Bazı hizmetler, size bir aramanın yaklaşmakta olduğunu, genellikle bir dakika içinde, önceden bildirmek için size mesaj gönderecektir.<br>
+        <br>
+        Örneğin, şöyle bir SMS mesajı:<br>
+        &ensp; <sample>[bazı hizmet] Sizi bilgilendirmek için arıyoruz ..., lütfen cevaplamaktan çekinmeyin.</sample><br>
+        <br>
+        Böyle bir mesaj için normal ifade şöyle olacaktır:<br>
+        &ensp; <highlight><b><translate>.*cevap.*ver.*</translate></b></highlight> <br>
+        <br>
+        Varsayılan ayar <highlight><b>120 Saniye</b></highlight>, böyle bir mesaj aldıktan sonraki iki dakika içinde tüm aramalara izin verileceği anlamına gelir.<br>
+        <br>
+        Hem normal SMS hem de flaş SMS (sınıf 0 SMS) için çalışır.<br>
+        <br>
+        Genel SMS taraması etkinleştirilmeden de çalışır.<br>
+        <br>
+        <priority><b>Öncelik: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">Wildcard `*`, öncesinde nokta olmadan kullanıldı, `.*` demek istediniz mi?</string>
+    <string name="import_as">Şu Olarak İçe Aktar</string>
+</resources>

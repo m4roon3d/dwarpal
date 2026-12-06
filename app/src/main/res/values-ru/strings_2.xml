@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">Контакт</string>
+    <string name="non_contact">Не контакт</string>
+    <string name="contact_name">Имя контакта</string>
+    <string name="help_contacts">
+        <![CDATA[
+        Разрешить номера контактов. <br>
+        <br>
+        Это применяется как к звонкам, так и к SMS‑сообщениям. <br>
+        <br>
+        <priority><b>Приоритет по умолчанию</b></priority>: <br>
+        &ensp; Разрешить: <priority><b>10</b></priority> <br>
+        &ensp; Блокировать: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">Включить Непроверенные</string>
+    <string name="unverified">Не проверенный</string>
+    <string name="valid">Достоверный звонок</string>
+    <string name="spoof">Поддельный звонок</string>
+    <string name="help_stir">
+        <![CDATA[
+        Блокировать звонки, не прошедшие проверку STIR/SHAKEN, так как они, скорее всего, поддельные. <br>
+        <br>
+        Требуется <b>Android 11+</b> и <b>поддержка оператора</b>. <br>
+        <br>
+        <b>Опции:</b> <br>
+        <br>
+        <title><b>Включать непроверенные</b></title> <br>
+        Также блокировать непроверенные звонки, что означает, что звонок нельзя подтвердить, либо оператор, либо ваше устройство не поддерживает проверку STIR. <br>
+        <br>
+        <b>Сценарий использования</b>: <br>
+        <sample>
+          &ensp; Для стран, требующих проверку STIR, непроверенные номера, скорее всего, спам. <br>
+        </sample>
+        <br>
+        <priority><b>Приоритет по умолчанию: 0</b></priority> <br>
+        <br>
+        Сценарий использования для настройки приоритета:<br>
+        <br>
+        1. Всегда разрешать контакты. <br>
+          &emsp; - Контакты, приоритет <priority>12</priority> <br>
+        2. Блокировать звонки, не прошедшие STIR, даже если они повторяются. <br>
+          &emsp; - STIR, приоритет <priority>11</priority> <br>
+        3. Разрешать повторяющиеся звонки. <br>
+          &emsp; - Повторный звонок, приоритет <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        Отсутствует обязательное поле <b>pattern</b> в файле .csv, проверьте всплывающую подсказку для подробного объяснения.
+        ]]>
+    </string>
+</resources>

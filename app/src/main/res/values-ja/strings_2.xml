@@ -1,0 +1,54 @@
+<resources>
+    <string name="contact">連絡先</string>
+    <string name="non_contact">非連絡先</string>
+    <string name="contact_name">連絡先名</string>
+    <string name="help_contacts">
+        <![CDATA[
+        連絡先の番号を許可します。 <br>
+        <br>
+        通話とSMSメッセージの両方に適用されます。 <br>
+        <br>
+        <priority><b>デフォルト優先度</b></priority>: <br>
+        &ensp; 許可: <priority><b>10</b></priority> <br>
+        &ensp; ブロック: <priority><b>0</b></priority>
+        ]]>
+    </string>
+    <string name="stir_attestation">STIR</string>
+    <string name="stir_include_unverified">未検証を含める</string>
+    <string name="unverified">未検証</string>
+    <string name="valid">有効な通話</string>
+    <string name="spoof">なりすまし通話</string>
+    <string name="help_stir">
+        <![CDATA[
+        STIR/SHAKEN アテステーションに失敗した通話は、ほぼ確実になりすましとみなされるためブロックします。 <br>
+        <br>
+        <b>Android 11+</b> と <b>キャリアのサポート</b> が必要です。 <br>
+        <br>
+        <b>オプション:</b> <br>
+        <br>
+        <title><b>未検証を含む</b></title> <br>
+        未検証の通話もブロックします。これは、通話が検証できない、またはキャリアやデバイスが STIR アテステーションをサポートしていないことを意味します。 <br>
+        <br>
+        <b>使用例</b>: <br>
+        <sample>
+          &ensp; STIR アテステーションを実施している国では、未検証の電話番号はスパムである可能性が高いです。 <br>
+        </sample>
+        <br>
+        <priority><b>デフォルト優先度: 0</b></priority> <br>
+        <br>
+        優先度をカスタマイズする<b>使用例</b>：<br>
+        <br>
+        1. 常に連絡先を許可する。 <br>
+          &emsp; - 連絡先、優先度 <priority>12</priority> <br>
+        2. STIR に失敗した通話をブロックする（繰り返しでも）。 <br>
+          &emsp; - STIR、優先度 <priority>11</priority> <br>
+        3. 繰り返しの通話を許可する。 <br>
+          &emsp; - 繰り返し通話、優先度 <priority>10</priority> <br>
+        ]]>
+    </string>
+    <string name="failed_to_import_from_csv">
+        <![CDATA[
+        .csv ファイルに必須フィールド <b>pattern</b> がありません。詳細については、吹き出しツールチップを確認してください。
+        ]]>
+    </string>
+</resources>

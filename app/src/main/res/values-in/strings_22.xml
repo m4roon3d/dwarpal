@@ -1,0 +1,180 @@
+<resources>
+    <string name="auto_report">Lapor Otomatis</string>
+    <string name="manual_report">Lapor Manual</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    Lapor otomatis nomor jika diblokir karena alasan berikut: <br>
+    <br>
+    &ensp; - <error>Bukan Kontak</error>  <br>
+    &ensp; - <error>Atetasi STIR/SHAKEN</error> <br>
+    &ensp; - <error>Regex Nomor</error> <br>
+    <br>
+    Ini tidak memengaruhi pelaporan manual.
+    ]]>
+    </string>
+    <string name="action_parse_csv">Urai CSV</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        Mengurai byte data CSV ke dalam daftar nomor telepon. <br>
+        <br>
+        Kolom yang berisi nomor telepon <b>harus</b> dinamai <title><b><no_translate>pattern</no_translate></b></title>. <br>
+        <br>
+        Untuk file CSV pihak ketiga dengan nama header yang berbeda, petakan ke
+        <title><b><no_translate>pattern</no_translate></b></title> menggunakan <b>Pemetaan Kolom</b>. <br>
+        <br>
+        Contoh: <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>Catatan</b></warn> <br>
+        Untuk mengurai file teks biasa tanpa header kolom, gunakan <b>Ekstrak Regex</b> sebagai gantinya.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        Mengurai byte data XML menggunakan <title>xpath</title> dan menghasilkan daftar nomor telepon.
+        ]]>
+    </string>
+    <string name="action_parse_xml">Urai XML</string>
+    <string name="action_regex_extract">Ekstrak Regex</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        Mencari pola regex dalam teks, menemukan semua kejadian, dan menghasilkan daftar nomor telepon. <br>
+        <br>
+        Ini juga dapat digunakan untuk mengurai file teks biasa dengan satu nomor telepon per baris. <br>
+        <br>
+        Contoh, mengurai teks: <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        dengan regex: <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        Kirim permintaan HTTP dan ambil respons sebagai byte data.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        Ekspor pengaturan saat ini sebagai byte data.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        Terapkan pengaturan dari byte data.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        Membaca byte data dari file.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        Menulis byte data ke file.
+        ]]>
+    </string>
+    <string name="action_find_rules">Temukan Aturan</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        Temukan satu atau beberapa aturan regex yang cocok dengan deskripsi tertentu.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        Ubah atribut satu atau lebih aturan. <br>
+        <br>
+        Tergantung pada jenis pemicu alur kerja, aturan dapat dimodifikasi secara permanen atau sementara. <br>
+        <br>
+        Atribut yang dapat dimodifikasi: <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; Regexnya <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; Deskripsinya <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; Prioritasnya <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate>: Blokir, <no_translate>false</no_translate>: izinkan <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; Terapkan ke: <br>
+        &ensp; 1: panggilan, 2: SMS, 3: keduanya, 0: nonaktifkan <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; String ID saluran notifikasi<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0: tolak, 1: diamkan, 2: tutup telepon <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… Atau <no_translate>null</no_translate> untuk SIM apa pun.
+        ]]>
+    </string>
+    <string name="action_modify_rules">Modifikasi Aturan</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        Menambahkan daftar nomor telepon ke database panggilan spam.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        Menghasilkan aturan regex baru. <br>
+        <br>
+        Contoh: <br>
+        <sample>
+        &ensp; Setelah mengurai CSV, gabungkan semua nomor telepon menjadi satu aturan regex.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        Menghasilkan beberapa aturan regex. <br>
+        <br>
+        Contoh: <br>
+        &ensp; Hasilkan aturan regex terpisah untuk setiap baris di file CSV.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        Normalisasi pola numerik dari sumber pihak ketiga ke format regex. <br>
+        <br>
+        Contoh, untuk memetakan <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        ke <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        Tambahkan dua tindakan <b>Ganti Nomor Telepon</b>: <br>
+        &ensp; - Ganti `<error>(\\+)</error>` dengan ``<br>
+        &ensp; - Ganti `<error>(#)</error>` dengan `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">Ganti Nomor Telepon</string>
+    <string name="action_import_as_regex_rule">Impor sebagai Satu Aturan Regex</string>
+    <string name="action_import_as_multiple_regex_rules">Impor sebagai Beberapa Aturan Regex</string>
+    <string name="duration_in_minutes">Durasi (menit)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        Ketuk tombol <highlight>Uji</highlight> untuk menjalankan alur kerja ini secara manual.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        Otomatiskan menjalankan tugas sesuai jadwal berbasis waktu. <br>
+        <br>
+        Kasus penggunaan: <br>
+        &ensp; - <sample>Unduh nomor spam dari registri FTC-DNC setiap hari.</sample> <br>
+        <br>
+        &ensp; - <sample>Cadangkan otomatis setiap hari dan hanya simpan 7 cadangan terakhir.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">Pemicu</string>
+    <string name="delay_in_seconds">Penundaan (detik)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        Fitur ini mengubah nada dering default sistem sementara sebelum dering dimulai dan kemudian mengembalikannya setelah <highlight>%d detik</highlight>, pada saat itu dering diharapkan sudah dimulai. <br>
+        <br>
+        Beberapa ponsel menawarkan fitur seperti <b>Getar Dulu Lalu Dering</b> yang mungkin menunda dering selama, misalnya, 6 detik. Dalam kasus tersebut, tingkatkan penundaan ini sesuai.
+        ]]>
+    </string>
+</resources>

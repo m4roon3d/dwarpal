@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Quando habilitado, todas as chamadas (mensagens) serão permitidas durante este período de tempo. Normalmente não há chamadas de spam à noite. <br>
+        <br>
+        Se a hora de início for maior que a hora de término, por exemplo, 20:00 -> 07:00, significa o período das 20:00 da noite até as 07:00 da manhã seguinte. <br>
+        <br>
+        <priority><b>Prioridade: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Esses sinalizadores alteram o comportamento de correspondência da regex. <br>
+            <br>
+
+            <title><b>Número Bruto</b></title>: <br>
+            &ensp; Quando ativado, o número não será otimizado, <highlight><b>+</b></highlight>
+            e <highlight><b>zeros à esquerda</b></highlight> permanecerão, útil para diferenciar números domésticos.<br>
+            <br>
+
+            <title><b>Ignorar Código do País</b></title>: <br>
+            &ensp; Quando ativado, o <error>+</error> inicial e o <error>código do país</error>
+             serão removidos de um número internacional.<br>
+            <br>
+            Por exemplo, tanto <error>+33</error><highlight>12345</highlight> quanto
+            <error>+44</error><highlight>12345</highlight> se tornarão <highlight>12345</highlight>,
+            isso permite que você use uma regex mais simples `123.*` em vez de `(33|44)*123.*` para corresponder a números internacionais.<br>
+            <br>
+
+            <title><b>Diferenciar Maiúsculas/Minúsculas</b></title>:<br>
+            &ensp; Por padrão, a correspondência de regex não diferencia maiúsculas de minúsculas, <highlight><b>a</b></highlight>
+              corresponderia tanto a <highlight><b>a</b></highlight> quanto a <highlight><b>A</b></highlight>. <br>
+            &ensp; Ative isto para diferenciar maiúsculas/minúsculas. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Número Bruto</item>
+        <item>Ignorar Código do País</item>
+        <item>Diferenciar Maiúsculas/Minúsculas</item>
+    </string-array>
+    <string name="disable_number_optimization">Esta otimização pode ser desativada usando o sinalizador de regex \"Número Bruto\", toque no ícone da bandeira à direita para ativá-lo.</string>
+</resources>

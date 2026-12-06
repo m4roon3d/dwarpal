@@ -1,0 +1,57 @@
+<resources>
+    <string name="help_sms_content_filter">
+        <![CDATA[
+        Diese Regeln gelten für den SMS-Inhalt.<br>
+        <br>
+        <title><b> - Einige typische Muster</b></title>:<br>
+        &ensp; - Enthält \"Verifizierung\": <highlight><b>.*verification.*</b></highlight><br>
+        &ensp; - Enthält eines der Wörter: <highlight><b>.*(police|hospital|verification).*</b></highlight>
+        ]]>
+    </string>
+    <string name="help_quick_copy">
+        <![CDATA[
+        Eine schnelle Möglichkeit, Inhalte aus SMS-Nachrichten oder Telefonnummern zu kopieren, damit Sie leicht Verifizierungscodes oder eingehende Nummern erfassen können.<br>
+        <br>
+        Wenn es übereinstimmt, erscheint in der Benachrichtigung eine Schaltfläche wie <title><b>Kopieren: 123456</b></title>.<br>
+        <br>
+        Eine Beispielregel zum Extrahieren von Verifizierungscodes:<br>
+        &emsp; Mithilfe einer Capture-Gruppe:<br>
+        &emsp;&emsp; <highlight><b>code.*?(\\d+) </b></highlight><br>
+        &emsp; Ein anderer Ansatz mit Lookaround:<br>
+        &emsp;&emsp; <highlight><b>(?&lt;=code.{0,3})\\d+</b></highlight>
+        ]]>
+    </string>
+    <string name="help_apply_to_call_sms">
+        <![CDATA[
+        Aktivieren Sie diese Regel für Anrufe, SMS oder beides.<br>
+        Deaktivieren Sie diese Kontrollkästchen, um die Regel zu deaktivieren, ohne sie zu löschen.
+        ]]>
+    </string>
+    <string name="help_apply_to_number_and_message">
+        <![CDATA[
+        Wenn <title><b>Nummer</b></title> aktiviert ist, extrahiert diese Regel Inhalte aus der eingehenden Nummer.
+        Verwenden Sie beispielsweise <b>(.*)</b>, um die Telefonnummer zu kopieren.<br>
+        <br>
+        Wenn <title><b>Inhalt</b></title> aktiviert ist, extrahiert diese Regel Inhalte aus dem SMS-Nachrichtentext,
+        z. B. Verifizierungscodes.
+        ]]>
+    </string>
+    <string name="help_apply_to_passed_and_blocked">
+        <![CDATA[
+        Wenn <highlight><b>Weitergeleitet</b></highlight> aktiviert ist, gilt diese Regel für weitergeleitete Anrufe und Nachrichten.<br>
+        <br>
+        Wenn <error><b>Blockiert</b></error> aktiviert ist, gilt diese Regel für blockierte Anrufe und Nachrichten.
+        ]]>
+    </string>
+    <string name="title_rule_testing">Regeltest</string>
+    <string name="help_test_rules">
+        <![CDATA[
+        Dies hilft zu überprüfen, ob die Regeln wie erwartet eingerichtet sind.<br>
+        <br>
+        Es handelt sich nur um eine Simulation und es wird kein eingehender Anruf (oder eine Textnachricht) tatsächlich angezeigt.<br>
+        <br>
+        Das Ergebnis wird hier und im Verlaufsprotokoll mit Benachrichtigung angezeigt.
+        ]]>
+    </string>
+
+</resources>

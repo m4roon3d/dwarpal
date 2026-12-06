@@ -1,0 +1,52 @@
+<resources>
+    <string name="help_report_number">
+        <![CDATA[
+        As APIs configuradas aqui serão usadas tanto para relatórios automáticos quanto manuais.<br>
+        <br>
+        <h6><title>- Privacidade</title></h6>
+        Os pontos de extremidade da API verão seu(sua):<br>
+        <br>
+         &ensp; - Endereço IP<br>
+         &ensp; - Impressões digitais TLS e TCP (que podem revelar sua versão do Android)<br>
+         &ensp; - O número de telefone relatado (incluindo seu código de país)<br>
+        <br>
+        Nada mais será relatado.<br>
+        <br>
+        <h6><title>- Relatórios manuais</title></h6>
+		Se alguma API estiver ativada aqui, toque em um número de telefone no histórico de chamadas, e um botão de relatório aparecerá.<br>
+		<br>
+		O número de telefone será relatado a <b>todas</b> as APIs.<br>
+		<br>
+        <h6><title>- Relatórios automáticos</title></h6>
+		<minor><b>Atraso no relatório</b></minor><br>
+		&ensp; - O <b>SMS</b> é sempre auto-relatado imediatamente. <br>
+        &ensp; - Quando uma <b>chamada</b> é bloqueada, haverá um período de <b>uma hora</b> antes de ser relatada.
+        Se o número de telefone for permitido posteriormente devido a repetições, por ser discado novamente ou por ser adicionado aos contatos
+        dentro desse período, ele será considerado não-spam e o relatório será cancelado.<br>
+        <br>
+		<minor><b>Tipo de relatório</b></minor><br>
+		1. Ele <error><b>não</b></error> irá relatar:<br>
+        <br>
+        - <error>Registros permitidos</error><br>
+        - <error>Teste</error><br>
+        E registros bloqueados por:<br>
+        - <error>Banco de Dados</error><br>
+        - <error>Modo Reunião</error><br>
+        - <error>Consulta Instantânea</error> (para evitar que o número de telefone do ponto de extremidade da API seja vazado para outros concorrentes)<br>
+        <br>
+		2. Ele <highlight><b>irá</b></highlight> relatar registros bloqueados por:<br>
+        <br>
+        - <highlight>Não-Contato</highlight><br>
+        - <highlight>Atestado STIR</highlight><br>
+        - <highlight>Regex</highlight><br>
+        <br>
+		3. Uma exceção:<br>
+		<br>
+        Quando uma chamada é bloqueada pelo <highlight>Banco de Dados</highlight> e o número de telefone foi originalmente adicionado por consulta de API,
+         ele será relatado de volta a essa API para aumentar a pontuação de classificação. <br>
+        <br>
+         Por exemplo, se o número de telefone foi adicionado por
+          uma consulta de API de <u>check.com</u>, ele só será relatado a <u>check.com</u>, não a <u>others.com</u>. <br>
+        ]]>
+    </string>
+</resources>

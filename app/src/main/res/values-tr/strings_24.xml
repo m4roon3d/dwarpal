@@ -1,0 +1,57 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        Çift bildirimleri önlemek için sistem ayarlarında <error><b>SMS uygulamasının bildirimini kapattığınızdan</b></error> emin olun. <br>
+        <br>
+        SMS uygulaması bildirim izni zorluyorsa, izni açık bırakabilir ve bunun yerine tüm <b>bildirim kanallarını</b> kapatabilirsiniz.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        SMS için bu uygulama SMS bildirimlerini devralır, sadece filtreler; spam mesajlar SMS uygulamasında hala bulunacaktır. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>Arayan Adı</b></title>:<br>
+        &ensp; Regex, arayanın görünen adıyla (CNAP) eşleşecektir. <br>
+        <br>
+        Çağrı geçmişi kaydında, arayan adı varsa telefon numarasından sonra parantez içinde görünecektir, örneğin: <br>
+        &ensp; <sample>12345 (Görünen Ad)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">Arayan Adı</string>
+    <string name="caller_name_rule">Arayan Adı Kuralı</string>
+    <string name="filter">Filtre</string>
+    <string name="geolocation">Coğrafi Konum</string>
+    <string name="geolocation_rule">Coğrafi Konum Kuralı</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>Coğrafi Konum</b></title>:<br>
+        &ensp; Regex, numaranın coğrafi konumuyla eşleşecektir. <br>
+        <br>
+        &ensp; Bu, Google\'ın <a href="https://github.com/google/libphonenumber">libphonenumber</a> kütüphanesine dayanır,
+         telefon numaraları için coğrafi bilgi sağlayan çevrim dışı bir veritabanı. <br>
+        <br>
+        Örneğin: <br>
+        &ensp; <no_translate><sample>San Francisco, CA</sample></no_translate> bölgesinden gelen numaraları <no_translate><error>san fr.*</error></no_translate> regex\'i ile engelleyin <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">Göster/Gizle</string>
+    <string name="allowed_records">İzin Verilen Kayıtlar</string>
+    <string name="blocked_records">Engellenen Kayıtlar</string>
+    <string name="non_local_number">Yerel Olmayan Numara</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        Yerel olmayan aramaları engelle. Yerel aramalara burada açıkça izin verilmez; bunlar diğer kurallar tarafından işlenir veya varsayılan olarak izin verilir. <br>
+        <br>
+        <sample>Milan</sample>\'ı gerçek bölgenizle değiştirin. <br>
+        <br>
+        Sözdizimi <error>(?!Milan$).*</error> şu anlama gelir: <br>
+        &ensp; <error>Milan</error> olmayan herhangi bir metni eşleştir.
+        ]]>
+    </string>
+</resources>

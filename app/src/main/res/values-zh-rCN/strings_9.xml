@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">联系人规则</string>
+    <string name="directory_abbrev">目录</string>
+    <string name="filename">文件名</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">过期天数</string>
+    <string name="column_mapping">列映射</string>
+
+    <string name="no_config_needed">无需配置</string>
+    <string name="optional">(可选)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>测试</b></highlight><br>
+        这些操作将立即执行，用于检查是否设置正确，
+        或者您可能只是想手动运行此工作流程。<br>
+        <br>
+        - <title><b>新建</b></title><br>
+            创建一个新的操作，多个操作可以链接在一起以完成一项复杂的任务。<br>
+            项目之间的绿色或红色点指示它们是否可链接。
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        自动备份设置。<br>
+        <br>
+        它支持轮换计划，例如：<br>
+        &ensp; <sample>只保留最近七个每日备份。</sample>
+        ]]>
+    </string>
+    <string name="everyday">每天</string>
+    <string name="daily">每天</string>
+    <string name="weekly">每周</string>
+    <string name="periodically">定期</string>
+    <string name="workdays">工作日</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        备份文件格式为 gzip 压缩的 json。<br>
+        <br>
+        加密采用 AES-256-GCM 及 PBKDF2 派生密钥（600,000 次迭代）。
+        ]]>
+    </string>
+    <string name="mode">模式</string>
+    <string-array name="regex_action_add_mode">
+        <item>创建</item>
+        <item>替换</item>
+        <item>合并</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>创建</b></title><br>
+        &ensp; 始终创建一个新的正则表达式规则。<br>
+        <br>
+        - <title><b>替换</b></title><br>
+        &ensp; 它将尝试找到一个具有相同<b>描述</b>的现有规则。 <br>
+        &ensp;&ensp; - 如果找到，它将被覆盖。<br>
+        &ensp;&ensp; - 如果未找到，将创建一个新规则，与<b>创建</b>相同。<br>
+        <br>
+        - <title><b>合并</b></title><br>
+        &ensp;- 如果存在具有相同描述的规则，则新号码将合并到其中，<br>
+         重复的号码将被自动删除。<br>
+        &ensp;- 如果不存在，将创建一个新规则，与<b>创建</b>相同。<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        每条规则遵循以下逻辑：<br>
+        <br>
+        %s
+        ]]>
+    </string>
+
+    <string name="action_enable_workflow">启用工作流程</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        启用或禁用此工作流程。一个用例是将定期工作流程变为一次性工作流程。
+        ]]>
+    </string>
+    <string name="action_enable_app">启用应用</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        启用或禁用应用。一个用例是暂时禁用它并在几个小时后自动重新启用它。
+        ]]>
+    </string>
+</resources>

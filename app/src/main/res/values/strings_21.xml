@@ -1,0 +1,94 @@
+<resources>
+    <string name="perm_write_settings">Write Settings</string>
+    <string name="ringtone">Ringtone</string>
+    <string name="call_to_test_ringtone">Perform an actual call to test the ringtone.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        Set different ringtones for calls that allowed by different features.
+    ]]>
+    </string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        Customize the ringtone for a regex rule, the specified ringtone will play when the call is
+        allowed by this rule. <br>
+        <br>
+        <b>Use case:<b> <br>
+        <sample>
+        &ensp; Set different ringtones for particular contacts, number ranges, or repeated calls.
+        </sample>
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        Target one or more regex rules by description. <br>
+        <br>
+        For example, to apply this only to the regex rule <sample><b>Work</b></sample>,
+        enter <sample><b>Work</b></sample> here. <br>
+        <br>
+        Tap the <title>leading icon</title> to select rules instead of typing their descriptions manually.
+    ]]>
+    </string>
+
+    <string name="custom">Custom</string>
+    <string name="quick_tile">Quick Tile</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        Bind a workflow to a Quick Settings Tile. On an incoming call, the workflow will be executed
+         if the tile is active. <br>
+        <br>
+        This can be used to modify settings on the fly, changes will happen temporarily in memory and will
+        not persist to the configuration. <br>
+        <br>
+        <b>For example:</b> <br>
+        Use a tile to enable/disable a regex rule, setup like: <br>
+        - Quick Tile <br>
+        - Find Rules <br>
+        - Modify Rules <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">Custom quick tile is active.</string>
+    <string name="remote_setup">Remote Setup</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        Remotely configure the app for seniors. <br>
+        <br>
+        <b>How it works:</b> <br>
+        This workflow automatically downloads and applies a backup file from a specified URL every day. <br>
+        When you want to remote update something, simply upload a new backup file, it will be applied automatically. <br>
+        <br>
+        <b>Tip:</b> <br>
+        You can host the backup file on GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">Replace this</string>
+    <string name="tag_name">Tag Name</string>
+    <string name="parse_type">Parse Type</string>
+    <string name="failed_to_parse_tag">Failed to parse tag.</string>
+    <string name="tag_generated">Custom tag generated: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        Tag name shouldn\'t start with {, no need to add the curly brace.
+    ]]>
+    </string>
+    <string name="retry">Retry</string>
+    <string name="retry_attempt">Retrying (Attempt %s/%s)…</string>
+    <string name="retry_times">Retry Times</string>
+    <string name="retry_delay_millis">Retry Delay (Millis)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        Download spam numbers from a <a href="%s">snapshot</a> of the %s and import them into local database. <br>
+        <br>
+        The workflow runs daily, it downloads the full 90-day dataset on the first run, then performs only incremental updates on subsequent runs. <br>
+        <br>
+        <warn><b>Note:</b></warn> <br>
+        <sample>&ensp; The data set is typically updated each weekday by about noon Eastern time. </sample><br>
+        <br>
+        So it\'s scheduled at 18:00, as the dataset is expected to be available by then. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        Missing required column %s. You can use header %s for the number column, or map an existing
+        header to %s in \"Parse CSV\".
+    </string>
+</resources>

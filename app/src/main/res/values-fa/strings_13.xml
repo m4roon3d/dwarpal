@@ -1,0 +1,137 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        پاک کردن پایگاه داده تاریخچه، حذف سوابق قبل از زمان: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        پاک کردن پایگاه داده تماس‌های مزاحم، حذف %s رکورد قبل از زمان: %s.
+    </string>
+    <string name="resolved_url">آدرس حل شده: %s</string>
+    <string name="time_cost">زمان صرف شده: %s میلی ثانیه.</string>
+    <string name="parsed_n_rules">%s قوانین تجزیه شدند.</string>
+    <string name="adding_numbers_to_spam_db">در حال اضافه کردن شماره‌ها به پایگاه داده…</string>
+    <string name="added_n_numbers_to_spam_db">%s شماره به پایگاه داده اضافه شد.</string>
+    <string name="nothing_to_import">لیست شماره‌ها خالی است، چیزی برای وارد کردن وجود ندارد.</string>
+    <string name="importing_n_numbers">وارد کردن %s شماره.</string>
+    <string name="imported_n_rules">%s قانون وارد شد.</string>
+    <string name="create_rule_with_numbers">ایجاد قانون با %s شماره.</string>
+    <string name="replace_rule_with_desc">جایگزینی قانون با توضیحات: %s.</string>
+    <string name="rule_with_desc_not_found">قانون با توضیحات %s یافت نشد.</string>
+    <string name="merging_rule_with_desc">ادغام قانون با توضیحات: %s.</string>
+    <string name="regex_count_after_merge">تعداد عبارات باقاعده قبل: %s، بعد: %s.</string>
+    <string name="replace_number_from_to">جایگزینی شماره از %s به %s.</string>
+    <string name="find_rule_with_desc">%s قانون با توضیحات %s یافت شد.</string>
+    <string name="modify_n_rules">اصلاح %s قانون.</string>
+    <string name="number_not_match_filter">شماره %s با فیلتر %s مطابقت ندارد، رد شد.</string>
+    <string name="content_not_match_filter">محتوا با فیلتر مطابقت ندارد، رد شد.</string>
+    <string name="fail_detect_cc">شناسایی کد کشور ناموفق بود.</string>
+    <string name="identified_as_spam">به عنوان شماره مزاحم شناسایی شد، دسته بندی: %s، نظر: %s.</string>
+    <string name="identified_as_valid">به عنوان شماره معتبر شناسایی شد، دسته بندی: %s، نظر: %s.</string>
+    <string name="unidentified_number">شماره ناشناخته.</string>
+    <string name="auto_detect_cc_permission">برای تشخیص کد کشور، مجوز READ_PHONE_STATE لازم است.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; کد کشور.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; بخش داخلی.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; شماره کامل، شامل کد کشور و بخش داخلی، بدون + یا صفرهای اولیه.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; شماره اصلی که می‌تواند شامل + یا صفرهای اولیه باشد.<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; اعداد تک رقمی با یک صفر در ابتدا پر می‌شوند، مثلاً: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; تبدیل می‌شود به <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; این مقادیر پر نخواهند شد، مثلاً: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; تبدیل می‌شود به <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; اینها را می‌توان برای شبیه‌سازی یک برنامه چرخشی استفاده کرد، به عنوان مثال: <br>
+        &emsp; <sample>پشتیبان‌گیری روزانه را انجام دهید و فقط هفت مورد از جدیدترین پشتیبان‌ها را نگه دارید.</sample> <br>
+        <br>
+        <warn><b>توجه:</b></warn><br>
+         این تگ‌های زمانی از عملیات‌های ریاضی ساده پشتیبانی می‌کنند، مانند
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         و
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="help_http_url">
+        <![CDATA[
+        برچسب‌های پشتیبانی شده:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        در درجه اول برای FRITZ!Box آلمان طراحی شده است، اما برای شماره‌های تلفن از سایر کشورها نیز کار می‌کند.<br>
+        <br>
+        <b>نکات برجسته</b>: <br>
+        - به جای شماره تلفن واقعی، از <highlight>پرس‌وجو با هش</highlight> استفاده می‌کند و حریم خصوصی بهتری ارائه می‌دهد. <br>
+        - وقتی شماره دقیق پیدا نشود، با نادیده گرفتن دو رقم آخر از <highlight>تشخیص مبتنی بر بازه</highlight> استفاده می‌کند. <br>
+        <br>
+        وب‌سایت: <a href="%s">%s</a><br>
+        <br>
+        API: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">
+        محدودیت زمانی غربالگری تماس 5 ثانیه است، با بافر %s میلی ثانیه برای عدم دقت توابع زمان، محدودیت زمانی کل در واقع %s میلی ثانیه است. مراحل قبلی %s میلی ثانیه طول کشید، زمان کافی باقی نمانده، رد شد.
+    </string>
+    <string name="action_filter_query_result">فیلتر تماس‌های مزاحم</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        ایجاد یک <u>لیست از شماره‌ها</u> شامل شماره‌های مزاحم شناسایی شده از مرحله قبل، و آماده برای وارد کردن به پایگاه داده.
+        ]]>
+    </string>
+    <string name="canceling_thread">در حال لغو رشته.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        برای حذف آن، <highlight><b>به سمت چپ بکشید</b></highlight>.<br>
+        <br>
+        بیشتر عناصر رابط کاربری مانند کارت در این برنامه با حرکات کشیدن مرتبط هستند، برخی از آن‌ها نیز از <highlight><b>کشیدن به سمت راست</b></highlight> پشتیبانی می‌کنند، به عنوان مثال، سوابق تاریخچه.
+        ]]>
+    </string>
+    <string name="bug_number">اگر این یک شماره معتبر است، لطفا آن را در GitHub گزارش دهید.</string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; محتوای پیام کوتاه.<br>
+        ]]>
+    </string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; محتوای داخل پرانتزها را فرار کنید، برای محتوای داخل علامت‌های نقل قول استفاده می‌شود. <br>
+        ]]>
+    </string>
+</resources>

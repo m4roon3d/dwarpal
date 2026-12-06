@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        启用后，在此时间段内所有来电（短信）都将被允许。通常晚上没有垃圾电话。 <br>
+        <br>
+        如果开始时间大于结束时间，例如，20:00 -> 07:00，表示从晚上 20:00 到第二天早上 07:00 的时间段。 <br>
+        <br>
+        <priority><b>优先级：10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            这些标志更改正则表达式的匹配行为。 <br>
+            <br>
+
+            <title><b>原始号码</b></title>: <br>
+            &ensp; 启用后，号码将不会被优化，<highlight><b>+</b></highlight>
+            和 <highlight><b>前导 0</b></highlight> 将保留，这有助于区分国内号码。<br>
+            <br>
+
+            <title><b>忽略国家代码</b></title>: <br>
+            &ensp; 启用后，国际号码中的 <error>+</error> 和 <error>国家代码</error>
+             将被移除。<br>
+            <br>
+            例如，<error>+33</error><highlight>12345</highlight> 和
+            <error>+44</error><highlight>12345</highlight> 都将变为 <highlight>12345</highlight>，
+            这允许您使用更简单的正则表达式 `123.*` 而不是 `(33|44)*123.*` 来匹配国际号码。<br>
+            <br>
+
+            <title><b>区分大小写</b></title>:<br>
+            &ensp; 默认情况下，正则表达式匹配是不区分大小写的，<highlight><b>a</b></highlight>
+              会匹配 <highlight><b>a</b></highlight> 和 <highlight><b>A</b></highlight>。 <br>
+            &ensp; 启用此选项使其区分大小写。 <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>原始号码</item>
+        <item>忽略国家代码</item>
+        <item>区分大小写</item>
+    </string-array>
+    <string name="disable_number_optimization">可以使用正则表达式标志“原始号码”禁用此优化，点击右侧的旗帜图标即可启用。</string>
+</resources>

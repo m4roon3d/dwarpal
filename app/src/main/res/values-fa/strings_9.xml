@@ -1,0 +1,86 @@
+<resources>
+    <string name="contact_rule">قانون مخاطب</string>
+    <string name="directory_abbrev">پوشه</string>
+    <string name="filename">نام فایل</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">روزهای انقضا</string>
+    <string name="column_mapping">نقشه ستون</string>
+
+    <string name="no_config_needed">نیازی به پیکربندی نیست</string>
+    <string name="optional">(اختیاری)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>آزمایش</b></highlight><br>
+        این اقدامات بلافاصله برای بررسی اینکه آیا به درستی تنظیم شده است یا خیر، اجرا می شوند، یا شاید فقط بخواهید این گردش کار را به صورت دستی اجرا کنید.<br>
+        <br>
+        - <title><b>جدید</b></title><br>
+            یک اقدام جدید ایجاد کنید، چندین اقدام را می توان برای تکمیل یک کار پیچیده به هم زنجیر کرد.<br>
+            این نقاط سبز یا قرمز بین اقلام نشان می دهند که آیا آنها قابل زنجیر شدن هستند یا خیر.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        تنظیمات پشتیبان‌گیری خودکار. <br>
+        <br>
+        این قابلیت از برنامه‌ریزی چرخشی پشتیبانی می‌کند، به عنوان مثال: <br>
+        &ensp; <sample>فقط هفت پشتیبان‌گیری روزانه آخر را نگه دارید. </sample>
+        ]]>
+    </string>
+    <string name="everyday">هر روز</string>
+    <string name="daily">روزانه</string>
+    <string name="weekly">هفتگی</string>
+    <string name="periodically">به طور دوره ای</string>
+    <string name="workdays">روزهای کاری</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        فرمت فایل پشتیبان، یک json فشرده‌شده با gzip است. <br>
+        <br>
+        رمزنگاری از AES-256-GCM با کلید PBKDF2 (۶۰۰٬۰۰۰ تکرار) استفاده می‌کند.
+        ]]>
+    </string>
+    <string name="mode">حالت</string>
+    <string-array name="regex_action_add_mode">
+        <item>ایجاد</item>
+        <item>جایگزینی</item>
+        <item>ادغام</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>ایجاد</b></title><br>
+        &ensp; همیشه یک قانون عبارت باقاعده جدید ایجاد کنید.<br>
+        <br>
+        - <title><b>جایگزینی</b></title><br>
+        &ensp; سعی می کند قانونی موجود که همان <b>شرح</b> را دارد پیدا کند.<br>
+        &ensp;&ensp; - اگر پیدا شد، بر روی آن نوشته می شود.<br>
+        &ensp;&ensp; - اگر پیدا نشد، یک قانون جدید ایجاد می شود، مانند <b>ایجاد</b>.<br>
+        <br>
+        - <title><b>ادغام</b></title><br>
+        &ensp;- اگر قانونی با همان شرح وجود داشته باشد، شماره های جدید به آن اضافه می شوند،<br>
+         شماره های تکراری به طور خودکار حذف می شوند.<br>
+        &ensp;- اگر وجود نداشته باشد، یک قانون جدید ایجاد می شود، مانند <b>ایجاد</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        هر قانون از منطق زیر پیروی می‌کند: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="action_enable_workflow">فعال کردن گردش کار</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        فعال یا غیرفعال کردن این گردش کار. یک مورد استفاده این است که یک گردش کار دوره ای را یک باره کنید.
+        ]]>
+    </string>
+    <string name="action_enable_app">فعال کردن برنامه</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        فعال یا غیرفعال کردن برنامه. یک مورد استفاده این است که به طور موقت آن را غیرفعال کنید و پس از چند ساعت دوباره به طور خودکار آن را فعال کنید.
+        ]]>
+    </string>
+
+</resources>

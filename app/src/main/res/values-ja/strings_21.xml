@@ -1,0 +1,90 @@
+<resources>
+    <string name="perm_write_settings">設定の書き込み</string>
+    <string name="ringtone">着信音</string>
+    <string name="call_to_test_ringtone">着信音をテストするために実際に通話を行います。</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        異なる機能で許可された通話に対して、異なる着信音を設定します。
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        説明によって1つ以上の正規表現ルールを対象にします。<br>
+        <br>
+        例えば、正規表現ルール<sample><b>Work</b></sample>にのみ適用するには、
+        ここに<sample><b>Work</b></sample>と入力します。<br>
+        <br>
+        説明を手動で入力する代わりに、<title>先頭のアイコン</title>をタップしてルールを選択できます。
+    ]]>
+    </string>
+
+    <string name="custom">カスタム</string>
+    <string name="quick_tile">クイック設定タイル</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        クイック設定タイルにワークフローをバインドします。着信時に、タイルがアクティブであればワークフローが実行されます。<br>
+        <br>
+        これは、設定をその場で変更するために使用できます。変更は一時的にメモリ上で行われ、設定には保持されません。<br>
+        <br>
+        <b>例：</b><br>
+        タイルを使用して正規表現ルールを有効/無効にするには、次のように設定します：<br>
+        - クイック設定タイル<br>
+        - ルールの検索<br>
+        - ルールの変更<br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">カスタムクイック設定タイルがアクティブです。</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        正規表現ルールに着信音をカスタマイズします。このルールによって許可された通話があった場合、指定された着信音が鳴ります。<br>
+        <br>
+        <b>使用例:<b> <br>
+        <sample>
+        &ensp; 特定の連絡先、番号範囲、または繰り返し発信される電話に異なる着信音を設定します。
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">リモート設定</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        高齢者向けにアプリをリモートで設定します。<br>
+        <br>
+        <b>動作原理：</b> <br>
+        このワークフローは、指定されたURLから毎日バックアップファイルを自動的にダウンロードして適用します。<br>
+        何かをリモートで更新したい場合は、新しいバックアップファイルをアップロードするだけで、自動的に適用されます。<br>
+        <br>
+        <b>ヒント：</b> <br>
+        バックアップファイルはGitHubでホストできます。
+    ]]>
+    </string>
+    <string name="replace_this">これを置き換える</string>
+    <string name="tag_name">タグ名</string>
+    <string name="parse_type">解析タイプ</string>
+    <string name="failed_to_parse_tag">タグの解析に失敗しました。</string>
+    <string name="tag_generated">カスタムタグ生成: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        タグ名は「{」で始まってはいけません。波括弧を追加する必要はありません。
+    ]]>
+    </string>
+    <string name="retry">再試行</string>
+    <string name="retry_attempt">再試行中 (%s/%s回目)…</string>
+    <string name="retry_times">再試行回数</string>
+    <string name="retry_delay_millis">再試行遅延 (ミリ秒)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        <a href="%s">スナップショット</a>（%s）からスパム番号をダウンロードし、ローカルデータベースにインポートします。 <br>
+        <br>
+        このワークフローは毎日実行され、最初の実行時に90日分の完全データセットをダウンロードし、以降の実行では増分更新のみを行います。 <br>
+        <br>
+        <warn><b>注意:</b></warn> <br>
+        <sample>&ensp; データセットは通常、平日の正午（米東部時間）頃に更新されます。 </sample><br>
+        <br>
+        したがって、データセットがその時点で利用可能になると予想されるため、18:00にスケジュールされています。 <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        必須カラム %s が見つかりません。「Parse CSV」で、ヘッダー %s を電話番号カラムとして使用するか、既存のヘッダーを %s にマッピングできます。
+    </string>
+</resources>

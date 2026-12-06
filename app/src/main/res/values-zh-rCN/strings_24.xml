@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        确保在系统设置中<error><b>关闭短信应用的通知</b></error>
+         以避免双重通知。<br>
+        <br>
+        如果短信应用强制要求通知权限，您可以保持授予该权限
+         并改为关闭所有<b>通知渠道</b>。
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        对于短信，本应用会接管短信通知，它只会对其进行过滤，垃圾短信
+         仍会出现在短信应用中。<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>来电者姓名</b></title>:<br>
+        &ensp; 正则表达式将与来电显示名称(CNAP)进行匹配。<br>
+        <br>
+        在通话历史记录中，如果存在，来电者姓名将显示在电话号码后的括号中，例如：<br>
+        &ensp; <sample>12345 (显示名称)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">来电者姓名</string>
+    <string name="caller_name_rule">来电者姓名规则</string>
+    <string name="filter">过滤</string>
+    <string name="geolocation">归属地</string>
+    <string name="geolocation_rule">归属地规则</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>归属地</b></title>:<br>
+        &ensp; 正则表达式将匹配号码的归属地位置。 <br>
+        <br>
+        &ensp; 这依赖于 Google 的库 <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         一个离线数据库，提供电话号码的归属地信息。 <br>
+        <br>
+        例如：<br>
+        &ensp; 使用正则 <no_translate><error>san fr.*</error></no_translate> 屏蔽来自 <no_translate><sample>San Francisco, CA</sample></no_translate> 的号码。 <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s：%s</string>
+    <string name="show_hide">显示/隐藏</string>
+    <string name="allowed_records">允许的记录</string>
+    <string name="blocked_records">已阻止的记录</string>
+    <string name="non_local_number">非属地号码</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        拦截非本地来电。本地来电不会在此处明确允许，而是由其他规则处理或默认允许。 <br>
+        <br>
+        将 <sample>Milan</sample> 替换为您实际需要设置的归属地地区。 <br>
+        <br>
+        语法 <error>(?!Milan$).*</error> 表示: <br>
+        &ensp; 匹配任何不是 <error>Milan</error> 的文本。
+        ]]>
+    </string>
+</resources>

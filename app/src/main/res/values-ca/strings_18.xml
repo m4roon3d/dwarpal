@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">Còpia automàtica</string>
+    <string name="help_auto_copy">Copia automàticament el contingut al porta-retalls sense necessitat de tocar el botó \"Copia\" a la notificació.</string>
+    <string name="calendar_event">Esdeveniment del calendari</string>
+    <string name="event_title">Títol de l\'Esdeveniment</string>
+    <string name="rule_updated_temporarily">La regla de Regex %s ha estat modificada temporalment a: %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        Modifica temporalment les regles de regex basades en esdeveniments del calendari, els canvis s\'apliquen temporalment sense alterar la configuració. <br>
+        <br>
+        Aquest flux de treball s\'activarà automàticament amb una trucada entrant. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">Pre-filtrat de SMS</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        Això s\'activarà automàticament en rebre missatges SMS entrants abans que siguin filtrats.<br>
+        <br>
+        Com funciona: <br>
+        - Si el número de SMS i el contingut coincideixen, el flux de treball s\'executarà.<br>
+        - Altrament, el flux de treball finalitzarà.<br>
+        <br>
+        Cas d\'ús: <br>
+        <sample>
+        &ensp; Alternar algunes regles després de rebre SMS de guàrdia o fora de guàrdia. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">S\'ha activat el pre-filtrat de SMS: %s</string>
+    <string name="use_global_testing_instead">Fes servir les proves globals en lloc d\'aquestes.</string>
+    <string name="missing_permissions">Els permisos següents es van concedir prèviament però actualment no estan disponibles:</string>
+    <string name="grant_permissions">Concedeix Permisos</string>
+    <string name="perm_call_screening">Filtrat de Trucades</string>
+    <string name="perm_contacts">Contactes</string>
+    <string name="perm_receive_sms">Rebre SMS</string>
+    <string name="perm_receive_mms">Rebre MMS</string>
+    <string name="perm_answer_calls">Respondre Trucades</string>
+    <string name="perm_call_logs">Registres de Trucades</string>
+    <string name="perm_phone_state">Estat del Telèfon</string>
+    <string name="perm_read_sms">Llegir SMS</string>
+    <string name="perm_read_calendar">Llegir Calendari</string>
+    <string name="perm_notification_access">Accés a Notificacions</string>
+    <string name="perm_usage_stats">Estadístiques d\'Ús</string>
+    <string name="perm_battery_unrestricted">Bateria sense Restriccions</string>
+    <string name="include_sms">Incloure SMS</string>
+    <string name="minimal_duration">Durada Mínima</string>
+    <string name="answered_number">Núm. respost</string>
+    <string name="help_answered">
+        <![CDATA[
+        Permetre trucades de números de telèfon prèviament contestats.<br>
+        <br>
+        <h6><warn>Avís</warn></h6>
+        %s<br>
+        <br>
+        <b>Opcions:</b><br>
+        <br>
+        <h6><title>- Dins de Dies</title></h6>
+        Les trucades que van tenir lloc abans de <highlight>%d dies</highlight> s\'ignoren.<br>
+        <br>
+        <h6><title>- Durada Mínima</title></h6>
+        Les trucades que van durar menys de <highlight>%d segons</highlight> s\'ignoren.<br>
+        <br>
+        <priority><b>Prioritat: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">No activeu aquesta funció per a la gent gran o qualsevol persona amb menys capacitat per identificar trucades fraudulentes, ja que això els podria exposar a trucades fraudulentes repetides.</string>
+    <string name="acknowledged">Reconegut</string>
+    <string name="warning">Avís</string>
+    <string name="calendar_event_is_triggered">L\'esdeveniment del calendari %s s\'ha activat.</string>
+    <string name="rule_updated">La regla de regex %s s\'ha modificat a: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        Modifica temporalment les regles de regex basades en esdeveniments del calendari. <br>
+        <br>
+        <b>Cas d\'ús</b>:<br>
+        &ensp; <sample>Un treballador a torns fa el torn de dia durant dos dies,
+          després el torn de nit durant els dos següents.<br>
+        &ensp; Algunes regles han de ser deshabilitades o habilitades durant els horaris de treball variables.</sample><br>
+        <br>
+        Això crearà tant una regla de regex com un flux de treball, la regla s\'habilitarà sobre la marxa durant l\'esdeveniment del calendari específic. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">Això ha de coincidir amb l\'esdeveniment del calendari, que es pot crear a l\'aplicació Calendari.</string>
+    <string name="working">Treballant</string>
+</resources>

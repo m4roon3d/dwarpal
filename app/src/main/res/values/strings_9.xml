@@ -1,0 +1,86 @@
+<resources>
+    <string name="contact_rule">Contact Rule</string>
+    <string name="directory_abbrev">Dir</string>
+    <string name="filename">Filename</string>
+    <string name="url">URL</string>
+    <string name="expiry_days">Expiry Days</string>
+    <string name="column_mapping">Column Mapping</string>
+
+    <string name="no_config_needed">No configuration needed</string>
+    <string name="optional">(optional)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>Test</b></highlight><br>
+        These actions will be executed immediately, for checking whether it has been set correctly,
+        or maybe you just want to manually run this workflow.<br>
+        <br>
+        - <title><b>New</b></title><br>
+            Create a new action, multiple actions can be chained together to complete a complex task.<br>
+            Those green or red dots between items indicate whether they are chainable or not.
+        ]]>
+    </string>
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        Auto backup settings. <br>
+        <br>
+        It supports rotation schedule, for instance: <br>
+        &ensp; <sample>Only keep the last seven daily backups. </sample>
+        ]]>
+    </string>
+    <string name="everyday">Everyday</string>
+    <string name="daily">Daily</string>
+    <string name="weekly">Weekly</string>
+    <string name="periodically">Periodically</string>
+    <string name="workdays">Workdays</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        The backup file format is a gzip compressed json. <br>
+        <br>
+        Encryption uses AES-256-GCM with a PBKDF2-derived key (600,000 iterations).
+        ]]>
+    </string>
+    <string name="mode">Mode</string>
+    <string-array name="regex_action_add_mode">
+        <item>Create</item>
+        <item>Replace</item>
+        <item>Merge</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>Create</b></title><br>
+        &ensp; Always create a new regex rule.<br>
+        <br>
+        - <title><b>Replace</b></title><br>
+        &ensp; It will try to find an existing rule that has the same <b>description</b>. <br>
+        &ensp;&ensp; - If found, it will be overridden.<br>
+        &ensp;&ensp; - If not found, a new rule will be created, same as the <b>Create</b>.<br>
+        <br>
+        - <title><b>Merge</b></title><br>
+        &ensp;- If a rule with the same description exists, the new numbers will be merged into it,<br>
+         duplicated numbers will be removed automatically.<br>
+        &ensp;- If not exists, a new rule will be created, same as the <b>Create</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        Each rule follows the following logic: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="action_enable_workflow">Enable Workflow</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        Enable or disable this workflow. A use case would be to make a periodic workflow become one-off.
+        ]]>
+    </string>
+    <string name="action_enable_app">Enable App</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        Enable or disable the app. A use case would be to temporarily disable it and auto re-enable it after a couple of hours.
+        ]]>
+    </string>
+
+</resources>

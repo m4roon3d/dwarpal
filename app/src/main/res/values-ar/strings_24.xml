@@ -1,0 +1,57 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        تأكد من <error><b>إيقاف إشعارات تطبيق الرسائل القصيرة</b></error> في إعدادات النظام لتجنب الإشعارات المزدوجة. <br>
+        <br>
+        إذا كان تطبيق الرسائل القصيرة يفرض إذن الإشعارات، يمكنك إبقائه ممنوحًا وإيقاف تشغيل <b>قنوات الإشعارات</b> كلها بدلاً من ذلك.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        بالنسبة للرسائل القصيرة، يتولى هذا التطبيق إشعارات الرسائل القصيرة، فهو يقوم فقط بتصفيتها، وستظل الرسائل المزعجة موجودة في تطبيق الرسائل القصيرة. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>اسم المتصل</b></title>:<br>
+        &ensp; سيتطابق التعبير النمطي مع اسم عرض المتصل (CNAP). <br>
+        <br>
+        في سجل المكالمات، سيظهر اسم المتصل بعد رقم الهاتف بين قوسين إذا كان موجودًا، مثل: <br>
+        &ensp; <sample>12345 (اسم العرض)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">اسم المتصل</string>
+    <string name="caller_name_rule">قاعدة اسم المتصل</string>
+    <string name="filter">تصفية</string>
+    <string name="geolocation">الموقع الجغرافي</string>
+    <string name="geolocation_rule">قاعدة الموقع الجغرافي</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>الموقع الجغرافي</b></title>:<br>
+        &ensp; سيطابق regex الموقع الجغرافي للـ number. <br>
+        <br>
+        &ensp; يعتمد هذا على مكتبة Google <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         قاعدة بيانات غير متصلة بالإنترنت توفر معلومات جغرافية للـ أرقام الهواتف. <br>
+        <br>
+        على سبيل المثال: <br>
+        &ensp; احظر الأرقام من <no_translate><sample>San Francisco, CA</sample></no_translate> باستخدام regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">عرض/إخفاء</string>
+    <string name="allowed_records">السجلات المسموح بها</string>
+    <string name="blocked_records">السجلات المحظورة</string>
+    <string name="non_local_number">رقم غير محلي</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        حظر المكالمات غير المحلية. لا يتم السماح بالمكالمات المحلية صراحةً هنا؛ تتولاها قواعد أخرى أو تُسمح بها افتراضيًا. <br>
+        <br>
+        استبدل <sample>Milan</sample> بمنطقتك الفعلية. <br>
+        <br>
+        الصيغة <error>(?!Milan$).*</error> تعني: <br>
+        &ensp; مطابقة أي نص ليس <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

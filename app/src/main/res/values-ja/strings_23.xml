@@ -1,0 +1,130 @@
+<resources>
+    <string name="workflow_actions">アクション</string>
+    <string name="work_state_template">状態: %s</string>
+    <string name="stop_reason_template">停止理由: %s</string>
+    <string name="any">不問</string>
+    <string name="sim_card">SIMカード</string>
+    <string name="sim_slot_template">SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        このルールをすべてのSIMに適用するか、選択したSIMにのみ適用します。<br>
+        <br>
+        SIMカードを1枚しか使用していない場合や、複数のSIMを区別する必要がない場合は、変更する必要はありません。<br>
+        <br>
+        Android 12以降が必要です。
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        SIMカードを1枚しか使用していない場合や、複数のSIMを区別する必要がない場合は、変更する必要はありません。<br>
+        <br>
+        「不問」に設定されている場合、すべてのルールがチェックされ、ルールごとのSIM設定はすべて無視されます。<br>
+        SIMが選択されている場合、通話/SMSは選択されたSIMでシミュレートされます。<br>
+        <br>
+        Android 12以降が必要です。
+        ]]>
+    </string>
+    <string name="missing_permission">%sの権限が必要ですが、付与されていません。</string>
+    <string name="copy_verification_code_regex">コード.*?(\\d+)</string>
+    <string name="foreign_number">海外からの電話番号</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        「認証コード」または「検証コード」を含むSMSを許可します。
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        「コード」という単語の後の数字を抽出します。<br>
+        <br>
+        この正規表現は、メッセージがSMSルールによってすでにフィルタリングされているため、それほど厳密である必要はありません。
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        正規表現 <error><b>\\+(?!39).*</b></error> を使用して、自国からの国際電話以外のすべての国際電話をブロックします。このルールを通過した通話はすぐに許可されるわけではなく、他のルールによってチェックされます。<br>
+        <br>
+        <b>39</b> をあなたの国コードに<warn>変更</warn>してください。<br>
+        <br>
+<b>正規表現の内訳</b><br>
+        &ensp; - <b>生の電話番号</b>の正規表現フラグは先頭の <b>+</b> を保持します。保持しない場合、チェックする前に削除されます。<br>
+        &ensp; - <error><b>\\+(?!39)</b></error> は、<b>+</b> で始まり <b>39</b> が続かない任意の電話番号（海外の電話番号）に一致します。<br>
+        <br>
+        <b>ヒント</b><br>
+        連絡先からの国際電話を受信している場合は、連絡先の優先度を20以上に設定してこのルールを上書きしてください。
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        <b>不明な電話番号</b>または<b>空の電話番号</b>とも呼ばれ、以下のいずれかで一致させることができる空の文字列です：<br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; <error>空の</error>正規表現フィールド。<br>
+        <br>
+        <priority>優先度</priority>は<b>繰り返し着信</b>などの他の機能を上書きするために<priority>20</priority>に設定されており、繰り返し着信した場合でも常にブロックされます。
+        ]]>
+    </string>
+    <string name="verification_code">認証コード</string>
+    <string name="verification_code_regex">.*(認証|検証).*コード.*</string>
+    <string name="private_number">非通知番号</string>
+    <string name="always">常に</string>
+    <string name="sim_icon">SIMアイコン</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        「電話の状態」の権限が必要です。<br>
+        <br>
+        <b>自動</b> <br>
+        &ensp; 複数のSIMカードが使用されている場合にのみSIMアイコンを表示します。<br>
+        <br>
+        <b>常に</b> <br>
+        &ensp; 常にSIMアイコンを表示します。
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        このスイッチは、特定の通話やメッセージを待っているときに、アプリを素早く無効にするのに便利です。<br>
+        <br>
+        <minor><b>ドロップダウン クイック設定</b></minor>からも切り替えることができます。<br>
+        <br>
+        通話とSMSのスクリーニングも以下で個別に有効にする必要があります。これらは、この機能が有効になっている場合にのみ機能します。
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">スクリーニング</string>
+    <string name="custom_tile">カスタムタイル</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        <title><b>カスタム</b></title>クイック設定タイルを使用してルールをすばやく切り替えます。グローバルタイルがアプリ全体を切り替えるのに対し、このカスタムタイルは特定のルールを対象にできます。<br>
+        <br>
+        この設定は、非連絡先のブロックをすばやく切り替える方法を示しています:<br>
+        <sample>
+        &ensp; デフォルトで unknown 番号をブロックしますが、
+         STIR や API などのフィルターでスクリーニングされた状態を維持しながら、一時的に許可します。<br>
+        </sample>
+        <br>
+        この設定には、正規表現ルールとワークフローの両方が含まれます。タイルが次の状態の場合:<br>
+        &ensp; - <highlight><b>オン</b></highlight><br>
+        &emsp;  このワークフローは、通話がスクリーニングされる前に実行され、正規表現ルールを有効にします。<br>
+        <br>
+        &ensp; - <sample><b>オフ</b></sample><br>
+        &emsp;  このワークフローは決して実行されず、ルールは決して機能しません。<br>
+        <br>
+        つまり、<b>タイルがオンの場合、ルールはオンになり、その逆もまた同様です</b>。
+        ]]>
+    </string>
+    <string name="detected_sim_count">SIMカードは%s枚しか検出されていません。</string>
+    <string name="requires_min_android_ver">Android %s以降が必要です。</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        SIM 2の連絡先を許可し、それ以外をすべてブロックします。<br>
+        <br>
+        Android 12以降が必要です。<br>
+        <br>
+        これにより、SIM 2に2つのルールが追加されます。<br>
+        &ensp; - 連絡先を許可、<priority>優先度 12</priority>。<br>
+        &ensp; - その他すべてをブロック、<priority>優先度 11</priority>。これにより、繰り返し着信などの設定が上書きされ、繰り返されても常にブロックされます。
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">SIM 2の連絡先以外</string>
+    <string name="sim_2_contacts">SIM 2の連絡先</string>
+</resources>

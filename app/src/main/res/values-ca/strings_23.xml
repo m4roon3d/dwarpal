@@ -1,0 +1,135 @@
+<resources>
+    <string name="workflow_actions">Accions</string>
+    <string name="work_state_template">Estat: %s</string>
+    <string name="stop_reason_template">Motiu d\'aturada: %s</string>
+    <string name="any">Qualsevol</string>
+    <string name="sim_card">Targeta SIM</string>
+    <string name="sim_slot_template">SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        Aplica aquesta regla a totes les SIM o només a la SIM seleccionada. <br>
+        <br>
+        No cal canviar això si només utilitzes una targeta SIM o no necessites distingir entre diverses SIM. <br>
+        <br>
+        Requereix Android 12+.
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        No cal canviar això si només utilitzes una targeta SIM o no necessites distingir entre diverses SIM. <br>
+        <br>
+        Quan s\'estableix com a \"Qualsevol\", es comprovaran totes les regles, i totes les configuracions de SIM per regla seran ignorades. <br>
+        Quan se selecciona una SIM, la trucada/SMS se simularà a la SIM seleccionada. <br>
+        <br>
+        Requereix Android 12+.
+        ]]>
+    </string>
+    <string name="missing_permission">El permís %s és necessari però no s\'ha concedit.</string>
+    <string name="copy_verification_code_regex">codi.*?(\\d+)</string>
+    <string name="foreign_number">Número Estranger</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        Permet SMS que continguin \"codi de verificació\" o \"codi de validació\".
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        Extreu els dígits després de la paraula \"codi\". <br>
+        <br>
+        Aquesta expressió regular no cal que sigui molt estricta, ja que el missatge ja ha estat filtrat per les regles d\'SMS.
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        Bloqueja totes les trucades internacionals excepte les del teu propi país amb l\'expressió regular <error><b>\\+(?!39).*</b></error>,
+          les trucades que passin aquesta regla no seran permeses immediatament, es comprovaran amb altres regles. <br>
+        <br>
+        <warn>Canvia</warn> <b>39</b> pel teu codi de país. <br>
+        <br>
+        <b>Desglossament de l\'expressió regular</b> <br>
+        &ensp; - L\'indicador de regex <b>Número brut</b> preserva el <b>+</b> inicial, en cas contrari, s\'eliminarà abans de comprovar-ho. <br>
+        &ensp; - <error><b>\\+(?!39)</b></error> coincideix amb qualsevol número que comenci amb <b>+</b> que no estigui seguit de <b>39</b> (números estrangers). <br>
+        <br>
+        <b>Consell</b><br>
+        Si reps trucades internacionals de contactes, augmenta la prioritat dels Contactes a més de 20 per anul·lar aquesta regla.
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        També coneguts com a <b>Número desconegut</b> o <b>Número buit</b>, són cadenes buides que
+         es poden coincidir amb qualsevol de les següents: <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; un camp de regex <error>buit</error>. <br>
+        <br>
+        La <priority>prioritat</priority> s\'estableix a <priority>20</priority> per anul·lar altres funcions com la <b>Trucada repetida</b>,
+        de manera que sempre es bloquegen encara que es repeteixin.
+        ]]>
+    </string>
+    <string name="verification_code">Codi de Verificació</string>
+    <string name="verification_code_regex">.*(verificació|validació).*codi.*</string>
+    <string name="private_number">Número Privat</string>
+    <string name="always">Sempre</string>
+    <string name="sim_icon">Icona SIM</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        Requereix el permís \"Estat del telèfon\". <br>
+        <br>
+        <b>Automàtic</b> <br>
+        &ensp; Només mostra les icones de la SIM quan s\'utilitzen diverses targetes SIM. <br>
+        <br>
+        <b>Sempre</b> <br>
+        &ensp; Sempre mostra les icones de la SIM.
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        Aquest interruptor serveix per deshabilitar ràpidament l\'aplicació, útil quan esperes una trucada o un missatge en particular. <br>
+        <br>
+        També pots activar-lo/desactivar-lo des de la <minor><b>Configuració ràpida desplegable</b></minor>. <br>
+        <br>
+        El filtratge de trucades i SMS també s\'ha d\'activar per separat a continuació, només funcionen quan aquest està activat.
+        ]]>
+    </string>
+    <string name="mms">MMS</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">Filtratge</string>
+    <string name="custom_tile">Rajola personalitzada</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        Activa o desactiva ràpidament les regles utilitzant la rajola de Configuració Ràpida <title><b>Personalitzada</b></title>. Mentre la rajola global activa/desactiva tota l\'aplicació,
+         aquesta rajola personalitzada pot orientar-se a regles específiques. <br>
+        <br>
+        Aquesta configuració demostra com activar o desactivar ràpidament el bloqueig de no-contactes: <br>
+        <sample>
+        &ensp; Bloqueja números desconeguts per defecte,
+         però permet-los temporalment mentre es mantenen filtrats per filtres com STIR i API.<br>
+        </sample>
+        <br>
+        Aquesta configuració implica tant una regla de regex com un flux de treball. Quan la rajola està: <br>
+        &ensp; - <highlight><b>Activada</b></highlight> <br>
+        &emsp;  Aquest flux de treball s\'executarà abans que es filtrin les trucades, habilitarà la regla de regex. <br>
+        <br>
+        &ensp; - <sample><b>Desactivada</b></sample> <br>
+        &emsp;  Aquest flux de treball mai s\'executarà, la regla mai funcionarà. <br>
+        <br>
+        En resum, <b>quan la rajola està activada, la regla està activada, i viceversa</b>.
+        ]]>
+    </string>
+    <string name="detected_sim_count">Només s\'ha detectat %s targeta SIM.</string>
+    <string name="requires_min_android_ver">Requereix Android %s o superior.</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        Permet els contactes de la SIM 2 i bloqueja tota la resta. <br>
+        <br>
+        Requereix Android 12+. <br>
+        <br>
+        Això afegirà dues regles per a la SIM 2: <br>
+        &ensp; - Permetre contactes, <priority>prioritat 12</priority>. <br>
+        &ensp; - Bloquejar tota la resta, <priority>prioritat 11</priority>.
+        Això anul·la configuracions com Trucada Repetida, de manera que sempre es bloquejaran encara que es repeteixin.
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">No-contactes de la SIM 2</string>
+    <string name="sim_2_contacts">Contactes de la SIM 2</string>
+</resources>

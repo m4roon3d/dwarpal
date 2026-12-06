@@ -1,0 +1,94 @@
+<resources>
+    <string name="perm_write_settings">كتابة الإعدادات</string>
+    <string name="ringtone">نغمة الرنين</string>
+    <string name="call_to_test_ringtone">قم بإجراء مكالمة فعلية لاختبار نغمة الرنين.</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        تعيين نغمات رنين مختلفة للمكالمات المسموح بها بواسطة ميزات مختلفة.
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        استهدف قاعدة تعبير نمطي (regex) واحدة أو أكثر حسب الوصف. <br>
+        <br>
+        على سبيل المثال، لتطبيق هذا فقط على قاعدة التعبير النمطي <sample><b>العمل</b></sample>،
+        أدخل <sample><b>العمل</b></sample> هنا. <br>
+        <br>
+        انقر فوق <title>الأيقونة البادئة</title> لتحديد القواعد بدلاً من كتابة أوصافها يدويًا.
+    ]]>
+    </string>
+
+    <string name="custom">مخصص</string>
+    <string name="quick_tile">مربع الإعدادات السريعة</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        ربط سير عمل بمربع إعدادات سريعة. عند تلقي مكالمة واردة، سيتم تنفيذ سير العمل
+         إذا كان المربع نشطًا. <br>
+        <br>
+        يمكن استخدام هذا لتعديل الإعدادات بسرعة، ستحدث التغييرات مؤقتًا في الذاكرة ولن
+        تستمر في التكوين. <br>
+        <br>
+        <b>على سبيل المثال:</b> <br>
+        استخدم مربعًا لتمكين/تعطيل قاعدة تعبير نمطي، الإعداد كالتالي: <br>
+        - مربع الإعدادات السريعة <br>
+        - البحث عن القواعد <br>
+        - تعديل القواعد <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">مربع الإعدادات السريعة المخصص نشط.</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        خصص نغمة الرنين لقاعدة تعبير نمطي، وسيتم تشغيل نغمة الرنين المحددة عندما تكون المكالمة
+        مسموح بها بموجب هذه القاعدة. <br>
+        <br>
+        <b>حالة الاستخدام:<b> <br>
+        <sample>
+        &ensp; تعيين نغمات رنين مختلفة لجهات اتصال معينة، أو نطاقات أرقام، أو مكالمات متكررة.
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">الإعداد عن بعد</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        تكوين التطبيق عن بعد لكبار السن. <br>
+        <br>
+        <b>كيف يعمل:</b> <br>
+        يقوم سير العمل هذا تلقائيًا بتنزيل وتطبيق ملف نسخ احتياطي من عنوان URL محدد كل يوم. <br>
+        عندما تريد تحديث شيء عن بعد، ما عليك سوى تحميل ملف نسخ احتياطي جديد، وسيتم تطبيقه تلقائيًا. <br>
+        <br>
+        <b>نصيحة:</b> <br>
+        يمكنك استضافة ملف النسخ الاحتياطي على GitHub.
+    ]]>
+    </string>
+    <string name="replace_this">استبدل هذا</string>
+    <string name="tag_name">اسم الوسم</string>
+    <string name="parse_type">نوع التحليل</string>
+    <string name="failed_to_parse_tag">فشل تحليل الوسم.</string>
+    <string name="tag_generated">تم إنشاء وسم مخصص: %s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        يجب ألا يبدأ اسم الوسم بـ {، لا داعي لإضافة القوس المتعرج.
+    ]]>
+    </string>
+    <string name="retry">إعادة المحاولة</string>
+    <string name="retry_attempt">جاري إعادة المحاولة (المحاولة %s/%s)...</string>
+    <string name="retry_times">عدد مرات إعادة المحاولة</string>
+    <string name="retry_delay_millis">تأخير إعادة المحاولة (بالمللي ثانية)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        قم بتنزيل أرقام المكالمات المزعجة من <a href="%s">لقطة</a> %s واستيرادها إلى قاعدة البيانات المحلية. <br>
+        <br>
+        تعمل سير العمل يوميًا، حيث تقوم بتنزيل مجموعة البيانات الكاملة لمدة 90 يومًا في التشغيل الأول، ثم تقوم بإجراء تحديثات تراكمية فقط في التشغيلات اللاحقة. <br>
+        <br>
+        <warn><b>ملاحظة:</b></warn> <br>
+        <sample>&ensp; عادةً ما يتم تحديث مجموعة البيانات كل يوم عمل تقريبًا عند الظهر بتوقيت شرق الولايات المتحدة. </sample><br>
+        <br>
+        لذلك يتم جدولتها في الساعة 18:00، حيث من المتوقع أن تكون مجموعة البيانات متاحة بحلول ذلك الوقت. <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        العمود المطلوب %s مفقود. يمكنك استخدام الرأس %s لعمود رقم الهاتف، أو تعيين رأس موجود
+        إلى %s في \"تحليل CSV\".
+    </string>
+</resources>

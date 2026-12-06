@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        Asegúrate de <error><b>desactivar as notificacións da aplicación de SMS</b></error> na configuración do sistema
+         para evitar notificacións dobres. <br>
+        <br>
+        Se a aplicación de SMS forza o permiso de notificación, podes mantelo concedido
+         e desactivar todas as <b>canles de notificación</b> no seu lugar.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        Para SMS, esta aplicación encárgase das notificacións de SMS, só as filtra, as mensaxes de spam
+         seguirán presentes na aplicación de SMS. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>Nome do Chamador</b></title>:<br>
+        &ensp; A expresión regular coincidirá co nome de visualización do chamador (CNAP). <br>
+        <br>
+        No rexistro do historial de chamadas, o nome do chamador aparecerá despois do número de teléfono entre parénteses se existe, como: <br>
+        &ensp; <sample>12345 (Nome de Visualización)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">Nome do Chamador</string>
+    <string name="caller_name_rule">Regra do Nome do Chamador</string>
+    <string name="filter">Filtro</string>
+    <string name="geolocation">Localización Xeográfica</string>
+    <string name="geolocation_rule">Regra de Localización Xeográfica</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>Localización Xeográfica</b></title>:<br>
+        &ensp; O regex coincidirá coa localización xeográfica do number. <br>
+        <br>
+        &ensp; Isto basease na biblioteca de Google <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         unha base de datos offline que fornece información xeográfica para phone numbers. <br>
+        <br>
+        Por exemplo: <br>
+        &ensp; Bloquea números de <no_translate><sample>San Francisco, CA</sample></no_translate> coa regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">Mostrar/Ocultar</string>
+    <string name="allowed_records">Rexistros Permitidos</string>
+    <string name="blocked_records">Rexistros Bloqueados</string>
+    <string name="non_local_number">Número non local</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        Bloquea as chamadas non locais. As chamadas locais non se permiten explicitamente aquí; outras regras xestiónanas ou permítense de forma predeterminada. <br>
+        <br>
+        Substitúe <sample>Milan</sample> pola túa zona real. <br>
+        <br>
+        A sintaxe <error>(?!Milan$).*</error> significa: <br>
+        &ensp; Coincide con calquera texto que non sexa <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

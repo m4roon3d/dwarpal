@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">Basis Data</string>
+    <string name="total">Total</string>
+    <string name="replace_from">Dari</string>
+    <string name="replace_to">Ke</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Nomor-nomor dalam basis data ini akan diblokir.<br>
+        <br>
+        Anda dapat mengintegrasikan basis data publik apa pun, atau bahkan beberapa basis data, Anda juga dapat mengimpor nomor dari berkas lokal.<br>
+        <br>
+        Lihat bagian \"Otomatisasi\" di bawah untuk cara menjadwalkan tugas impor otomatis.<br>
+        <br>
+        Ini berlaku untuk panggilan dan pesan SMS.<br>
+        <br>
+        <priority><b>Prioritas Default: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Nomor spam di basis data akan kedaluwarsa setelah N hari, catatan yang kedaluwarsa akan dihapus secara otomatis.<br>
+        <br>
+        Ketika dinonaktifkan, nomor tidak akan pernah dihapus secara otomatis.
+        ]]>
+    </string>
+    <string name="customize">Sesuaikan</string>
+    <string name="workflow">Alur kerja</string>
+    <string name="workflows">Alur kerja</string>
+    <string name="automation">Otomatisasi</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Alur kerja dapat digunakan untuk menjalankan tugas secara otomatis, dapat dipicu oleh jadwal atau peristiwa. <br>
+        <br>
+        Terdapat preset untuk pengaturan cepat, Anda juga dapat membuatnya dari awal, atau mengimpor dari json yang dibagikan dari pengguna lain.<br>
+        <br>
+        Tips:<br>
+        <b>Tekan lama</b> alur kerja untuk melihat menu konteks. Alur kerja berbasis waktu juga akan menampilkan log eksekusi terakhir dan waktu berjalan berikutnya.
+        ]]>
+    </string>
+    <string name="manual">Manual</string>
+
+    <string name="bot_preset_auto_backup">Cadangkan Otomatis</string>
+
+    <string name="action_prune_history_record">Pangkas Riwayat</string>
+    <string name="action_http_request">Permintaan HTTP</string>
+    <string name="action_prune_database">Pangkas Basis Data</string>
+    <string name="action_backup_export">Ekspor Cadangan</string>
+    <string name="action_backup_import">Impor Cadangan</string>
+    <string name="action_read_file">Baca Berkas </string>
+    <string name="action_write_file">Tulis Berkas</string>
+    <string name="action_import_to_spam_db">Impor ke Basis Data Spam</string>
+    <string name="action_modify_rules_placeholder">
+        Sebuah string JSON, contoh:\n
+        {\n
+        \"flags\": 0, // Nonaktifkan aturan\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+
+    <string name="help_action_prune_database">Hapus nomor kedaluwarsa dari basis data spam.</string>
+    <string name="help_action_prune_history_records">Hapus catatan riwayat kadaluwarsa </string>
+</resources>

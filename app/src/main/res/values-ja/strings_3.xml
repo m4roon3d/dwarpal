@@ -1,0 +1,56 @@
+<resources>
+    <string name="help_sms_content_filter">
+        <![CDATA[
+        これらのルールはSMSコンテンツに適用されます。<br>
+        <br>
+        <title><b> - 典型的なパターン</b></title>:<br>
+        &ensp; - \"verification\"を含む: <highlight><b>.*verification.*</b></highlight><br>
+        &ensp; - 以下のいずれかの単語を含む: <highlight><b>.*(police|hospital|verification).*</b></highlight>
+        ]]>
+    </string>
+    <string name="help_quick_copy">
+        <![CDATA[
+        SMSメッセージまたは電話番号からコンテンツをコピーするための簡単な方法であり、認証コードや着信番号を簡単に取得できます。<br>
+        <br>
+        一致した場合、<title><b>コピー: 123456</b></title>のようなボタンが通知に表示されます。<br>
+        <br>
+        認証コードを抽出するためのサンプルルール:<br>
+        &emsp; キャプチャリンググループを使用:<br>
+        &emsp;&emsp; <highlight><b>code.*?(\\d+) </b></highlight><br>
+        &emsp; ルックアラウンドを使用する別の方法:<br>
+        &emsp;&emsp; <highlight><b>(?&lt;=code.{0,3})\\d+</b></highlight>
+        ]]>
+    </string>
+    <string name="help_apply_to_call_sms">
+        <![CDATA[
+        このルールを電話、SMS、またはその両方に有効にします。<br>
+        これらのチェックボックスをオフにすると、ルールを削除せずに無効にすることができます。
+        ]]>
+    </string>
+    <string name="help_apply_to_number_and_message">
+        <![CDATA[
+        <title><b>電話番号</b></title>がチェックされている場合、このルールは着信番号からコンテンツを抽出します。
+        たとえば、<b>(.*)</b>を使用して電話番号をコピーします。<br>
+        <br>
+        <title><b>コンテンツ</b></title>がチェックされている場合、このルールは認証コードなどのSMSメッセージ本文からコンテンツを抽出します。
+        ]]>
+    </string>
+    <string name="help_apply_to_passed_and_blocked">
+        <![CDATA[
+        <highlight><b>通過</b></highlight>がチェックされている場合、このルールは通過した通話とメッセージに適用されます。<br>
+        <br>
+        <error><b>ブロック</b></error>がチェックされている場合、このルールはブロックされた通話とメッセージに適用されます。
+        ]]>
+    </string>
+    <string name="title_rule_testing">ルールテスト</string>
+    <string name="help_test_rules">
+        <![CDATA[
+        これにより、ルールが期待どおりに設定されているかどうかを確認できます。<br>
+        <br>
+        これは単なるシミュレーションであり、実際には着信電話（またはテキストメッセージ）はポップアップしません。<br>
+        <br>
+        結果は、通知付きでここに、および履歴ログに表示されます。
+        ]]>
+    </string>
+
+</resources>

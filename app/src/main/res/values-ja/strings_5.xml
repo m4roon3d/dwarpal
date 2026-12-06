@@ -1,0 +1,96 @@
+<resources>
+    <string name="dialed_number"><short>発信番号</short></string>
+    <string name="find_apps">アプリを探す</string>
+
+    <string name="confirm_delete_all_rule">すべてのルールを削除しますか？</string>
+
+    <string name="notification">通知</string>
+    <string name="type">タイプ</string>
+
+    <plurals name="days">
+        <item quantity="one">%d 日</item>
+        <item quantity="two">%d 日</item>
+        <item quantity="few">%d 日</item>
+        <item quantity="many">%d 日</item>
+        <item quantity="other">%d 日</item>
+    </plurals>
+    <string name="min">分</string>
+    <string name="within_minutes">数分以内</string>
+    <string name="within_days">数日以内</string>
+    <string name="phone_number">電話番号</string>
+    <string name="phone_number_abbrev">番号</string>
+    <string name="sms_content">SMS コンテンツ</string>
+    <string name="regex_flags">正規表現フラグ</string>
+    <string name="off_time">オフ時間</string>
+    <string name="schedule">スケジュール</string>
+    <string name="workday">平日</string>
+    <string name="weekend">週末</string>
+    <string name="entire_day">終日</string>
+    <string name="block_type">ブロックタイプ</string>
+    <string name="for_particular_number">番号用</string>
+    <string name="help_for_particular_number">有効にすると、ルールは番号とコンテンツの両方が一致した場合にのみ適用されます。</string>
+    <string name="help_dialed">
+        <![CDATA[
+        以前に発信した電話番号からの着信を許可します。<br>
+        <br>
+        <b>オプション：</b><br>
+        <br>
+        <h6><title>- 時間範囲</title></h6>
+        &ensp; - <minor>すべての期間</minor> <br>
+        &emsp; 常に発信した番号を許可します。<br>
+        &ensp; - <minor>○日以内</minor> <br>
+        &emsp; X日前より前の通話は無視されます。<br>
+        <br>
+        <h6><title>- SMSを含める</title></h6>
+        有効にすると、その番号への短信も対象になります。<br>
+        <br>
+        <priority><b>優先度: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_recent_apps">
+        <![CDATA[
+        リスト内の任意のアプリが最近使用されていれば、すべての電話は通過します。<br>
+        <br>
+        使用例:<br>
+        <sample>
+          &ensp; レストランが閉店したため、PizzaApp の注文が即時の返金電話をトリガーします。この電話は、ここで PizzaApp が有効になっている場合に通過します。 <br>
+        </sample>
+        <br>
+        デフォルト設定 <highlight><b>5 分</b></highlight> は、アプリが 5 分以内に使用された場合、すべての電話が通過することを意味します。\"<b>使用</b>\" とは、<highlight>起動、停止、最小化、または終了</highlight> のいずれかを指します。<br>
+        <br>
+        電話にのみ適用され、テキストメッセージには適用されません。 <br>
+        <br>
+        <priority><b>Priority: 10</b></priority>
+        ]]>
+    </string>
+    <string name="help_hang_up_delay">通話を切るまでの遅延時間です。</string>
+    <string-array name="block_type_list">
+        <item>拒否</item>
+        <item>サイレンス</item>
+        <item>切断</item>
+    </string-array>
+    <string name="help_block_type">
+        <![CDATA[
+        - <title><b>拒否</b></title>: <br>
+         拒否ボタンを押すのと同じです。完全にサイレントで動作し、ロック画面はオンになりません。<br>
+        <br>
+        - <title><b>サイレンス</b></title>: <br>
+        こちら側では即座に拒否されますが、発信者側では呼び出し音が鳴り続け、不在であるかのような印象を与えます。<br>
+        <br>
+        これは、繰り返されるスパム電話を減らすのにも役立ちます。通話時間を延長することで、スパマーにとって効率を悪くし、再度の電話を思いとどまらせる可能性があります。<br>
+        <br>
+        - <title><b>切断</b></title>: <br>
+        応答してすぐに通話を切断し、留守番電話に接続されるのを防ぎます。<br>
+        <br>
+        進行中の通話中に迷惑電話を受信した場合、現在の通話を切断しないように「拒否」に切り替わります。<br>
+        <br>
+        <warn>注意</warn> ロック画面が短時間オンになることがあり、通話終了音が聞こえる場合があります（一部の電話ではこの音をミュートするオプションがあります）。<br>
+        <br>
+        - <b>遅延</b>: <br>
+        &emsp; デフォルトでは、急速な切断による誤って留守番電話への接続を防ぐため、通話が切断される前に1秒の遅延があります。<br>
+        &emsp; 通話を録音したい場合は、通話録音アプリをインストールし、それに応じて遅延を増やしてください。
+        ]]>
+    </string>
+    <string name="time_range">時間範囲</string>
+    <string name="all_time">すべての期間</string>
+</resources>

@@ -1,0 +1,130 @@
+<resources>
+    <string name="workflow_actions">操作</string>
+    <string name="work_state_template">状态：%s</string>
+    <string name="stop_reason_template">停止原因：%s</string>
+    <string name="any">任何</string>
+    <string name="sim_card">SIM 卡</string>
+    <string name="sim_slot_template">SIM %s</string>
+    <string name="help_sim_card">
+        <![CDATA[
+        将此规则应用于所有 SIM 卡或仅应用于选定的 SIM 卡。<br>
+        <br>
+        如果您只使用一张 SIM 卡，或者不需要区分多张 SIM 卡，则无需更改此设置。<br>
+        <br>
+        需要 Android 12+。
+        ]]>
+    </string>
+    <string name="help_test_sim_card">
+        <![CDATA[
+        如果您只使用一张 SIM 卡，或者不需要区分多张 SIM 卡，则无需更改此设置。<br>
+        <br>
+        当设置为“任意”时，所有规则都将被检查，所有按规则的 SIM 设置都将被忽略。<br>
+        当选择一张 SIM 卡时，呼叫/短信将在选定的 SIM 卡上模拟。<br>
+        <br>
+        需要 Android 12+。
+        ]]>
+    </string>
+    <string name="missing_permission">%s 权限是必需的，但尚未授予。</string>
+    <string name="copy_verification_code_regex">码.*?(\\d+)</string>
+    <string name="foreign_number">国际号码</string>
+    <string name="help_allow_verification_code">
+        <![CDATA[
+        允许包含“验证码”或“确认码”的短信。
+        ]]>
+    </string>
+    <string name="help_copy_verification_code">
+        <![CDATA[
+        提取“码”字后面的数字。<br>
+        <br>
+        由于消息已通过短信规则过滤，此正则表达式不需要非常严格。
+        ]]>
+    </string>
+    <string name="help_foreign_number">
+        <![CDATA[
+        使用正则表达式 <error><b>\\+(?!39).*</b></error> 阻止所有来自您本国以外的国际电话。通过此规则的电话不会立即被放行，它们将由其他规则检查。<br>
+        <br>
+        <warn>将</warn> <b>39</b> 更改为您的国家/地区代码。<br>
+        <br>
+<b>正则表达式解析</b><br>
+        &ensp; - <b>原始号码</b> 正则表达式标志保留开头的 <b>+</b>，否则，它将在检查前被删除。<br>
+        &ensp; - <error><b>\\+(?!39)</b></error> 匹配任何以 <b>+</b> 开头且后面不跟 <b>39</b> 的号码（国际号码）。<br>
+        <br>
+        <b>提示</b><br>
+        如果您从联系人收到国际来电，请将联系人优先级设置为20以上以覆盖此规则。
+        ]]>
+    </string>
+    <string name="help_private_number">
+        <![CDATA[
+        也称为 <b>未知号码</b> 或 <b>空号码</b>，它们是可以通过以下任一方式匹配的空字符串： <br>
+         &ensp; <error>.{0}</error> <br>
+         &ensp; <error>^$</error> <br>
+         &ensp; 一个 <error>空白</error> 正则表达式字段。<br>
+        <br>
+        <priority>优先级</priority> 设置为 <priority>20</priority> 以覆盖 <b>重复来电</b> 等其他功能，因此即使重复也会始终被阻止。
+        ]]>
+    </string>
+    <string name="verification_code">验证码</string>
+    <string name="verification_code_regex">.*(验证|确认).*码.*</string>
+    <string name="private_number">私人号码</string>
+    <string name="always">始终</string>
+    <string name="sim_icon">SIM 图标</string>
+    <string name="help_show_sim_icon">
+        <![CDATA[
+        需要“电话状态”权限。 <br>
+        <br>
+        <b>自动</b> <br>
+        &ensp; 仅在使用多张 SIM 卡时显示 SIM 图标。 <br>
+        <br>
+        <b>始终</b> <br>
+        &ensp; 始终显示 SIM 图标。
+        ]]>
+    </string>
+    <string name="help_screening">
+        <![CDATA[
+        此开关用于快速禁用应用，当您正在等待特定电话或消息时非常有用。 <br>
+        <br>
+        您也可以从<minor><b>下拉快速设置</b></minor>中切换它。 <br>
+        <br>
+        通话和短信筛选也需要在下方单独启用，它们仅在此功能启用时才有效。
+        ]]>
+    </string>
+    <string name="mms">彩信</string>
+    <string name="rcs">RCS</string>
+    <string name="screening">筛选</string>
+    <string name="custom_tile">自定义快捷开关</string>
+    <string name="help_custom_tile">
+        <![CDATA[
+        使用<title><b>自定义</b></title>快速设置快捷开关快速切换规则。全局快捷开关切换整个应用程序，而此自定义快捷开关可以针对特定的规则。<br>
+        <br>
+        此设置演示了如何快速切换非联系人拦截：<br>
+        <sample>
+        &ensp; 默认情况下拦截未知号码，
+         但在保留 STIR 和 API 等过滤器筛选的同时，临时允许它们来电。<br>
+        </sample>
+        <br>
+        此设置涉及正则表达式规则和工作流。当快捷开关为：<br>
+        &ensp; - <highlight><b>开启</b></highlight> <br>
+        &emsp;  此工作流将在筛选来电之前执行，它将启用正则表达式规则。<br>
+        <br>
+        &ensp; - <sample><b>关闭</b></sample> <br>
+        &emsp;  此工作流将永远不会运行，规则将永远不会生效。<br>
+        <br>
+        简而言之，<b>当快捷开关开启时，规则开启；反之亦然</b>。
+        ]]>
+    </string>
+    <string name="detected_sim_count">仅检测到 %s 张 SIM 卡。</string>
+    <string name="requires_min_android_ver">需要安卓 %s 或更高版本。</string>
+    <string name="help_sim_2_contacts">
+        <![CDATA[
+        允许 SIM 2 上的联系人，并阻止其他所有内容。 <br>
+        <br>
+        需要安卓 12 及更高版本。 <br>
+        <br>
+        这将为 SIM 2 添加两条规则： <br>
+        &ensp; - 允许联系人，<priority>优先级 12</priority>。 <br>
+        &ensp; - 阻止其他所有内容，<priority>优先级 11</priority>。这将覆盖重复呼叫等设置，因此即使重复呼叫也始终会被阻止。
+        ]]>
+    </string>
+    <string name="sim_2_non_contacts">SIM 2 非联系人</string>
+    <string name="sim_2_contacts">SIM 2 联系人</string>
+</resources>

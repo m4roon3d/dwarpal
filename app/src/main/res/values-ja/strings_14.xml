@@ -1,0 +1,100 @@
+<resources>
+    <string name="http_method">メソッド</string>
+    <string name="http_post_body">ポスト本文</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        サポートされているタグ:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">遅延</string>
+    <string name="report_number_require_call_log_permission">
+        繰り返し発信された番号や折り返し発信された番号の誤った報告を防ぐため、番号の報告には通話履歴の権限が必要です。
+    </string>
+    <string name="exclude_services">除外サービス</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        一部のアプリは追加のフォアグラウンドサービスを実行します。これらのサービス名をここに追加して除外します。<br>
+        <br>
+        サービス名を確認するには:<br>
+        &emsp; 1. そのアプリでサービスをアクティブにします。<br>
+        &emsp; 2. アクティブ化されたすべてのサービス名がここに表示されます。<br>
+        &emsp; 3. 名前をタップして追加します。<br>
+        <br>
+        コンマで区切って複数の名前を追加できます。
+        ]]>
+    </string>
+    <string name="running_services">実行中のサービス</string>
+    <string name="report_number">番号を報告</string>
+    <string name="valid_number">有効な番号</string>
+    <string name="valid_sms">有効なSMS</string>
+    <string name="fraud">詐欺</string>
+    <string name="promotional">宣伝</string>
+    <string name="survey">アンケート</string>
+    <string name="reminder">リマインダー</string>
+    <string name="action_category_config">カテゴリ設定</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                サポートされているカテゴリは次のとおりです。<br>
+                <br>
+                 - <highlight><b>{valid}</b></highlight><br>
+                &ensp; 有効な電話番号として報告し、迷惑電話としては報告しません。<br>
+                <br>
+                 - <error><b>{fraud}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{survey}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{other}</b></error><br>
+                &ensp; 上記のどのカテゴリにも当てはまらない場合に使用される、フォールバックの迷惑電話種別です。<br>
+                <br>
+                これによりタグ <title>{category}</title> が生成され、後続の HTTP リクエストで使用できます。 <br>
+                <br>
+                例えば、POST 本文: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        カテゴリ %s はアクション %s で設定されていません。API 設定で設定してください（API がこのカテゴリをサポートしている場合）。
+    </string>
+    <string name="target_text">ターゲットテキスト</string>
+    <string name="match_found">一致が見つかりました</string>
+    <string name="match_not_found">一致が見つかりませんでした</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        これは、他のルールを除外して、この正規表現がテキストに一致するかどうかをテストするためだけです。<br>
+        すべてのルールに対してテストするには、代わりに右下隅にあるフローティングテストボタンを使用してください。
+        ]]>
+    </string>
+    <string name="allow">許可</string>
+    <string name="block">ブロック</string>
+    <string name="seconds_short">秒</string>
+    <string name="within_seconds">以内</string>
+    <string name="sms_alert"><short>SMS警告</short></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        一部のサービスでは、電話がかかってくることを知らせるために、通常は1分以内にテキストメッセージが送信されます。<br>
+        <br>
+        たとえば、次のようなSMSメッセージがあります。<br>
+        &ensp; <sample>[サービス名] お電話します…、お気軽にお答えください。</sample><br>
+        <br>
+        このようなメッセージの正規表現は次のようになります。<br>
+        &ensp; <highlight><b>.*please.*answer.*</b></highlight> <br>
+        <br>
+        デフォルト設定の<highlight><b>120秒</b></highlight>は、そのようなメッセージを受信した後、次の2分間はすべての通話が許可されることを意味します。<br>
+        <br>
+        通常のSMSとフラッシュSMS（クラス0 SMS）の両方で機能します。<br>
+        <br>
+        グローバルSMSスクリーニングを有効にしていなくても動作します。<br>
+        <br>
+        <priority><b>優先順位：10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">ワイルドカード `*` がドットの前に使用されています。`.*` の意図ですか？</string>
+    <string name="import_as">インポート先</string>
+</resources>

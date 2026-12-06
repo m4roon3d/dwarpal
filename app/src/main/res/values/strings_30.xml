@@ -1,0 +1,97 @@
+<resources>
+    <string name="history_logs">History Logs</string>
+    <string name="repeat">Repeat</string>
+    <string name="repeat_interval_min">Repeat Interval (Min)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        Repeats until acknowledged so you never miss important notifications. <br>
+        <br>
+        <warn>Note</warn> <br>
+        It wakes up the phone repeatedly and can cause more battery consumption.
+        ]]>
+    </string>
+    <string name="schedule_alarm">Schedule Alarm</string>
+    <string name="search_engine">Search Engine</string>
+    <string name="search_online">Search Online</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; The incoming number
+        ]]>
+    </string>
+    <string name="sending_request">Sending request…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        Enable auto-reporting exclusively for specific regex rules by matching against their rule <highlight><b>descriptions</b></highlight>. <br>
+        <br>
+        Example: <br>
+        &ensp; Rule 1: <error>.*won.*claim.*</error> <br>
+        &emsp; Description: <highlight><b>scam</b></highlight> <br>
+        &ensp; Rule 2: <error>.*balance.*bank.*</error> <br>
+        &emsp; Description: <highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; Setting this filter to <minor><b>scam</b></minor> ensures only calls blocked by rule 1 get auto-reported. <br>
+        <br>
+        The default setting <minor><b>.*</b></minor> enables auto-reporting for calls blocked by any regex rule. <br>
+        <br>
+        Tip: <br>
+        This is a regex field, match multiple rules using a pattern like <minor>(scam|ads|political)</minor>.
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        Logs are saved only for workflows with the <highlight>Schedule</highlight> trigger type.
+        ]]>
+    </string>
+    <string name="api_tokens">API Tokens</string>
+    <string name="local_ai">Local AI</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        Manually classify some SMS messages to train your own spam filter, works completely locally. <br>
+        <br>
+        Algorithm: Complement Naive Bayes. <br>
+        <br>
+        <priority><b>Priorities:</b></priority> <br>
+        &ensp; <priority><b>1</b></priority> for <highlight>allowing</highlight> <br>
+        &ensp; <priority><b>-1</b></priority> for <error>blocking</error> <br>
+        These default values are lower than filters like
+          <highlight>Contacts</highlight>(<priority><b>10</b></priority>) and <error>Regex Rules</error>(<priority><b>0</b></priority>),
+        which take precedence due to their higher reliability.
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        Train on at least 10 messages, including at least 1 <highlight>ham</highlight>(non-spam) message(e.g., an OPT). The more samples you train it on, the more accurate it will be. <br>
+        <br>
+        <minor><b>Training</b></minor> <br>
+        <br>
+        1. It shows about 1000 recent SMS records from unknown numbers,
+          messages from contacts are excluded since they are always allowed. <br>
+        <br>
+        2. Swipe some records to train the model. <br>
+        &emsp;  Swipe <error>left</error> - mark as <error>spam</error> <br>
+        &emsp;  Swipe <highlight>right</highlight> - mark as <highlight>ham</highlight> <br>
+        &emsp;  <sample>Tap</sample> it - unmark <br>
+        &ensp; Each swipe trains the model immediately, the <b>border color</b> indicates its classification. <br>
+        <br>
+        3. Tap the <highlight><b>Test</b></highlight> button, all messages will be classified by the trained model. <br>
+        <br>
+        4. Review their <b>text color</b>. If any are incorrect, try training more samples. <br>
+        &ensp; Numbers like <sample>0.5000</sample> are spam probabilities.
+        ]]>
+    </string>
+    <string name="spam">Spam</string>
+    <string name="ham">Ham</string>
+    <string name="unlabeled">Unlabeled</string>
+    <string name="search">Search</string>
+    <string name="train_it_first">Model not trained yet, train it first.</string>
+    <string name="training">Training</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        This will permanently delete the trained model and <error><b>ALL manual classifications</b></error>.<br>
+        <br>
+        Proceed?
+        ]]>
+    </string>
+    <string name="conflicts">Conflicts</string>
+</resources>

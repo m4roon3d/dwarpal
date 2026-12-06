@@ -1,0 +1,112 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        استعلم عن الرقم الوارد عبر الإنترنت في الوقت الحقيقي. <br>
+        <br>
+        سيتم الاستعلام عن عدة نقاط نهاية API في وقت واحد، وسيتم استخدام النتيجة الأولى المستلمة وتجاهل جميع النتائج اللاحقة. <br>
+        <br>
+        لديه أدنى أولوية بشكل افتراضي، مما يعني أنه سيُفعَّل فقط بعد أن يجتاز المكالمة جميع القواعد المحلية.<br>
+        <br>
+        <priority><b>الأولوية الافتراضية: -1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query"><translate>استعلام فوري</translate></string>
+    <string name="query"><translate>استعلام</translate></string>
+    <string name="negative_identifier"><translate>معرف سلبي</translate></string>
+    <string name="hint_negative_identifier">
+        مثال: (\"valid\":false)
+    </string>
+    <string name="help_negative_identifier">
+        <translate>سيتم تحديده كرقم رسائل مزعجة إذا تم العثور على نمط regex هذا في النتيجة.</translate>
+    </string>
+    <string name="positive_identifier"><translate>معرف إيجابي</translate></string>
+    <string name="hint_positive_identifier">
+        مثال: (\"valid\":true)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        <translate>سيتم تحديده كرقم غير مزعج إذا تم العثور على نمط regex هذا في النتيجة، وهو اختياري.</translate><br>
+        <br>
+        <translate>عادةً ما يكون هذا <b>غير ضروري</b>، حيث سيقوم بعض مزودي واجهة برمجة التطبيقات بتحديد الأرقام غير المعروفة على أنها غير مزعجة،</translate>
+        <translate>استخدم هذا فقط عندما تكون واجهة برمجة التطبيقات دقيقة حقًا.</translate>
+        ]]>
+    </string>
+    <string name="category_identifier"><translate>معرف الفئة</translate></string>
+    <string name="hint_category_identifier">
+        مثال: \"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        استخرج <title>الفئة</title> من نتيجة الاستعلام لعرضها في الإشعار وسجل التاريخ. (اختياري)<br>
+        <br>
+        على سبيل المثال، لنتيجة الاستعلام هذه: <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        استخرجها باستخدام: <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result"><translate>تحليل النتيجة</translate></string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        <translate>قم بتحليل نتيجة الاستعلام، وسيتم تحديد الرقم على أنه رسالة مزعجة إذا كانت النتيجة تحتوي على نمط regex معين.</translate><br>
+        <br>
+        <translate>يمكن استخدام regex إضافي لاستخراج فئة الرسائل المزعجة. (اختياري)</translate>
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number"><translate>تحليل الرقم</translate></string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        <translate>سيتم تحليل رقم المكالمة الواردة إلى علامات مختلفة:</translate><br>
+        <br>
+        %s
+        <br>
+        <translate>يمكن استخدام هذه العلامات في طلبات HTTP اللاحقة.</translate><br>
+        ]]>
+    </string>
+    <string name="content_filter"><translate>تصفية المحتوى</translate></string>
+    <string name="help_content_filter">
+        <translate><![CDATA[
+        على الرغم من أن قواعد الرسائل القصيرة قد صفت هذا المحتوى بالفعل، يمكنك استخدام هذا المصفية الإضافية لتضييقه أكثر.
+        ]]></translate>  
+    </string>
+    <string name="action_parse_incoming_sms"><translate>تحليل الرسائل القصيرة</translate></string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        سيتم تحليل الرسالة القصيرة الواردة إلى العلامات التالية للاستخدام في الخطوات اللاحقة: <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; محتوى الرسالة القصيرة
+        ]]>
+    </string>
+    <string name="query_api"><translate>واجهة برمجة تطبيقات الاستعلام</translate></string>
+    <string name="report_api"><translate>واجهة برمجة تطبيقات الإبلاغ</translate></string>
+    <string name="number_filter"><translate>تصفية الأرقام</translate></string>
+    <string name="help_number_filter">
+        <![CDATA[
+        <translate>تدعم بعض خدمات واجهة برمجة التطبيقات الأرقام الدولية فقط، بينما يدعم البعض الآخر الأرقام المحلية فقط.</translate><br>
+        <br>
+        <translate>يقوم هذا regex بتصفية الأرقام وفقًا لذلك، وسيتم تخطي فحص الأرقام الواردة التي لا تتطابق مع regex هذا.</translate><br>
+        <br>
+        <translate>- تحقق فقط من <b>الأرقام الدولية</b>:</translate><br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        <translate>- تحقق فقط من <b>الأرقام المحلية</b>:</translate><br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        <translate>- تحقق من <b>أي رقم</b>:</translate><br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="skip_for_testing"><translate>تخطى للاختبار.</translate></string>
+    <string name="allowed_by"><translate>مسموح به من قبل: %s</translate></string>
+    <string name="blocked_by_template"><translate>محظور من قبل: %s</translate></string>
+    <string name="android_ver_lower_than_11"><translate>إصدار Android أقل من 11، تخطي.</translate></string>
+</resources>

@@ -1,0 +1,60 @@
+<resources>
+    <string name="warning_double_sms">
+        <![CDATA[
+        ודא <error><b>לכבות את ההתראות של אפליקציית ההודעות</b></error> בהגדרות המערכת
+         כדי למנוע כפילויות בהתראות. <br>
+        <br>
+        אם אפליקציית ההודעות אוכפת הרשאת התראות, באפשרותך להשאיר אותה מוענקת
+         ולכבות את כל <b>ערוצי ההתראות</b> במקום זאת.
+        ]]>
+    </string>
+    <string name="help_enable_for_sms">
+        <![CDATA[
+        עבור הודעות SMS, אפליקציה זו משתלטת על התראות ה-SMS, היא רק מסננת אותן, הודעות ספאם
+         עדיין יהיו נוכחות באפליקציית ההודעות. <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="help_regex_mode_caller_name">
+        <![CDATA[
+        <title><b>שם מתקשר</b></title>:<br>
+        &ensp; הביטוי הרגולרי יותאם לשם התצוגה של המתקשר (CNAP). <br>
+        <br>
+        ביומן היסטוריית השיחות, שם המתקשר יופיע אחרי מספר הטלפון בסוגריים אם קיים, כך: <br>
+        &ensp; <sample>12345 (שם תצוגה)</sample> <br>
+        ]]>
+    </string>
+    <string name="caller_name">שם מתקשר</string>
+    <string name="caller_name_rule">כלל שם מתקשר</string>
+    <string name="filter">סינון</string>
+    <string name="geolocation">מיקום גאוגרפי</string>
+    <string name="geolocation_rule">כלל מיקום גאוגרפי</string>
+    <string name="help_regex_mode_geolocation">
+        <![CDATA[
+        <title><b>מיקום גאוגרפי</b></title>:<br>
+        &ensp; הביטוי הרגולרי יתאים למיקום הגאוגרפי של המספר. <br>
+        <br>
+        &ensp; זה מסתמך על הספרייה של Google <a href="https://github.com/google/libphonenumber">libphonenumber</a>,
+         מסד נתונים לא מקוון שמספק מידע גאוגרפי עבור מספרי טלפון. <br>
+        <br>
+        לדוגמה: <br>
+        &ensp; חסום מספרים מ-<no_translate><sample>San Francisco, CA</sample></no_translate> עם regex <no_translate><error>san fr.*</error></no_translate> <br>
+        ]]>
+    </string>
+    <string name="label_value_pair">%s: %s</string>
+    <string name="show_hide">הצג/הסתר</string>
+    <string name="allowed_records">רשומות מורשות</string>
+    <string name="blocked_records">רשומות חסומות</string>
+    <string name="non_local_number">מספר לא מקומי</string>
+    <string name="help_regex_preset_non_local_number">
+        <![CDATA[
+        חסום שיחות שאינן מקומיות. שיחות מקומיות אינן מורשות כאן במפורש; הן מטופלות על ידי כללים אחרים או מורשות כברירת מחדל. <br>
+        <br>
+        החלף את <sample>Milan</sample> באיזורך האמיתי. <br>
+        <br>
+        התחביר <error>(?!Milan$).*</error> אומר: <br>
+        &ensp; התאם כל טקסט שאינו <error>Milan</error>.
+        ]]>
+    </string>
+</resources>

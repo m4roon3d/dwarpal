@@ -1,0 +1,112 @@
+<resources>
+    <string name="help_instant_query">
+        <![CDATA[
+        Query nomor masuk secara daring secara waktu nyata. <br>
+        <br>
+        Beberapa endpoint API akan dipanggil secara bersamaan, dengan hasil pertama yang diterima digunakan dan semua hasil selanjutnya diabaikan. <br>
+        <br>
+        Ini memiliki prioritas terendah secara default, artinya akan dipicu hanya setelah panggilan melewati semua aturan lokal.<br>
+        <br>
+        <priority><b>Prioritas Default: -1</b></priority>
+        ]]>
+    </string>
+    <string name="instant_query">Permintaan Instan</string>
+    <string name="query">Permintaan</string>
+    <string name="negative_identifier">Pengenal Negatif</string>
+    <string name="hint_negative_identifier">
+        Contoh: (\"valid\":false)
+    </string>
+    <string name="help_negative_identifier">
+        Ini akan diidentifikasi sebagai nomor spam jika pola regex ini ditemukan dalam hasil.
+    </string>
+    <string name="positive_identifier">Pengenal Positif</string>
+    <string name="hint_positive_identifier">
+        Contoh: (\"valid\":true)
+    </string>
+    <string name="help_positive_identifier">
+        <![CDATA[
+        Ini akan diidentifikasi sebagai nomor non-spam jika pola regex ini ditemukan dalam hasil, ini opsional.<br>
+        <br>
+        Biasanya ini <b>tidak diperlukan</b>, beberapa penyedia API akan mengidentifikasi nomor yang tidak dikenal sebagai bukan spam,
+        hanya gunakan ini ketika API benar-benar akurat.
+        ]]>
+    </string>
+    <string name="category_identifier">Pengenal Kategori</string>
+    <string name="hint_category_identifier">
+        Contoh: \"type\":\"(.+?)\"
+    </string>
+    <string name="help_category_identifier">
+        <![CDATA[
+        Ekstrak <title>kategori</title> dari hasil kueri untuk ditampilkan dalam notifikasi dan log riwayat. (opsional)<br>
+        <br>
+        Sebagai contoh, untuk hasil kueri ini: <br>
+        <sample>
+        { <br>
+          &ensp; \"type\": \"MARKETING\", <br>
+          &ensp;  … <br>
+        } <br>
+        </sample>
+        <br>
+        Ekstrak dengan: <br>
+        &ensp; <sample>\"type\": \"(.+?)\"</sample> <br>
+        ]]>
+    </string>
+    <string name="action_parse_query_result">Urai Hasil</string>
+    <string name="help_action_parse_query_result">
+        <![CDATA[
+        Mengurai hasil permintaan, nomor akan diidentifikasi sebagai spam jika hasilnya mengandung pola regex tertentu.<br>
+        <br>
+        Regex tambahan dapat digunakan untuk mengekstrak kategori spam. (opsional)
+        ]]>
+    </string>
+    <string name="action_parse_incoming_number">Uraikan Nomor</string>
+    <string name="help_action_parse_incoming_number">
+        <![CDATA[
+        Nomor panggilan masuk akan diuraikan menjadi beberapa tag yang berbeda:<br>
+        <br>
+        %s
+        <br>
+        Tag-tag ini dapat digunakan dalam permintaan HTTP berikutnya.<br>
+        ]]>
+    </string>
+    <string name="content_filter">Penyaring Konten</string>
+    <string name="help_content_filter">
+        <![CDATA[
+        Meskipun aturan SMS sudah menyaring konten ini, Anda dapat menggunakan filter tambahan ini untuk mempersempitnya lebih lanjut.
+        ]]>  
+    </string>
+    <string name="action_parse_incoming_sms">Uraikan SMS</string>
+    <string name="help_action_parse_incoming_sms">
+        <![CDATA[
+        Pesan SMS masuk akan diuraikan ke tag berikut untuk digunakan dalam langkah-langkah selanjutnya: <br>
+        <br>
+        %s
+        <br>
+        - <title><b>{sms_content}</b></title> <br>
+        &ensp; Isi SMS
+        ]]>
+    </string>
+    <string name="query_api">Permintaan API</string>
+    <string name="report_api">Laporkan API</string>
+    <string name="number_filter">Penyaring Nomor</string>
+    <string name="help_number_filter">
+        <![CDATA[
+        Beberapa layanan API hanya mendukung nomor internasional, sementara beberapa layanan lainnya hanya mendukung nomor domestik.<br>
+        <br>
+        Regex ini menyaring angka yang sesuai, angka masuk yang tidak sesuai dengan regex ini akan dilewatkan pemeriksaannya.<br>
+        <br>
+        - Hanya memeriksa <b>nomor-nomor internasional</b>:<br>
+        &ensp; <highlight><b>\\+.*</b></highlight><br>
+        <br>
+        - Hanya memeriksa <b>nomor-nomor domestik</b>:<br>
+        &ensp; <highlight><b>0{1,2}.*</b></highlight><br>
+        <br>
+        - Periksa <b>angka apa pun</b>:<br>
+        &ensp; <highlight><b>.*</b></highlight>
+        ]]>
+    </string>
+    <string name="skip_for_testing">Lewati untuk pengujian.</string>
+    <string name="allowed_by">Diizinkan oleh: %s</string>
+    <string name="blocked_by_template">Diblokir oleh: %s</string>
+    <string name="android_ver_lower_than_11">Versi Android lebih rendah dari 11, lewati.</string>
+</resources>

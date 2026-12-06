@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Вибачте, програма зазнала збою. <br>
+        <br>
+        Будь ласка, скопіюйте наведений нижче вміст і повідомте про цю проблему на GitHub,
+        видаліть будь-яку конфіденційну інформацію перед повідомленням.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Нд</item>
+        <item>Пн</item>
+        <item>Вт</item>
+        <item>Ср</item>
+        <item>Чт</item>
+        <item>Пт</item>
+        <item>Сб</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        Підтвердити видалення <error>всіх</error> записів?
+        ]]>
+    </string>
+    <string name="expiry">Термін дії</string>
+    <string name="days">Дні</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Якщо ввімкнено, вміст SMS також буде записано в базу даних і відображено в цьому списку, його не буде записано в базу даних, якщо вимкнено.
+        ]]>
+    </string>
+
+
+
+    <string name="language">Мова</string>
+    <string name="help_language">
+        <![CDATA[
+            Переклади генеруються за допомогою ШІ, виправлення вітаються.
+        ]]>
+    </string>
+    <string name="repeated_call">Повторний дзвінок</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Дозволити повторні дзвінки. <br>
+        <br>
+        За замовчуванням другий дзвінок протягом <highlight><b>5 хвилин</b></highlight> буде дозволений. <br>
+        <br>
+        <b>Опції:</b><br>
+        <br>
+        - <title><b>Макс. інтервал</b></title> <br>
+        Тільки дзвінки в цей проміжок часу вважаються повторними. <br>
+        <br>
+        - <title><b>Мін. інтервал</b></title> <br>
+        Якщо номер зателефонує знову швидше, ніж через цей інтервал, дзвінок буде проігноровано. Спам-боти зазвичай передзвонюють миттєво, у цьому випадку збільште це значення. Встановлення режиму блокування «Беззвучний» також може допомогти, деталі дивіться в підказці. <br>
+        <br>
+        - <title><b>К-сть повторів</b></title> <br>
+        Мінімальна кількість повторів. <br>
+        Наприклад: <br>
+        <sample>
+        Якщо встановлено значення 2, дзвінок має повторитися двічі. Загалом знадобиться три дзвінки: <br>
+         &ensp; - ігнорувати <br>
+         &ensp; - ігнорувати <br>
+         &ensp; - дозволити <br>
+        </sample>
+        <br>
+        - <title><b>Включаючи SMS</b></title> <br>
+        Якщо увімкнено, отримання SMS-повідомлень з цього номера також враховується. <br>
+        <br>
+        <priority><b>Пріоритет: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Макс. інтервал (хв)</string>
+    <string name="min_interval_sec">Мін. інтервал (сек)</string>
+    <string name="repeat_times">К-сть повторів</string>
+    <string name="call_repeated_too_soon">Минуло лише %s мілісекунд з останнього дзвінка з цього номера, необхідний мінімум — %s мілісекунд, ігнорувати.</string>
+    <string name="about">Про</string>
+    <string name="version">Версія</string>
+    <string name="source_code">Вихідний код</string>
+    <string name="dismiss">Відхилити</string>
+    <string name="warning_running_in_work_profile">
+        Цей додаток може працювати неправильно в робочому профілі, встановіть його в головний профіль замість цього.
+    </string>
+    <string-array name="import_csv_type">
+        <item>Імпорт .csv як одне правило</item>
+        <item>Імпорт .csv як кілька правил</item>
+    </string-array>
+    <string name="open_settings">Відкрити налаштування</string>
+    <string name="remove_from_db">Видалити з бази</string>
+    <string name="copy_number">Скопіювати номер</string>
+    <string name="add_to_regex_rule">Додати до правила виразу</string>
+    <string name="edit_regex_rule">Змінити regex</string>
+    <string name="add_to_db">Додати в базу</string>
+</resources>

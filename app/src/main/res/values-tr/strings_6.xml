@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Üzgünüz, uygulama çöktü. <br>
+        <br>
+        Lütfen aşağıdaki içeriği kopyalayın ve bu sorunu GitHub\'ta bildirin,
+        raporlamadan önce herhangi bir hassas bilgiyi kaldırın.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>Paz</item>
+        <item>Pzt</item>
+        <item>Sal</item>
+        <item>Çar</item>
+        <item>Per</item>
+        <item>Cum</item>
+        <item>Cmt</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        <error>Tüm</error> kayıtları silmek için onaylıyor musunuz?
+        ]]>
+    </string>
+    <string name="expiry">Son kullanma tarihi</string>
+    <string name="days">Günler</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Açık olduğunda, SMS içeriği de veritabanına kaydedilecek ve bu listede görüntülenecektir; kapalı olduğunda ise veritabanına kaydedilmeyecektir.
+        ]]>
+    </string>
+
+
+
+    <string name="language">Dil</string>
+    <string name="help_language">
+        <![CDATA[
+            Çeviriler AI kullanılarak üretilir, düzeltmeler hoş karşılanır.
+        ]]>
+    </string>
+    <string name="repeated_call">Tekrarlanan Arama</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Tekrarlanan aramalara izin verin. <br>
+        <br>
+        Varsayılan olarak, <highlight><b>5 dakika</b></highlight> içindeki ikinci aramaya izin verilir. <br>
+        <br>
+        <b>Seçenekler:</b><br>
+        <br>
+        - <title><b>Maks. Aralık</b></title> <br>
+        Yalnızca bu zaman dilimi içindeki aramalar tekrar olarak kabul edilir. <br>
+        <br>
+        - <title><b>Min. Aralık</b></title> <br>
+        Bir numara bundan daha kısa sürede tekrar ararsa görmezden gelinecektir. Spam arama botları genellikle anında yeniden arar, bu durumda bu değeri artırın. Engelleme modunu \"Sessiz\" olarak ayarlamak da yardımcı olabilir, ayrıntılar için araç ipucuna bakın. <br>
+        <br>
+        - <title><b>Tekrar Sayısı</b></title> <br>
+        Minimum tekrar sayısı. <br>
+        Örneğin: <br>
+        <sample>
+        2 olarak ayarlandığında, bir arama iki kez tekrarlanmalıdır. Toplamda üç arama gerekir: <br>
+         &ensp; - yoksay <br>
+         &ensp; - yoksay <br>
+         &ensp; - izin ver <br>
+        </sample>
+        <br>
+        - <title><b>SMS\'leri Dahil Et</b></title> <br>
+        Etkinleştirildiğinde, o numaradan gelen SMS mesajlarını almak da sayılır. <br>
+        <br>
+        <priority><b>Öncelik: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Maksimum Aralık (Dak)</string>
+    <string name="min_interval_sec">Minimum Aralık (Sn)</string>
+    <string name="repeat_times">Tekrar Sayısı</string>
+    <string name="call_repeated_too_soon">Bu numaradan gelen son aramadan bu yana sadece %s milisaniye geçti, gerekli minimum %s milisaniyedir, yoksay.</string>
+    <string name="about">Hakkında</string>
+    <string name="version">Sürüm</string>
+    <string name="source_code">Kaynak Kodu</string>
+    <string name="dismiss">Kapat</string>
+    <string name="warning_running_in_work_profile">
+        Bu uygulama iş profili içinde doğru çalışmayabilir, lütfen bunu ana profilde kurun.
+    </string>
+    <string-array name="import_csv_type">
+        <item>.csv\'yi tek bir kural olarak içe aktar</item>
+        <item>.csv\'yi birden fazla kural olarak içe aktar</item>
+    </string-array>
+    <string name="open_settings">Ayarları Aç</string>
+    <string name="remove_from_db">Veritabanından sil</string>
+    <string name="copy_number">Numarayı kopyala</string>
+    <string name="add_to_regex_rule">Regex kuralına ekle</string>
+    <string name="edit_regex_rule">Regex kuralını düzenle</string>
+    <string name="add_to_db">Veritabanına ekle</string>
+</resources>

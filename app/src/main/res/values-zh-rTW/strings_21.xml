@@ -1,0 +1,89 @@
+<resources>
+    <string name="perm_write_settings">寫入設定</string>
+    <string name="ringtone">鈴聲</string>
+    <string name="call_to_test_ringtone">請實際撥打一通電話測試鈴聲。</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        為不同功能允許的來電設定不同的鈴聲。
+    ]]>
+    </string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        為正則表達式規則自訂鈴聲，當來電被此規則允許時將播放指定的鈴聲。 <br>
+        <br>
+        <b>使用案例：<b> <br>
+        <sample>
+        &ensp; 為特定聯絡人、號碼範圍或重複呼叫設置不同的鈴聲。
+        </sample>
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        依描述指定一個或多個正規表示式規則。<br>
+        <br>
+        例如若只想套用到正規表示式規則 <sample><b>Work</b></sample>，
+        請在此處輸入 <sample><b>Work</b></sample>。<br>
+        <br>
+        點擊<title>前面的圖示</title>即可選取規則，而無須手動輸入其描述。
+    ]]>
+    </string>
+
+    <string name="custom">自訂</string>
+    <string name="quick_tile">快速設定磁貼</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        將工作流程綁定到快速設定磁貼。當磁貼處於啟用狀態且有來電時，就會執行該工作流程。<br>
+        <br>
+        可用於即時調整設定，變更只在記憶體中生效，不會寫入設定檔。<br>
+        <br>
+        <b>範例：</b><br>
+        使用磁貼切換某條正規表示式規則：<br>
+        - [快速設定磁貼] <br>
+        - [尋找規則] <br>
+        - [修改規則] <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">自訂快速設定磁貼已啟用。</string>
+    <string name="remote_setup">遠端設定</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        為長輩遠端設定應用程式。<br>
+        <br>
+        <b>運作方式：</b><br>
+        此工作流程會每天自動從指定的網址下載並套用備份檔案。<br>
+        當您想遠端更新時，只需上傳新的備份檔案，它就會自動被套用。<br>
+        <br>
+        <b>提示：</b><br>
+        您可以將備份檔案託管在 GitHub 上。
+    ]]>
+    </string>
+    <string name="tag_name">標籤名稱</string>
+    <string name="parse_type">解析類型</string>
+    <string name="failed_to_parse_tag">解析標籤失敗。</string>
+    <string name="tag_generated">已產生自訂標籤：%s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        標籤名稱不應以 { 開頭，無需加上大括號。
+    ]]>
+    </string>
+    <string name="retry">重試</string>
+    <string name="retry_attempt">正在重試（嘗試 %s/%s）…</string>
+    <string name="retry_times">重試次數</string>
+    <string name="retry_delay_millis">重試延遲（毫秒）</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        從 %s 的 <a href="%s">快照</a> 下載垃圾電話號碼，並匯入本機資料庫。 <br>
+        <br>
+        工作流程每日執行，首次執行時下載完整的 90 天資料集，之後的執行僅執行增量更新。 <br>
+        <br>
+        <warn><b>注意：</b></warn> <br>
+        <sample>&ensp; 資料集通常在每個工作日的美東時間中午左右更新。 </sample><br>
+        <br>
+        因此排程設定在 18:00，因為預計屆時資料集會可用。 <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        缺少必需的欄位 %s。您可以使用標頭 %s 作為電話號碼欄位，或在「解析 CSV」中將現有標頭映射到 %s。
+    </string>
+</resources>

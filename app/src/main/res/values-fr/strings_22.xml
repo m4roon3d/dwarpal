@@ -1,0 +1,180 @@
+<resources>
+    <string name="auto_report">Rapport automatique</string>
+    <string name="manual_report">Rapport manuel</string>
+    <string name="help_auto_report_type">
+    <![CDATA[
+    Rapporter automatiquement le numéro s\'il est bloqué pour les raisons suivantes : <br>
+    <br>
+    &ensp; - <error>Hors contacts</error>  <br>
+    &ensp; - <error>Attestation STIR/SHAKEN</error> <br>
+    &ensp; - <error>Regex de numéro</error> <br>
+    <br>
+    Cela n\'a pas d\'impact sur les rapports manuels.
+    ]]>
+    </string>
+    <string name="action_parse_csv">Analyser CSV</string>
+    <string name="help_action_parse_csv">
+        <![CDATA[
+        Analyse les octets de données CSV pour en faire une liste de numéros. <br>
+        <br>
+        La colonne contenant les numéros <b>doit</b> être nommée <title><b><no_translate>pattern</no_translate></b></title>. <br>
+        <br>
+        Pour les fichiers CSV tiers avec des noms d\'en-tête différents, mappez-les à
+        <title><b><no_translate>pattern</no_translate></b></title> en utilisant le <b>Mappage de colonnes</b>. <br>
+        <br>
+        Par exemple : <br>
+        <no_translate>
+          &ensp; <sample>{ \"number_column_header\": \"pattern\" }</sample>
+        </no_translate> <br>
+        <br>
+        <warn><b>Note</b></warn> <br>
+        Pour analyser des fichiers texte brut sans en-têtes de colonne, utilisez plutôt <b>Extraire Regex</b>.
+        ]]>
+    </string>
+    <string name="help_action_parse_xml">
+        <![CDATA[
+        Analyse les octets de données XML en utilisant <title>xpath</title> et génère une liste de numéros.
+        ]]>
+    </string>
+    <string name="action_parse_xml">Analyser XML</string>
+    <string name="action_regex_extract">Extraire Regex</string>
+    <string name="help_action_regex_extract">
+        <![CDATA[
+        Recherche un motif regex dans le texte, trouve toutes les occurrences et génère une liste de numéros. <br>
+        <br>
+        Ceci peut aussi être utilisé pour analyser des fichiers texte brut avec un numéro par ligne. <br>
+        <br>
+        Par exemple, analyser le texte : <br>
+          <sample>
+            &ensp; 111<br>
+            &ensp; 222<br>
+            &ensp; 333<br>
+          </sample>
+        avec regex : <br>
+          &ensp; <sample>(\\d+)</sample>
+        ]]>
+    </string>
+    <string name="help_action_http_download">
+        <![CDATA[
+        Envoyer une requête HTTP et récupérer la réponse sous forme d\'octets de données.
+        ]]>
+    </string>
+    <string name="help_action_backup_export">
+        <![CDATA[
+        Exporte les paramètres actuels sous forme d\'octets de données.
+        ]]>
+    </string>
+    <string name="help_action_backup_import">
+        <![CDATA[
+        Applique les paramètres à partir d\'octets de données.
+        ]]>
+    </string>
+    <string name="help_action_read_file">
+        <![CDATA[
+        Lit les octets de données depuis un fichier.
+        ]]>
+    </string>
+    <string name="help_action_write_file">
+        <![CDATA[
+        Écrit les octets de données dans un fichier.
+        ]]>
+    </string>
+    <string name="action_find_rules">Trouver des Règles</string>
+    <string name="help_action_find_rules">
+        <![CDATA[
+        Trouve une ou plusieurs règles regex qui correspondent à une description particulière.
+        ]]>
+    </string>
+    <string name="help_action_modify_rules">
+        <![CDATA[
+        Modifiez les attributs d\'une ou plusieurs règles. <br>
+        <br>
+        Selon le type de déclencheur de flux de travail, les règles peuvent être modifiées de manière permanente ou temporaire. <br>
+        <br>
+        Attributs modifiables : <br>
+        - <sample><no_translate>pattern</no_translate></sample> <br>
+        &ensp; La regex <br>
+        - <sample><no_translate>description</no_translate></sample> <br>
+        &ensp; La description <br>
+        - <sample><no_translate>priority</no_translate></sample> <br>
+        &ensp; La priorité <br>
+        - <sample><no_translate>isBlacklist</no_translate></sample> <br>
+        &ensp; <no_translate>true</no_translate> : Bloquer, <no_translate>false</no_translate> : autoriser <br>
+        - <sample><no_translate>flags</no_translate></sample> <br>
+        &ensp; Appliquer à : <br>
+        &ensp; 1 : appel, 2 : SMS, 3 : les deux, 0 : désactiver <br>
+        - <sample><no_translate>channel</no_translate></sample> <br>
+        &ensp; La chaîne d\'ID du canal de notification<br>
+        - <sample><no_translate>blockType</no_translate></sample> <br>
+        &ensp; 0 : rejeter, 1 : couper le son, 2 : raccrocher <br>
+        - <sample><no_translate>simSlot</no_translate></sample> <br>
+        &ensp; 0, 1, 2… Ou <no_translate>null</no_translate> pour n\'importe quelle SIM.
+        ]]>
+    </string>
+    <string name="action_modify_rules">Modifier les Règles</string>
+    <string name="help_action_import_to_spam_db">
+        <![CDATA[
+        Ajouter une liste de numéros à la base de données de spams.
+        ]]>
+    </string>
+    <string name="help_action_import_as_regex_rule">
+        <![CDATA[
+        Générer une nouvelle règle regex. <br>
+        <br>
+        Par exemple : <br>
+        <sample>
+        &ensp; Après avoir analysé le CSV, combinez tous les numéros en une seule règle regex.
+        </sample>
+        ]]>
+    </string>
+    <string name="help_action_import_as_multiple_regex_rules">
+        <![CDATA[
+        Générer plusieurs règles regex. <br>
+        <br>
+        Par exemple : <br>
+        &ensp; Générez une règle regex distincte pour chaque ligne du fichier CSV.
+        ]]>
+    </string>
+    <string name="help_action_replace_number">
+        <![CDATA[
+        Normalise les motifs numériques de sources tierces au format regex. <br>
+        <br>
+        Par exemple, pour mapper <br>
+         &ensp; <error>+</error>12345<error>####</error> <br>
+        vers <br>
+         &ensp; 12345<highlight><b>....</b></highlight><br>
+        <br>
+        Ajoutez deux actions <b>Remplacer le numéro</b> : <br>
+        &ensp; - Remplacez `<error>(\\+)</error>` par ``<br>
+        &ensp; - Remplacez `<error>(#)</error>` par `<highlight><b>.</b></highlight>`<br>
+        ]]>
+    </string>
+    <string name="action_replace_number">Remplacer le numéro</string>
+    <string name="action_import_as_regex_rule">Importer comme une règle Regex</string>
+    <string name="action_import_as_multiple_regex_rules">Importer comme plusieurs règles Regex</string>
+    <string name="duration_in_minutes">Durée (minutes)</string>
+    <string name="help_trigger_manual">
+        <![CDATA[
+        Appuyez sur le bouton <highlight>Test</highlight> pour exécuter manuellement ce flux de travail.
+        ]]>
+    </string>
+    <string name="help_trigger_schedule">
+        <![CDATA[
+        Automatisez l\'exécution des tâches selon des plannings basés sur le temps. <br>
+        <br>
+        Cas d\'utilisation : <br>
+        &ensp; - <sample>Téléchargez quotidiennement les numéros de spam depuis le registre FTC-DNC.</sample> <br>
+        <br>
+        &ensp; - <sample>Sauvegarde automatique quotidienne et ne conserve que les 7 dernières sauvegardes.</sample> <br>
+        ]]>
+    </string>
+    <string name="trigger">Déclencheur</string>
+    <string name="delay_in_seconds">Délai (secondes)</string>
+    <string name="help_ringtone_delay">
+        <![CDATA[
+        Cette fonctionnalité modifie temporairement la sonnerie système par défaut avant que la sonnerie ne commence, puis la rétablit après <highlight>%d secondes</highlight>, moment auquel la sonnerie est censée avoir débuté. <br>
+        <br>
+        Certains téléphones offrent des fonctionnalités comme <b>Vibrer d\'abord, puis sonner</b> qui peuvent retarder la sonnerie de, par exemple, 6 secondes. Dans ce cas, augmentez ce délai en conséquence.
+        ]]>
+    </string>
+</resources>

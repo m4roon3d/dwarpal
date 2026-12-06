@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        در صورت فعال بودن، تمام تماس‌ها (پیام‌ها) در این بازه زمانی مجاز خواهند بود. معمولا در شب تماس‌های مزاحم وجود ندارد. <br>
+        <br>
+        اگر زمان شروع بزرگتر از زمان پایان باشد، مثلا 20:00 -> 07:00، به معنی بازه زمانی از ساعت 20:00 شب تا 7:00 صبح روز بعد است. <br>
+        <br>
+        <priority><b>اولویت: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            این پرچم‌ها رفتار تطبیق‌دهنده regex را تغییر می‌دهند. <br>
+            <br>
+
+            <title><b>شماره خام</b></title>: <br>
+            &ensp; هنگامی که فعال باشد، شماره بهینه‌سازی نخواهد شد، <highlight><b>+</b></highlight>
+            و <highlight><b>صفرهای ابتدایی</b></highlight> باقی خواهند ماند، که برای تمایز شماره‌های داخلی مفید است.<br>
+            <br>
+
+            <title><b>نادیده گرفتن کد کشور</b></title>: <br>
+            &ensp; هنگامی که فعال باشد، <error>+</error> ابتدایی و <error>کد کشور</error>
+             از یک شماره بین‌المللی حذف خواهند شد.<br>
+            <br>
+            به عنوان مثال، هر دو <error>+33</error><highlight>12345</highlight> و
+            <error>+44</error><highlight>12345</highlight> به <highlight>12345</highlight> تبدیل می‌شوند،
+            این به شما امکان می‌دهد تا از regex ساده‌تر `123.*` به جای `(33|44)*123.*` برای تطبیق شماره‌های بین‌المللی استفاده کنید.<br>
+            <br>
+
+            <title><b>حساس به حروف کوچک و بزرگ</b></title>:<br>
+            &ensp; به طور پیش‌فرض، تطبیق regex به حروف کوچک و بزرگ حساس نیست، <highlight><b>a</b></highlight>
+              با هر دو <highlight><b>a</b></highlight> و <highlight><b>A</b></highlight> مطابقت دارد. <br>
+            &ensp; این را برای حساس کردن به حروف کوچک و بزرگ فعال کنید. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>شماره خام</item>
+        <item>نادیده گرفتن کد کشور</item>
+        <item>حساس به حروف کوچک و بزرگ</item>
+    </string-array>
+    <string name="disable_number_optimization">این بهینه‌سازی را می‌توان با استفاده از پرچم عبارت باقاعده \"شماره خام\" غیرفعال کرد، روی نماد پرچم در سمت راست ضربه بزنید تا آن را فعال کنید.</string>
+</resources>

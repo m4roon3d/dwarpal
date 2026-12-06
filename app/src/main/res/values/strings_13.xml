@@ -1,0 +1,140 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        Cleaning up history db, deleting records before timestamp: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        Cleaning up spam db, deleting %s records before timestamp: %s.
+    </string>
+    <string name="resolved_url">Resolved url: %s</string>
+    <string name="time_cost">Time cost: %s milliseconds.</string>
+    <string name="parsed_n_rules">Parsed %s rules.</string>
+    <string name="adding_numbers_to_spam_db">Adding numbers to database…</string>
+    <string name="added_n_numbers_to_spam_db">Added %s numbers to database.</string>
+    <string name="nothing_to_import">Number list is empty, nothing to import.</string>
+    <string name="importing_n_numbers">Importing %s numbers.</string>
+    <string name="imported_n_rules">Imported %s rules.</string>
+    <string name="create_rule_with_numbers">Creating rule with %s numbers.</string>
+    <string name="replace_rule_with_desc">Replacing the rule with description: %s.</string>
+    <string name="rule_with_desc_not_found">Rule with description %s not found.</string>
+    <string name="merging_rule_with_desc">Merging the rule with description: %s.</string>
+    <string name="regex_count_after_merge">Regex count before: %s, after: %s.</string>
+    <string name="replace_number_from_to">Changing number from %s to %s.</string>
+    <string name="find_rule_with_desc">Found %s rules with description %s.</string>
+    <string name="modify_n_rules">Modifying %s rules.</string>
+    <string name="number_not_match_filter">The number %s doesn\'t match the filter %s, skip.</string>
+    <string name="content_not_match_filter">The content doesn\'t match the filter, skip.</string>
+    <string name="fail_detect_cc">Failed to detect country code.</string>
+    <string name="identified_as_spam">Identified as spam number, category: %s, comment: %s.</string>
+    <string name="identified_as_valid">Identified as valid number, category: %s, comment: %s.</string>
+    <string name="unidentified_number">Unidentified number.</string>
+    <string name="auto_detect_cc_permission">The permission READ_PHONE_STATE is required for detecting country code.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; The country code.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; The domestic part.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; The full number, including both country code and domestic part, without leading + or 0s.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; The raw number that may contain leading + or 0s.<br>
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; The SMS content.<br>
+        ]]>
+    </string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; Escape the content in the brackets, used for content inside quotation marks. <br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; Single-digit number will be padded with a leading zero, e.g.: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; becomes <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; These values will not be padded, e.g.: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; becomes <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; These can be used to simulate a rotation schedule, for instance: <br>
+        &emsp; <sample>Perform daily backups and only keep the seven most recent backups.</sample> <br>
+        <br>
+        <warn><b>Note:</b></warn><br>
+         These time tags support simple arithmetic operations, such as
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         and
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="help_http_url">
+        <![CDATA[
+        Supported tags:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        Primarily designed for the German FRITZ!Box, it also works with phone numbers from any other countries.<br>
+        <br>
+        <b>Highlights</b>: <br>
+        - <highlight>Queries by hash</highlight> instead of the actual phone number, providing better privacy. <br>
+        - Uses <highlight>range-based detection</highlight> when the exact number is not found, ignoring the last two digits. <br>
+        <br>
+        Website: <a href="%s">%s</a><br>
+        <br>
+        API: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">
+        The call screening time limit is 5 seconds, with a %s ms buffer
+        for time function inaccuracy. The total time limit is actually %s ms.
+        Previous steps cost %s ms, not enough time left, skip.
+    </string>
+    <string name="action_filter_query_result">Filter Spam</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        Generate a <u>list of numbers</u> containing the spam number identified from the previous step, and ready to be imported to the database.
+        ]]>
+    </string>
+    <string name="canceling_thread">Canceling thread.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>Swipe left</b></highlight> to delete it.<br>
+        <br>
+        Most card-like UI elements in this app are associated with swiping gestures,
+        some of which also support <highlight><b>swiping right</b></highlight>, for example, the history records.
+        ]]>
+    </string>
+    <string name="bug_number">If this is a valid number, please report it on GitHub.</string>
+</resources>

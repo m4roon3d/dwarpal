@@ -1,0 +1,66 @@
+<resources>
+    <string name="database">Base de dades</string>
+    <string name="total">Total</string>
+    <string name="replace_from">Des de</string>
+    <string name="replace_to">A</string>
+    <string name="regex_pattern">RegEx</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        Els números d\'aquesta base de dades es bloquejaran.<br>
+        <br>
+        Podeu integrar qualsevol base de dades pública, o fins i tot diverses bases de dades; també podeu importar números des de fitxers locals.<br>
+        <br>
+        Consulteu la secció \"Automatització\" a continuació per saber com programar una tasca d\'importació automàtica.<br>
+        <br>
+        S\'aplica tant a les trucades com als missatges SMS.<br>
+        <br>
+        <priority><b>Prioritat predeterminada: 0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        Els números de correu brossa a la base de dades caducaran després de N dies, els registres caducats s\'eliminaran automàticament.<br>
+        <br>
+        Quan està desactivat, els números no s\'eliminaran mai automàticament.
+        ]]>
+    </string>
+    <string name="customize">Personalitzar</string>
+    <string name="workflow">Flux de treball</string>
+    <string name="workflows">Fluxos de treball</string>
+    <string name="automation">Automatització</string>
+    <string name="help_workflows">
+        <![CDATA[
+        Els fluxos de treball es poden utilitzar per executar tasques automàticament, es poden activar per programació o esdeveniments. <br>
+        <br>
+        Hi ha preajustos per a una configuració ràpida, també pots crear-ho des de zero o importar-ho d\'un JSON compartit per altres usuaris.<br>
+        <br>
+        Consell:<br>
+        <b>Mantén premut</b> un flux de treball per veure el menú contextual. Els fluxos de treball basats en el temps també mostraran el registre de l\'última execució i la propera hora d\'execució.
+        ]]>
+    </string>
+    <string name="manual">Manual</string>
+
+    <string name="bot_preset_auto_backup">Còpia de seguretat automàtica</string>
+
+    <string name="action_prune_history_record">Netejar Historial</string>
+    <string name="action_http_request">Sol·licitud HTTP</string>
+    <string name="action_prune_database">Netejar Base de Dades</string>
+    <string name="action_backup_export">Exportació de còpia de seguretat</string>
+    <string name="action_backup_import">Importació de còpia de seguretat</string>
+    <string name="action_read_file">Llegir fitxer</string>
+    <string name="action_write_file">Escriure fitxer</string>
+    <string name="action_import_to_spam_db">Importar a la base de dades de correu brossa</string>
+    <string name="action_modify_rules_placeholder">
+        Una cadena JSON, per exemple:\n
+        {\n
+        \"flags\": 0, // Desactivar la regla\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+
+    <string name="help_action_prune_database">Elimina els números caducats de la base de dades de correu brossa.</string>
+    <string name="help_action_prune_history_records">Elimina els registres d\'historial caducats.</string>
+</resources>

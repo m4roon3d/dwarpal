@@ -1,0 +1,102 @@
+<resources>
+    <string name="http_method">Метод</string>
+    <string name="http_post_body">Тіло запиту</string>
+    <string name="help_http_post_body">
+        <![CDATA[
+        Підтримувані теги:<br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="delay">Затримка</string>
+    <string name="report_number_require_call_log_permission">
+        Для запобігання помилковим звітам про повторні дзвінки або передзвонені номери,
+        звіт про номер потребує доступу до журналу дзвінків.
+    </string>
+    <string name="exclude_services">Виключити служби</string>
+    <string name="help_exclude_bg_service">
+        <![CDATA[
+        Деякі програми запускають додаткові служби переднього плану, додайте назви цих служб сюди, щоб виключити їх.<br>
+        <br>
+        Щоб знайти назву служби:<br>
+        &emsp; 1. Активуйте службу в цій програмі.<br>
+        &emsp; 2. Всі активні назви служб з\'являться тут.<br>
+        &emsp; 3. Торкніться назви, щоб додати її.<br>
+        <br>
+        Ви можете додати кілька назв, розділивши їх комами.
+        ]]>
+    </string>
+    <string name="running_services">Запущені служби</string>
+    <string name="report_number">Повідомити про номер</string>
+    <string name="valid_number">Допустимий номер</string>
+    <string name="valid_sms">Надійний SMS</string>
+    <string name="fraud">Шахрайство</string>
+    <string name="promotional">Реклама</string>
+    <string name="survey">Опитування</string>
+    <string name="reminder">Нагадування</string>
+    <string name="action_category_config">Налаштування категорій</string>
+    <string name="help_action_category_config">
+        <![CDATA[
+                Підтримуються лише такі категорії:<br>
+                <br>
+                 - <highlight><b>{valid}</b></highlight><br>
+                &ensp; Позначити як дійсний номер телефону, а не як спам-дзвінок.<br>
+                <br>
+                 - <error><b>{fraud}</b></error><br>
+                 - <error><b>{promotional}</b></error><br>
+                 - <error><b>{survey}</b></error><br>
+                 - <error><b>{reminder}</b></error><br>
+                 - <error><b>{other}</b></error><br>
+                &ensp; Резервний тип спам-дзвінка, який використовується, якщо жодна з наведених вище категорій не підходить.<br>
+                <br>
+                Це створює тег <title>{category}</title>, який можна використовувати в наступних HTTP-запитах. <br>
+                <br>
+                Наприклад, тіло POST-запиту: <br>
+                <sample>
+                { <br>
+                    &ensp; \"phone\": \"{number}\", <br>
+                    &ensp; \"rating\": \"{category}\" <br>
+                }
+                </sample>
+        ]]>
+    </string>
+    <string name="missing_category">
+        Категорія %s не налаштована в дії %s, будь ласка, налаштуйте її в налаштуваннях API (якщо API підтримує цю категорію).
+    </string>
+    <string name="target_text">Текст для пошуку</string>
+    <string name="match_found">Знайдено відповідність</string>
+    <string name="match_not_found">Відповідність не знайдено</string>
+    <string name="help_test_regex">
+        <![CDATA[
+        Це лише для перевірки того, чи відповідає цей регулярний вираз тексту, виключаючи інші правила.<br>
+        Щоб протестувати всі правила, використовуйте плаваючу кнопку тестування в правому нижньому кутку.
+        ]]>
+    </string>
+    <string name="allow">Дозволити</string>
+    <string name="block">Заблокувати</string>
+    <string name="seconds_short">Сек</string>
+    <string name="within_seconds">Протягом секунд</string>
+    <string name="sms_alert"><translate><short>SMS-сповіщення</short></translate></string>
+    <string name="help_sms_alert">
+        <![CDATA[
+        Деякі служби спочатку надсилатимуть вам SMS, щоб повідомити вас про те, що дзвінок неминучий, як правило, протягом хвилини.<br>
+        <br>
+        Наприклад, SMS-повідомлення типу:<br>
+        &ensp; <sample>[деяка служба] Ми дзвонимо вам, щоб повідомити …, будь ласка, не соромтеся відповідати.</sample><br>
+        <br>
+        Регулярний вираз для такого повідомлення буде:<br>
+        &ensp; <highlight><b>.*будь ласка.*відповідати.*</b></highlight> <br>
+        <br>
+        Налаштування за замовчуванням <highlight><b>120 секунд</b></highlight> означає, що всі дзвінки будуть
+        дозволені протягом наступних двох хвилин після отримання такого повідомлення.<br>
+        <br>
+        Це працює як для звичайних SMS, так і для flash SMS (SMS класу 0).<br>
+        <br>
+        Це працює і без увімкнення глобальної фільтрації SMS.<br>
+        <br>
+        <priority><b>Пріорітет: 10</b></priority>
+        ]]>
+    </string>
+    <string name="waning_using_wildcard_as_regex">Використовується символ підстановки `*` без попередньої крапки, ви маєте на увазі `.*`?</string>
+    <string name="import_as">Імпортувати як</string>
+</resources>

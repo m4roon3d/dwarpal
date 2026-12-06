@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        عند التمكين، سيتم السماح بجميع المكالمات (الرسائل) خلال هذه الفترة الزمنية. عادة لا توجد مكالمات مزعجة في الليل. <br>
+        <br>
+        إذا كان وقت البدء أكبر من وقت الانتهاء، على سبيل المثال، 20:00 -> 07:00، فهذا يعني الفترة من 20:00 مساءً إلى 07:00 صباح اليوم التالي. <br>
+        <br>
+        <priority><b>الأولوية: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            تغير هذه العلامات سلوك مطابقة التعبير النمطي (regex). <br>
+            <br>
+
+            <title><b>الرقم الخام</b></title>: <br>
+            &ensp; عند التمكين، لن يتم تحسين الرقم، وستظل <highlight><b>+</b></highlight>
+            و <highlight><b>الأصفار البادئة</b></highlight> موجودة، وهو مفيد للتمييز بين الأرقام المحلية.<br>
+            <br>
+
+            <title><b>تجاهل رمز الدولة</b></title>: <br>
+            &ensp; عند التمكين، ستتم إزالة <error>+</error> البادئة و <error>رمز الدولة</error>
+             من الرقم الدولي.<br>
+            <br>
+            على سبيل المثال، سيصبح كل من <error>+33</error><highlight>12345</highlight> و
+            <error>+44</error><highlight>12345</highlight> <highlight>12345</highlight>،
+            وهذا يسمح لك باستخدام تعبير نمطي أبسط `123.*` بدلاً من `(33|44)*123.*` لمطابقة الأرقام الدولية.<br>
+            <br>
+
+            <title><b>حساس لحالة الأحرف</b></title>:<br>
+            &ensp; افتراضيًا، مطابقة التعبير النمطي لا تميز بين حالة الأحرف، حيث تتطابق <highlight><b>a</b></highlight>
+              مع كل من <highlight><b>a</b></highlight> و <highlight><b>A</b></highlight>. <br>
+            &ensp; قم بتمكين هذا لجعلها حساسة لحالة الأحرف. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>الرقم الخام</item>
+        <item>تجاهل رمز الدولة</item>
+        <item>حساس لحالة الأحرف</item>
+    </string-array>
+    <string name="disable_number_optimization">يمكن تعطيل هذا التحسين باستخدام علامة التعبير النمطي (regex) \"الرقم الخام\"، اضغط على أيقونة العلم على اليمين لتمكينه.</string>
+</resources>

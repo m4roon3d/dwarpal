@@ -1,0 +1,63 @@
+<resources>
+    <string name="database">資料庫</string>
+    <string name="total">總計</string>
+    <string name="replace_from">原始值</string>
+    <string name="replace_to">取代為</string>
+    <string name="regex_pattern">正規表示式</string>
+
+    <string name="help_spam_db">
+        <![CDATA[
+        此資料庫中的號碼將被封鎖。<br>
+        <br>
+        您可以整合任何公開資料庫，甚至多個資料庫，也可以從本機檔案匯入號碼。<br>
+        <br>
+        請檢視下方「自動化」段落了解如何排程自動匯入任務。<br>
+        <br>
+        適用於通話和簡訊。<br>
+        <br>
+        <priority><b>優先順序：0</b></priority>
+        ]]>
+    </string>
+    <string name="help_spam_db_ttl">
+        <![CDATA[
+        資料庫中的騷擾號碼將在 N 天後過期，過期的紀錄將自動刪除。<br>
+        <br>
+        停用時，號碼永遠不會自動刪除。
+        ]]>
+    </string>
+    <string name="customize">自訂</string>
+    <string name="workflow">工作流程</string>
+    <string name="workflows">工作流程</string>
+    <string name="automation">自動化</string>
+    <string name="help_workflows">
+        <![CDATA[
+        工作流程可用於自動執行任務，可透過排程或事件觸發。<br>
+        <br>
+        有預設範本可供快速設定，您也可以從頭開始建立，或從其他使用者分享的 JSON 檔案匯入。<br>
+        <br>
+        提示：<br>
+        <b>長按</b>工作流程即可檢視內容選單。以時間為基礎的工作流程也會顯示上次執行記錄與下次執行時間。
+        ]]>
+    </string>
+    <string name="manual">手動</string>
+    <string name="bot_preset_auto_backup">自動備份</string>
+    <string name="action_prune_history_record">清除歷史記錄</string>
+    <string name="action_http_request">HTTP 請求</string>
+    <string name="action_prune_database">清除資料庫</string>
+    <string name="action_backup_export">匯出備份</string>
+    <string name="action_backup_import">匯入備份</string>
+    <string name="action_read_file">讀取檔案</string>
+    <string name="action_write_file">寫入檔案</string>
+    <string name="action_import_to_spam_db">匯入至騷擾號碼資料庫</string>
+    <string name="action_modify_rules_placeholder">
+        JSON 字串，例如：\n
+        {\n
+        \"flags\": 0, // 停用規則\n
+        \"priority\": 100,\n
+        \"blockType\": 0\n
+        …\n
+        }\n
+    </string>
+    <string name="help_action_prune_database">從騷擾號碼資料庫刪除過期的號碼。</string>
+    <string name="help_action_prune_history_records">刪除過期的歷史記錄。</string>
+</resources>

@@ -1,0 +1,49 @@
+<resources>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="regex_mode">RegEx Mode</string>
+    <string name="contact_group">Contact Group</string>
+    <string name="help_regex_mode_phone_number">
+        <![CDATA[
+        <title><b>Phone Number</b></title>:<br>
+        &ensp; The default mode, the regex matches against the phone number.<br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact">
+        <![CDATA[
+        <title><b>Contacts</b></title>:<br>
+        &ensp; The regex matches against the contact name associated with the incoming number.<br>
+        &ensp;  - Use case:<br>
+        &emsp; <sample>Block all non-contacts at weekend with regex `.*`. </sample><br>
+        ]]>
+    </string>
+    <string name="help_regex_mode_contact_group">
+        <![CDATA[
+        <title><b>Contact Group</b></title>:<br>
+        &ensp; The regex matches against the contact group name associated with the incoming number,
+                 impacting all contacts in that group, so you don\'t need to add them individually,
+                 and no need to update it even when there are personnel changes.<br>
+        &ensp;  - Use case:<br>
+        &emsp; <sample>Block all coworkers at weekend by blocking the contact group \"work\". </sample> <br>
+        ]]>
+    </string>
+    <string name="text_too_long">Text exceeds %s characters, editing is disabled for performance reasons. To increase the limit:</string>
+    <string name="increase_text_limit">Long-press a rule -> Settings -> Text Box Limit</string>
+    <string name="system"><short>System</short></string>
+    <string name="theme">Theme</string>
+    <string-array name="rule_dropdown_menu">
+        <item>Export</item>
+        <item>Search Rule</item>
+        <item>Clone Rule</item>
+        <item>Delete Rule</item>
+        <item>Delete Duplicated Rules</item>
+        <item>Delete All(%d) Rules</item>
+    </string-array>
+    <string name="confirm_delete_duplicated_rule">Confirm to delete %d duplicated Rules?</string>
+    <string name="duration">Duration</string>
+    <string name="help_recent_apps_individual_duration">
+        <![CDATA[
+        Individual duration for each app, when left empty, it will fall back to the global duration.
+        ]]>
+    </string>
+</resources>

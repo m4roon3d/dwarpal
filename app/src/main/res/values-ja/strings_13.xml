@@ -1,0 +1,135 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        履歴DBのクリーンアップ中、タイムスタンプ%s以前のレコードを削除しています。
+    </string>
+    <string name="cleaning_up_spam_db">
+        スパムDBのクリーンアップ中、タイムスタンプ%s以前の%s件のレコードを削除しています。
+    </string>
+    <string name="resolved_url">解決済みURL: %s。</string>
+    <string name="time_cost">処理時間: %sミリ秒。</string>
+    <string name="parsed_n_rules">%s個のルールを解析しました。</string>
+    <string name="adding_numbers_to_spam_db">電話番号をデータベースに追加しています…</string>
+    <string name="added_n_numbers_to_spam_db">%s件の電話番号をデータベースに追加しました。</string>
+    <string name="nothing_to_import">電話番号リストが空です。インポートするものがありません。</string>
+    <string name="importing_n_numbers">%s件の電話番号をインポートしています。</string>
+    <string name="imported_n_rules">%s件のルールをインポートしました。</string>
+    <string name="create_rule_with_numbers">%s件の電話番号でルールを作成しています。</string>
+    <string name="replace_rule_with_desc">説明: %s のルールを置き換えています。</string>
+    <string name="rule_with_desc_not_found">説明が%sのルールが見つかりません。</string>
+    <string name="merging_rule_with_desc">説明: %s のルールをマージしています。</string>
+    <string name="regex_count_after_merge">マージ前正規表現数: %s、マージ後: %s。</string>
+    <string name="replace_number_from_to">%sから%sへの電話番号の置き換え。</string>
+    <string name="find_rule_with_desc">説明が%sのルールを%s件検出しました。</string>
+    <string name="modify_n_rules">%s個のルールを変更しています。</string>
+    <string name="fail_detect_cc">国番号の検出に失敗しました。</string>
+    <string name="identified_as_spam">スパム電話番号と識別されました。カテゴリ: %s、コメント: %s。</string>
+    <string name="identified_as_valid">有効な電話番号と識別されました。カテゴリ: %s、コメント: %s。</string>
+    <string name="unidentified_number">未識別番号。</string>
+    <string name="help_http_url">
+        <![CDATA[
+        対応タグ:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="number_not_match_filter">電話番号%sはフィルタ%sに一致しません。スキップします。</string>
+    <string name="content_not_match_filter">コンテンツはフィルタに一致しません。スキップします。</string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        主にドイツのFRITZ!Box向けに設計されていますが、他の国の電話番号にも対応しています。<br>
+        <br>
+        <b>主な特徴</b>: <br>
+        - 実際の電話番号ではなく<highlight>ハッシュでクエリ</highlight>するため、プライバシーが向上します。 <br>
+        - 完全一致する番号が見つからない場合は、末尾2桁を無視して<highlight>範囲ベースの検出</highlight>を使用します。 <br>
+        <br>
+        ウェブサイト：<a href="%s">%s</a><br>
+        <br>
+        API：<a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">通話スクリーニングの時間制限は5秒です。時間関数の不正確さのために%sミリ秒のバッファがあるため、実際は合計%sミリ秒です。前のステップで%sミリ秒かかりました。残りの時間が不足しているため、スキップします。</string>
+    <string name="action_filter_query_result">スパムフィルタ</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        前の手順で特定されたスパム番号を含む<u>電話番号リスト</u>を生成し、データベースにインポートする準備をします。
+        ]]>
+    </string>
+    <string name="canceling_thread">スレッドをキャンセルしています。</string>
+    <string name="auto_detect_cc_permission">国番号を検出するには、READ_PHONE_STATE権限が必要です。</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>左にスワイプ</b></highlight>して削除します。<br>
+        <br>
+        このアプリのほとんどのカードのようなUI要素はスワイプジェスチャに関連付けられており、履歴レコードなど、<highlight><b>右にスワイプ</b></highlight>もサポートしているものもあります。
+        ]]>
+    </string>
+    <string name="bug_number">有効な番号の場合は、GitHubで報告してください。</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; 国コード。<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; 国内部分。<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; 国コードと国内部分を含む、先頭の + や 0 を含まない完全な電話番号。<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; 先頭に + や 0 を含むことができる元の電話番号。<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; 1桁の数字には先頭にゼロが埋められます。例: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; となります <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; これらの値には埋め込みは行われません。例: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; となります <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; これらはローテーションスケジュールをシミュレートするために使用できます。例えば: <br>
+        &emsp; <sample>毎日バックアップを実行し、最新の7件のみを保持します。</sample> <br>
+        <br>
+        <warn><b>注:</b></warn><br>
+         これらの時間タグは、次のような単純な算術演算をサポートしています。
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         および
+          <title><b><no_translate>{hour+2}</no_translate></b></title>。
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; SMS本文。<br>
+        ]]>
+    </string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; 角括弧内の内容をエスケープし、引用符内のコンテンツに使用します。 <br>
+        ]]>
+    </string>
+</resources>

@@ -1,0 +1,87 @@
+<resources>
+    <string name="contact_rule">قاعدة جهة الاتصال</string>
+    <string name="directory_abbrev">مجلد</string>
+    <string name="filename">اسم الملف</string>
+    <string name="url">عنوان URL</string>
+    <string name="expiry_days">أيام الصلاحية</string>
+    <string name="column_mapping">تخطيط الأعمدة</string>
+
+    <string name="no_config_needed">لا يلزم أي تكوين</string>
+    <string name="optional">(اختياري)</string>
+
+    <string name="help_action_header">
+        <![CDATA[
+        - <highlight><b>اختبار</b></highlight><br>
+        سيتم تنفيذ هذه الإجراءات على الفور، للتحقق مما إذا تم تعيينها بشكل صحيح،
+        أو ربما تريد فقط تشغيل سير العمل هذا يدويًا.<br>
+        <br>
+        - <title><b>جديد</b></title><br>
+            إنشاء إجراء جديد، يمكن ربط إجراءات متعددة معًا لإكمال مهمة معقدة.<br>
+            تشير النقاط الخضراء أو الحمراء بين العناصر إلى ما إذا كانت قابلة للربط أم لا.
+        ]]>
+    </string>
+
+    <string name="help_bot_preset_auto_backup">
+        <![CDATA[
+        إعدادات النسخ الاحتياطي التلقائي. <br>
+        <br>
+        يدعم جدول التناوب، على سبيل المثال: <br>
+        &ensp; <sample>احتفظ فقط بآخر سبع نسخ احتياطية يومية. </sample>
+        ]]>
+    </string>
+    <string name="everyday">يوميا</string>
+    <string name="daily">يومي</string>
+    <string name="weekly">أسبوعي</string>
+    <string name="periodically">بشكل دوري</string>
+    <string name="workdays">أيام العمل</string>
+
+    <string name="help_backup">
+        <![CDATA[
+        تنسيق ملف النسخ الاحتياطي هو json مضغوط بـ gzip. <br>
+        <br>
+        يستخدم التشفير AES-256-GCM مع مفتاح PBKDF2 (600,000 تكرار).
+        ]]>
+    </string>
+    <string name="mode">الوضع</string>
+    <string-array name="regex_action_add_mode">
+        <item>إنشاء</item>
+        <item>استبدال</item>
+        <item>دمج</item>
+    </string-array>
+    <string name="help_regex_action_add_mode">
+        <![CDATA[
+        - <title><b>إنشاء</b></title><br>
+        &ensp; قم دائمًا بإنشاء قاعدة تعبير عادي جديدة.<br>
+        <br>
+        - <title><b>استبدال</b></title><br>
+        &ensp; سيحاول العثور على قاعدة موجودة لها نفس <b>الوصف</b>. <br>
+        &ensp;&ensp; - إذا تم العثور عليها، فسيتم تجاوزها.<br>
+        &ensp;&ensp; - إذا لم يتم العثور عليها، فسيتم إنشاء قاعدة جديدة، تمامًا مثل <b>إنشاء</b>.<br>
+        <br>
+        - <title><b>دمج</b></title><br>
+        &ensp;- إذا كانت هناك قاعدة بنفس الوصف، فسيتم دمج الأرقام الجديدة فيها،<br>
+         ستتم إزالة الأرقام المكررة تلقائيًا.<br>
+        &ensp;- إذا لم يكن موجودًا، فسيتم إنشاء قاعدة جديدة، تمامًا مثل <b>إنشاء</b>.<br>
+        ]]>
+    </string>
+    <string name="help_regex_action_add_mode_multiple">
+        <![CDATA[
+        تتبع كل قاعدة المنطق التالي: <br>
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="action_enable_workflow">تمكين سير العمل</string>
+    <string name="help_action_enable_workflow">
+        <![CDATA[
+        تمكين أو تعطيل سير العمل هذا. يمكن أن يكون أحد حالات الاستخدام هو جعل سير العمل الدوري يصبح لمرة واحدة.
+        ]]>
+    </string>
+    <string name="action_enable_app">تمكين التطبيق</string>
+    <string name="help_action_enable_app">
+        <![CDATA[
+        تمكين أو تعطيل التطبيق. يمكن أن يكون أحد حالات الاستخدام هو تعطيله مؤقتًا وإعادة تمكينه تلقائيًا بعد بضع ساعات.
+        ]]>
+    </string>
+
+</resources>

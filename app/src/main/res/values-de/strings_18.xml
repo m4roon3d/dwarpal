@@ -1,0 +1,85 @@
+<resources>
+    <string name="auto_copy">Auto-Kopieren</string>
+    <string name="help_auto_copy">Inhalte automatisch in die Zwischenablage kopieren, ohne auf die Schaltfläche „Kopieren“ in der Benachrichtigung tippen zu müssen.</string>
+    <string name="calendar_event">Kalenderereignis</string>
+    <string name="event_title">Ereignistitel</string>
+    <string name="rule_updated_temporarily">Regex-Regel %s wird vorübergehend geändert zu: %s</string>
+    <string name="help_calendar_event">
+        <![CDATA[
+        Regex-Regeln basierend auf Kalenderereignissen temporär ändern; Änderungen werden vorübergehend angewendet, ohne die Konfiguration zu verändern. <br>
+        <br>
+        Ein solcher Workflow wird automatisch durch einen eingehenden Anruf ausgelöst. <br>
+        ]]>
+    </string>
+    <string name="pre_sms_screening">Vor-SMS-Filterung</string>
+    <string name="help_pre_sms_screening">
+        <![CDATA[
+        Dies wird automatisch bei eingehenden SMS-Nachrichten ausgelöst, bevor diese überprüft werden.<br>
+        <br>
+        Funktionsweise: <br>
+        - Wenn die SMS-Telefonnummer und der Inhalt übereinstimmen, wird der Workflow ausgeführt.<br>
+        - Andernfalls wird der Workflow beendet.<br>
+        <br>
+        Anwendungsfall: <br>
+        <sample>
+        &ensp; Einige Regeln nach Erhalt von Bereitschafts- oder Nicht-Bereitschafts-SMS umschalten. <br>
+        </sample>
+        ]]>
+    </string>
+    <string name="pre_sms_screening_is_triggered">Vor-SMS-Filterung wird ausgelöst: %s</string>
+    <string name="use_global_testing_instead">Verwenden Sie stattdessen die globale Testfunktion.</string>
+    <string name="missing_permissions">Folgende Berechtigungen wurden zuvor erteilt, fehlen aber derzeit:</string>
+    <string name="grant_permissions">Berechtigungen erteilen</string>
+    <string name="perm_call_screening">Anruf-Filterung</string>
+    <string name="perm_contacts">Kontakte</string>
+    <string name="perm_receive_sms">SMS empfangen</string>
+    <string name="perm_receive_mms">MMS empfangen</string>
+    <string name="perm_answer_calls">Anrufe annehmen</string>
+    <string name="perm_call_logs">Anrufprotokolle</string>
+    <string name="perm_phone_state">Telefonstatus</string>
+    <string name="perm_read_sms">SMS lesen</string>
+    <string name="perm_read_calendar">Kalender lesen</string>
+    <string name="perm_notification_access">Benachrichtigungszugriff</string>
+    <string name="perm_usage_stats">Nutzungsstatistiken</string>
+    <string name="perm_battery_unrestricted">Uneingeschränkte Akkunutzung</string>
+    <string name="include_sms">SMS einschließen</string>
+    <string name="minimal_duration">Minimale Dauer</string>
+    <string name="answered_number">Angenommen</string>
+    <string name="help_answered">
+        <![CDATA[
+        Anrufe von zuvor angenommenen Nummern zulassen.<br>
+        <br>
+        <h6><warn>Warnung</warn></h6>
+        %s<br>
+        <br>
+        <b>Optionen:</b><br>
+        <br>
+        <h6><title>- Innerhalb von Tagen</title></h6>
+        Anrufe, die vor <highlight>%d Tagen</highlight> stattfanden, werden ignoriert.<br>
+        <br>
+        <h6><title>- Minimale Dauer</title></h6>
+        Anrufe, die weniger als <highlight>%d Sekunden</highlight> dauerten, werden ignoriert.<br>
+        <br>
+        <priority><b>Priorität: 10</b></priority>
+        ]]>
+    </string>
+    <string name="answered_warning">Aktivieren Sie diese Funktion nicht für Senioren oder Personen, die weniger in der Lage sind, betrügerische Anrufe zu identifizieren, da dies sie wiederholten betrügerischen Anrufen aussetzen könnte.</string>
+    <string name="acknowledged">Bestätigt</string>
+    <string name="warning">Warnung</string>
+    <string name="calendar_event_is_triggered">Kalenderereignis %s wird ausgelöst.</string>
+    <string name="rule_updated">Regex-Regel %s wurde geändert in: %s</string>
+    <string name="help_calendar_event_template">
+        <![CDATA[
+        Regex-Regeln basierend auf Kalenderereignissen temporär ändern. <br>
+        <br>
+        <b>Anwendungsfall</b>:<br>
+        &ensp; <sample>Ein Schichtarbeiter arbeitet zwei Tage im Tagschicht,
+          dann die nächsten zwei in der Nachtschicht.<br>
+        &ensp; Einige Regeln müssen während der unterschiedlichen Arbeitszeiten deaktiviert oder aktiviert werden.</sample><br>
+        <br>
+        Dies erstellt sowohl eine Regex-Regel als auch einen Workflow; die Regel wird während des spezifischen Kalenderereignisses dynamisch aktiviert. <br>
+        ]]>
+    </string>
+    <string name="help_calendar_event_title">Dies sollte dem Kalenderereignis entsprechen, das in der Kalender-App erstellt werden kann.</string>
+    <string name="working">Arbeitszeit</string>
+</resources>

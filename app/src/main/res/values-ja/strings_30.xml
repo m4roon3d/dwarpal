@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">履歴ログ</string>
+    <string name="repeat">繰り返し</string>
+    <string name="repeat_interval_min">繰り返し間隔 (分)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        確認されるまで繰り返し通知されるため、重要な通知を見逃しません。 <br>
+        <br>
+        <warn>注意</warn> <br>
+        電話が繰り返し起動するため、バッテリー消費が増加する可能性があります。
+        ]]>
+    </string>
+    <string name="schedule_alarm">アラームをスケジュール</string>
+    <string name="search_engine">検索エンジン</string>
+    <string name="search_online">オンラインで検索</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; 着信番号
+        ]]>
+    </string>
+    <string name="sending_request">リクエストを送信中…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        ルールの<highlight><b>説明</b></highlight>と一致させることで、特定の正規表現ルールに対してのみ自動報告を有効にします。<br>
+        <br>
+        例：<br>
+        &ensp; ルール 1: <error>.*won.*claim.*</error> <br>
+        &emsp; 説明: <highlight><b>scam</b></highlight> <br>
+        &ensp; ルール 2: <error>.*balance.*bank.*</error> <br>
+        &emsp; 説明: <highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; このフィルターを <minor><b>scam</b></minor> に設定すると、ルール 1 でブロックされた通話のみが自動報告されます。<br>
+        <br>
+        デフォルト設定の <minor><b>.*</b></minor> は、任意の正規表現ルールによってブロックされた通話に対して自動報告を有効にします。<br>
+        <br>
+        ヒント：<br>
+        これは正規表現フィールドです。<minor>(scam|ads|political)</minor> のようなパターンを使用して複数のルールに一致させます。
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        ログはトリガータイプが<highlight>スケジュール</highlight>のワークフローでのみ保存されます。
+        ]]>
+    </string>
+    <string name="api_tokens">API トークン</string>
+    <string name="local_ai">ローカル AI</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        手動でいくつかのSMSメッセージを分類して独自のスパムフィルターを学習させます。完全ローカルで動作します。<br>
+        <br>
+        アルゴリズム: 補正ナイーブベイズ (Complement Naive Bayes)。<br>
+        <br>
+        <priority><b>優先度：</b></priority> <br>
+        &ensp; <highlight>許可</highlight> は <priority><b>1</b></priority> <br>
+        &ensp; <error>ブロック</error> は <priority><b>-1</b></priority> <br>
+        これらのデフォルト値は、より信頼性の高い
+          <highlight>連絡先</highlight>(<priority><b>10</b></priority>) や <error>正規表現ルール</error>(<priority><b>0</b></priority>)
+        などのフィルターよりも低く設定されており、それらのフィルターが優先されます。
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        少なくとも1件の<highlight>ハム</highlight>（非スパム）メッセージ（例：OTP）を含む、少なくとも10件のメッセージを学習させてください。学習サンプルが多いほど精度が向上します。<br>
+        <br>
+        <minor><b>学習手順</b></minor> <br>
+        <br>
+        1. 未知の番号からの最近のSMS履歴を約1000件表示します。
+          連絡先からのメッセージは常に許可されるため除外されます。<br>
+        <br>
+        2. レコードをスワイプしてモデルを学習させます。<br>
+        &emsp; <error>左</error>にスワイプ - <error>スパム</error>としてマーク<br>
+        &emsp; <highlight>右</highlight>にスワイプ - <highlight>ハム</highlight>としてマーク<br>
+        &emsp; <sample>タップ</sample> - マーク解除<br>
+        &ensp; スワイプするごとに即座にモデルが学習され、<b>枠線の色</b>がその分類を示します。<br>
+        <br>
+        3. <highlight><b>テスト</b></highlight>ボタンをタップすると、すべてのメッセージが学習済みモデルによって分類されます。<br>
+        <br>
+        4. メッセージの<b>文字の色</b>を確認してください。誤りがある場合は、さらにサンプルを学習させてみてください。<br>
+        &ensp; <sample>0.5000</sample> のような数値はスパム確率を示します。
+        ]]>
+    </string>
+    <string name="spam">スパム</string>
+    <string name="ham">ハム</string>
+    <string name="unlabeled">未分類</string>
+    <string name="search">検索</string>
+    <string name="train_it_first">モデルがまだ学習されていません。最初に学習させてください。</string>
+    <string name="training">学習</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        これにより学習済みモデルと<error><b>すべての手動分類</b></error>が永久に削除されます。<br>
+        <br>
+        続行しますか？
+        ]]>
+    </string>
+    <string name="conflicts">競合</string>
+</resources>
+

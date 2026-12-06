@@ -1,0 +1,97 @@
+<resources>
+    <string name="crash_title">
+    <![CDATA[
+        Entschuldigung, die App ist abgestürzt. <br>
+        <br>
+        Bitte kopieren Sie den untenstehenden Inhalt und melden Sie dieses Problem auf GitHub,
+        entfernen Sie vorher alle sensiblen Informationen.
+    ]]>
+    </string>
+    <string-array name="weekdays_abbrev">
+        <item>So</item>
+        <item>Mo</item>
+        <item>Di</item>
+        <item>Mi</item>
+        <item>Do</item>
+        <item>Fr</item>
+        <item>Sa</item>
+    </string-array>
+
+
+
+    <string name="confirm_delete_all_records">
+        <![CDATA[
+        Bestätigen Sie, dass Sie <error>alle</error> Datensätze löschen möchten?
+        ]]>
+    </string>
+    <string name="expiry">Ablauf</string>
+    <string name="days">Tage</string>
+    <string name="help_log_sms_content">
+        <![CDATA[
+        Wenn aktiviert, wird der SMS-Inhalt ebenfalls in der Datenbank protokolliert und in dieser Liste angezeigt, er wird nicht in der Datenbank protokolliert, wenn er deaktiviert ist.
+        ]]>
+    </string>
+
+
+
+    <string name="language">Sprache</string>
+    <string name="help_language">
+        <![CDATA[
+            Übersetzungen werden mithilfe von KI erzeugt, Korrekturen sind willkommen.
+        ]]>
+    </string>
+    <string name="repeated_call">Wiederholter Anruf</string>
+    <string name="help_repeated_call">
+        <![CDATA[
+        Erlaube wiederholte Anrufe. <br>
+        <br>
+        Standardmäßig wird der zweite Anruf innerhalb von <highlight><b>5 Minuten</b></highlight> zugelassen. <br>
+        <br>
+        <b>Optionen:</b><br>
+        <br>
+        - <title><b>Max. Intervall</b></title> <br>
+        Nur Anrufe innerhalb dieses Zeitrahmens werden als Wiederholungen betrachtet. <br>
+        <br>
+        - <title><b>Min. Intervall</b></title> <br>
+        Wenn eine Nummer früher als dies erneut anruft, wird sie ignoriert. Spam-Anruf-Bots wählen normalerweise sofort erneut; erhöhen Sie in diesem Fall diesen Wert. Das Einstellen des Blockierungsmodus auf „Stumm“ kann ebenfalls helfen, lesen Sie dazu den Tooltip. <br>
+        <br>
+        - <title><b>Wiederholungsanzahl</b></title> <br>
+        Die minimale Anzahl an Wiederholungen. <br>
+        Für Beispiel: <br>
+        <sample>
+        Wenn auf 2 eingestellt, muss ein Anruf zweimal wiederholt werden. Insgesamt sind drei Anrufe erforderlich: <br>
+         &ensp; - ignorieren <br>
+         &ensp; - ignorieren <br>
+         &ensp; - zulassen <br>
+        </sample>
+        <br>
+        - <title><b>SMS einschließen</b></title> <br>
+        Wenn aktiviert, zählt auch der Empfang von SMS-Nachrichten von dieser Nummer. <br>
+        <br>
+        <priority><b>Priorität: 10</b></priority>
+        ]]>
+    </string>
+
+
+    <string name="max_interval_min">Max. Intervall (Min)</string>
+    <string name="min_interval_sec">Min. Intervall (Sek)</string>
+    <string name="repeat_times">Wiederholungsanzahl</string>
+    <string name="call_repeated_too_soon">Nur %s Millisekunden seit dem letzten Anruf von dieser Nummer, das erforderliche Minimum beträgt %s Millisekunden, ignorieren.</string>
+    <string name="about">Über</string>
+    <string name="version">Version</string>
+    <string name="source_code">Quellcode</string>
+    <string name="dismiss">Schließen</string>
+    <string name="warning_running_in_work_profile">
+        Diese App funktioniert möglicherweise nicht ordnungsgemäß innerhalb des Arbeitsprofils. Installieren Sie sie stattdessen im Hauptprofil.
+    </string>
+    <string-array name="import_csv_type">
+        <item>Importiere .csv als einzelne Regel</item>
+        <item>Importiere .csv als mehrere Regeln</item>
+    </string-array>
+    <string name="open_settings">Einstellungen öffnen</string>
+    <string name="remove_from_db">Aus Datenbank entfernen</string>
+    <string name="copy_number">Nummer kopieren</string>
+    <string name="add_to_regex_rule">Zu Regex-Regel hinzufügen</string>
+    <string name="edit_regex_rule">Regex-Regel bearbeiten</string>
+    <string name="add_to_db">Zur Datenbank hinzufügen</string>
+</resources>

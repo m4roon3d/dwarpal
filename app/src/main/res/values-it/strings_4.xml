@@ -1,0 +1,44 @@
+<resources>
+    <string name="help_off_time">
+        <![CDATA[
+        Quando attivato, tutte le chiamate (e i messaggi) saranno consentite durante questo periodo. Di solito di notte non ci sono chiamate spam. <br>
+        <br>
+        Se l\'ora di inizio è maggiore dell\'ora di fine, ad esempio, 20:00 -> 07:00, significa il periodo dalle 20:00 di sera alle 07:00 del mattino seguente. <br>
+        <br>
+        <priority><b>Priorità: 10</b></priority>
+        ]]>
+    </string>
+
+    <string name="help_regex_flags">
+        <![CDATA[
+            Questi flag cambiano il comportamento di corrispondenza dell\'espressione regolare. <br>
+            <br>
+
+            <title><b>Numero Raw</b></title>: <br>
+            &ensp; Quando abilitato, il numero non verrà ottimizzato, <highlight><b>+</b></highlight>
+            e gli <highlight><b>zeri iniziali</b></highlight> rimarranno, utile per differenziare i numeri nazionali.<br>
+            <br>
+
+            <title><b>Ignora Prefisso Internazionale</b></title>: <br>
+            &ensp; Quando abilitato, il <error>+</error> iniziale e il <error>prefisso internazionale</error>
+             verranno rimossi da un numero internazionale.<br>
+            <br>
+            Ad esempio, sia <error>+33</error><highlight>12345</highlight> che
+            <error>+44</error><highlight>12345</highlight> diventeranno <highlight>12345</highlight>,
+            questo ti permette di usare una regex più semplice `123.*` invece di `(33|44)*123.*` per abbinare numeri internazionali.<br>
+            <br>
+
+            <title><b>Sensibile alle Maiuscole/Minuscole</b></title>:<br>
+            &ensp; Per impostazione predefinita, la corrispondenza regex è insensibile alle maiuscole/minuscole, <highlight><b>a</b></highlight>
+              corrisponderebbe sia ad <highlight><b>a</b></highlight> che ad <highlight><b>A</b></highlight>. <br>
+            &ensp; Abilita questa opzione per renderla sensibile alle maiuscole/minuscole. <br>
+        ]]>
+    </string>
+
+    <string-array name="regex_flags_list">
+        <item>Numero Raw</item>
+        <item>Ignora Prefisso Internazionale</item>
+        <item>Sensibile alle Maiuscole/Minuscole</item>
+    </string-array>
+    <string name="disable_number_optimization">Questa ottimizzazione può essere disabilitata usando il flag dell\'espressione regolare \"Numero grezzo\", tocca l\'icona del flag a destra per abilitarla.</string>
+</resources>

@@ -1,0 +1,140 @@
+<resources>
+    <string name="cleaning_up_history_db">
+        تنظيف قاعدة بيانات السجل، حذف السجلات قبل الطابع الزمني: %s.
+    </string>
+    <string name="cleaning_up_spam_db">
+        تنظيف قاعدة بيانات الرسائل المزعجة، حذف %s سجلات قبل الطابع الزمني: %s\".
+    </string>
+    <string name="resolved_url">عنوان URL المُحلَّل: %s</string>
+    <string name="time_cost">الوقت المستغرق: %s مللي ثانية.</string>
+    <string name="parsed_n_rules">تم تحليل %s من القواعد.</string>
+    <string name="adding_numbers_to_spam_db">جاري إضافة الأرقام إلى قاعدة البيانات…</string>
+    <string name="added_n_numbers_to_spam_db">تمت إضافة %s أرقام إلى قاعدة البيانات.</string>
+    <string name="nothing_to_import">قائمة الأرقام فارغة، لا يوجد شيء للاستيراد.</string>
+    <string name="importing_n_numbers">استيراد %s أرقام.</string>
+    <string name="imported_n_rules">تم استيراد %s قواعد.</string>
+    <string name="create_rule_with_numbers">إنشاء قاعدة تحتوي على %s أرقام.</string>
+    <string name="replace_rule_with_desc">استبدال القاعدة بالوصف: %s.</string>
+    <string name="rule_with_desc_not_found">القاعدة بالوصف %s غير موجودة.</string>
+    <string name="merging_rule_with_desc">دمج القاعدة مع الوصف: %s.</string>
+    <string name="regex_count_after_merge">عدد التعبيرات العادية قبل: %s، بعد: %s.</string>
+    <string name="replace_number_from_to">استبدال الرقم من %s إلى %s.</string>
+    <string name="find_rule_with_desc">تم العثور على %s قواعد بالوصف %s.</string>
+    <string name="modify_n_rules">تعديل %s قواعد.</string>
+    <string name="number_not_match_filter">الرقم %s لا يتطابق مع الفلتر %s، تخطي.</string>
+    <string name="content_not_match_filter">المحتوى لا يتطابق مع الفلتر، تخطي.</string>
+    <string name="fail_detect_cc">فشل اكتشاف رمز البلد.</string>
+    <string name="identified_as_spam">تم تحديده كرقم مزعج، الفئة: %s، التعليق: %s.</string>
+    <string name="identified_as_valid">تم تحديده كرقم صالح، الفئة: %s، التعليق: %s.</string>
+    <string name="unidentified_number">رقم غير محدد.</string>
+    <string name="auto_detect_cc_permission">إذن READ_PHONE_STATE مطلوب لاكتشاف رمز البلد.</string>
+    <string name="number_tags">
+        <![CDATA[
+        - <title><b><no_translate>{cc}</no_translate></b></title><br>
+        &ensp; رمز البلد.<br>
+        - <title><b><no_translate>{domestic}</no_translate></b></title><br>
+        &ensp; الجزء المحلي.<br>
+        - <title><b><no_translate>{number}</no_translate></b></title><br>
+        &ensp; الرقم الكامل، بما في ذلك رمز البلد والجزء المحلي، بدون علامة + أو أصفار بادئة.<br>
+        - <title><b><no_translate>{raw_number}</no_translate></b></title><br>
+        &ensp; الرقم الأصلي الذي يمكن أن يحتوي على علامة + أو أصفار بادئة.<br>
+        ]]>
+    </string>
+    <string name="sms_tags">
+        <![CDATA[
+        - <title><b>{sms}</b></title><br>
+        &ensp; محتوى الرسالة النصية القصيرة.<br>
+        ]]>
+    </string>
+    <string name="time_tags">
+        <![CDATA[
+        <title><b><no_translate>
+          {year}<br>
+          {month}<br>
+          {day}<br>
+          {hour}<br>
+          {minute}<br>
+          {second}<br>
+        </no_translate></b></title>
+        &ensp; سيتم حشو الرقم المكون من خانة واحدة بصفر بادئ، على سبيل المثال: <br>
+        &emsp; <sample><no_translate>{year}-{month}-{day} {hour}:{minute}:{second}</no_translate></sample> <br>
+        &emsp; ليصبح <br>
+        &emsp; <sample>2020-01-22 03:44:05</sample><br>
+        <br>
+        <title><b><no_translate>
+          {month_index} <br>
+          {day_index} <br>
+          {hour_index} <br>
+          {minute_index} <br>
+          {second_index} <br>
+        </no_translate></b></title>
+        &ensp; لن يتم حشو هذه القيم، على سبيل المثال: <br>
+        &emsp; <sample><no_translate>{month_index}-{day_index}</no_translate></sample> <br>
+        &emsp; ليصبح <br>
+        &emsp; <sample>1-2</sample><br>
+        <br>
+        <title><b><no_translate>
+          {day_of_week} <br>
+          {day_of_week_index} <br>
+        </no_translate></b></title>
+        &ensp; يمكن استخدام هذه لمحاكاة جدول تدوير، على سبيل المثال: <br>
+        &emsp; <sample>إجراء نسخ احتياطي يومي والاحتفاظ بأحدث سبع نسخ احتياطية فقط.</sample><br>
+        <br>
+        <warn><b>ملاحظة:</b></warn><br>
+         تدعم علامات الوقت هذه عمليات حسابية بسيطة، مثل
+          <title><b><no_translate>{day-1}</no_translate></b></title>
+         و
+          <title><b><no_translate>{hour+2}</no_translate></b></title>.
+        ]]>
+    </string>
+    <string name="help_http_url">
+        <![CDATA[
+        العلامات المدعومة:<br>
+        <br>
+        %s
+        <br>
+        %s
+        ]]>
+    </string>
+    <string name="api_preset_phoneblock"><no_translate>PhoneBlock 🇩🇪 🌐</no_translate></string>
+    <string name="help_api_preset_phoneblock">
+        <![CDATA[
+        تم تصميمه في الأساس لصندوق FRITZ!Box الألماني، ولكنه يعمل أيضًا مع أرقام الهواتف من أي دولة أخرى.<br>
+        <br>
+        <b>أبرز الميزات</b>: <br>
+        - <highlight>استعلامات عبر التجزئة</highlight> بدلاً من رقم الهاتف الفعلي، مما يوفر خصوصية أفضل. <br>
+        - يستخدم <highlight>الكشف المستند إلى النطاق</highlight> عند عدم العثور على الرقم الدقيق، مع تجاهل آخر رقمين. <br>
+        <br>
+        الموقع الإلكتروني: <a href="%s">%s</a><br>
+        <br>
+        واجهة برمجة التطبيقات: <a href="%s">%s</a>
+        ]]>
+    </string>
+    <string name="not_enough_time_left">
+        الحد الزمني لفحص المكالمات هو 5 ثوانٍ، مع %s مللي ثانية كوقت احتياطي
+        لعدم دقة وظائف الوقت، والحد الزمني الكلي هو في الواقع %s مللي ثانية.
+        كلفت الخطوات السابقة %s مللي ثانية، لم يتبق وقت كافٍ، تخطي.
+    </string>
+    <string name="action_filter_query_result">تصفية الرسائل المزعجة</string>
+    <string name="help_action_filter_query_result">
+        <![CDATA[
+        أنشئ <u>قائمة أرقام</u> تحتوي على رقم الرسائل المزعجة الذي تم تحديده من الخطوة السابقة، وجاهز للاستيراد إلى قاعدة البيانات.
+        ]]>
+    </string>
+    <string name="canceling_thread">إلغاء الخيط.</string>
+    <string name="suggest_to_swipe">
+        <![CDATA[
+        <highlight><b>اسحب لليسار</b></highlight> لحذفه.<br>
+        <br>
+        ترتبط معظم عناصر واجهة المستخدم الشبيهة بالبطاقات في هذا التطبيق بإيماءات التمرير،
+        يدعم بعضها أيضًا <highlight><b>السحب لليمين</b></highlight>، على سبيل المثال، سجلات المحفوظات.
+        ]]>
+    </string>
+    <string name="bug_number">إذا كان هذا رقمًا صالحًا، فيرجى الإبلاغ عنه على GitHub.</string>
+    <string name="escape_tags">
+        <![CDATA[
+        - <title><b><no_translate>{escape(…)}</no_translate></b></title><br>
+        &ensp; هروب المحتوى داخل الأقواس، يُستخدم للمحتوى داخل علامات الاقتباس. <br>
+        ]]>
+    </string>
+</resources>

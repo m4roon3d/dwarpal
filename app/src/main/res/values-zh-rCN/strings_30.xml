@@ -1,0 +1,98 @@
+<resources>
+    <string name="history_logs">历史日志</string>
+    <string name="repeat">重复</string>
+    <string name="repeat_interval_min">重复间隔 (分)</string>
+    <string name="help_repeat">
+        <![CDATA[
+        重复直到确认，因此您绝不会错过重要通知。 <br>
+        <br>
+        <warn>注意</warn> <br>
+        它会反复唤醒手机，可能会导致更多的电池消耗。
+        ]]>
+    </string>
+    <string name="schedule_alarm">计划闹钟</string>
+    <string name="search_engine">搜索引擎</string>
+    <string name="search_online">在线搜索</string>
+    <string name="raw_number_tag">
+        <![CDATA[
+        <title><b>{raw_number}</b></title> <br>
+        &ensp; 来电号码
+        ]]>
+    </string>
+    <string name="sending_request">正在发送请求…</string>
+    <string name="help_auto_report_filter_by_rule_description">
+        <![CDATA[
+        通过匹配规则的<highlight><b>描述</b></highlight>，专门为特定的正则表达式规则启用自动举报。<br>
+        <br>
+        例如：<br>
+        &ensp; 规则 1：<error>.*won.*claim.*</error> <br>
+        &emsp; 描述：<highlight><b>scam</b></highlight> <br>
+        &ensp; 规则 2：<error>.*balance.*bank.*</error> <br>
+        &emsp; 描述：<highlight><b>reminder</b></highlight> <br>
+        <br>
+        &ensp; 将此过滤器设置为 <minor><b>scam</b></minor> 可确保仅自动举报被规则 1 拦截的来电。<br>
+        <br>
+        默认设置 <minor><b>.*</b></minor> 会为被任何正则表达式规则拦截的来电启用自动举报。<br>
+        <br>
+        提示：<br>
+        这是一个正则表达式字段，可以使用类似于 <minor>(scam|ads|political)</minor> 的模式匹配多条规则。
+        ]]>
+    </string>
+    <string name="last_log_only_for_schedule_trigger">
+        <![CDATA[
+        仅为触发器类型为<highlight>时间安排</highlight>的工作流程保存日志。
+        ]]>
+    </string>
+    <string name="api_tokens">API 令牌</string>
+    <string name="local_ai">本地 AI</string>
+    <string name="help_local_ai">
+        <![CDATA[
+        手动对一些短信进行分类，以训练您自己的垃圾信息过滤器，完全在本地运行。<br>
+        <br>
+        算法：互补朴素贝叶斯 (Complement Naive Bayes)。<br>
+        <br>
+        <priority><b>优先级：</b></priority> <br>
+        &ensp; <highlight>允许</highlight> 为 <priority><b>1</b></priority> <br>
+        &ensp; <error>拦截</error> 为 <priority><b>-1</b></priority> <br>
+        这些默认值低于像
+          <highlight>联系人</highlight>(<priority><b>10</b></priority>) 和 <error>正则表达式规则</error>(<priority><b>0</b></priority>) 这样的过滤器，
+        后者因更高的可靠性而优先生效。
+        ]]>
+    </string>
+    <string name="help_local_ai_training">
+        <![CDATA[
+        至少训练 10 条消息，包含至少 1 条 <highlight>正常信息</highlight>（例如 OTP 验证码）。训练的样本越多，准确率就越高。<br>
+        <br>
+        <minor><b>训练</b></minor> <br>
+        <br>
+        1. 显示约 1000 条最近的来自未知号码的短信记录，
+          来自联系人的消息已被排除，因为它们总是允许的。<br>
+        <br>
+        2. 滑动一些记录来训练模型。<br>
+        &emsp; 向<error>左</error>滑动 - 标记为 <error>垃圾信息</error> <br>
+        &emsp; 向<highlight>右</highlight>滑动 - 标记为 <highlight>正常信息</highlight> <br>
+        &emsp; <sample>点击</sample> 记录 - 取消标记 <br>
+        &ensp; 每次滑动都会立即训练模型，<b>边框颜色</b>表示其分类。<br>
+        <br>
+        3. 点击 <highlight><b>测试</b></highlight> 按钮，所有消息都将由训练好的模型进行分类。<br>
+        <br>
+        4. 检查它们的<b>文字颜色</b>。如果存在错误，请尝试训练更多样本。<br>
+        &ensp; 像 <sample>0.5000</sample> 这样的数字代表垃圾信息的概率。
+        ]]>
+    </string>
+    <string name="spam">垃圾信息</string>
+    <string name="ham">正常信息</string>
+    <string name="unlabeled">未标记</string>
+    <string name="search">搜索</string>
+    <string name="train_it_first">模型尚未训练，请先训练。</string>
+    <string name="training">训练</string>
+    <string name="confirm_delete_trained_model">
+        <![CDATA[
+        这将永久删除已训练的模型和<error><b>所有手动分类</b></error>。<br>
+        <br>
+        是否继续？
+        ]]>
+    </string>
+    <string name="conflicts">冲突</string>
+</resources>
+

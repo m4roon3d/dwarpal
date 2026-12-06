@@ -1,0 +1,90 @@
+<resources>
+    <string name="perm_write_settings">写入设置</string>
+    <string name="ringtone">铃声</string>
+    <string name="call_to_test_ringtone">拨打实际电话以测试铃声。</string>
+    <string name="help_ringtone">
+    <![CDATA[
+        为不同功能允许的呼叫设置不同的铃声。
+    ]]>
+    </string>
+    <string name="help_target_rule_desc">
+    <![CDATA[
+        按描述匹配一个或多个正则表达式规则。<br>
+        <br>
+        例如，如果只想将其应用于正则表达式规则 <sample><b>Work</b></sample>，
+        请在此处输入 <sample><b>Work</b></sample>。<br>
+        <br>
+        点击<title>前面的图标</title>即可选择规则，而无需手动输入描述。
+    ]]>
+    </string>
+
+    <string name="custom">自定义</string>
+    <string name="quick_tile">快捷磁贴</string>
+    <string name="help_quick_tile">
+    <![CDATA[
+        将工作流绑定到快速设置磁贴。有来电时，如果磁贴处于活动状态，工作流将被执行。 <br>
+        <br>
+        这可用于即时修改设置，更改将暂时发生在内存中，并且不会持久保存到配置中。 <br>
+        <br>
+        <b>例如：</b> <br>
+        使用磁贴启用/禁用正则表达式规则，设置如下： <br>
+        - 快捷磁贴 <br>
+        - 查找规则 <br>
+        - 修改规则 <br>
+    ]]>
+    </string>
+    <string name="quick_tile_is_active">自定义快捷磁贴已激活。</string>
+    <string name="help_preset_ringtone">
+    <![CDATA[
+        自定义正则表达式规则的铃声，当呼叫被此规则允许时，将播放指定的铃声。 <br>
+        <br>
+        <b>使用场景:<b> <br>
+        <sample>
+        &ensp; 为特定联系人、号码范围或重复呼叫设置不同的铃声。
+        </sample>
+    ]]>
+    </string>
+    <string name="remote_setup">远程设置</string>
+    <string name="help_remote_setup">
+    <![CDATA[
+        为老年人远程配置应用。<br>
+        <br>
+        <b>工作原理：</b><br>
+        此工作流每天自动从指定的URL下载并应用备份文件。<br>
+        当您想要远程更新某些内容时，只需上传一个新的备份文件，它将自动应用。<br>
+        <br>
+        <b>提示：</b><br>
+        您可以将备份文件托管在GitHub上。
+    ]]>
+    </string>
+    <string name="replace_this">替换此项</string>
+    <string name="tag_name">标签名称</string>
+    <string name="parse_type">解析类型</string>
+    <string name="failed_to_parse_tag">解析标签失败。</string>
+    <string name="tag_generated">自定义标签已生成：%s = %s</string>
+    <string name="invalid_tag_name">
+    <![CDATA[
+        标签名称不应以 { 开头，无需添加大括号。
+    ]]>
+    </string>
+    <string name="retry">重试</string>
+    <string name="retry_attempt">正在重试 (尝试 %s/%s)…</string>
+    <string name="retry_times">重试次数</string>
+    <string name="retry_delay_millis">重试延迟 (毫秒)</string>
+    <string name="bot_preset_dnc"><no_translate>🇺🇸 FTC-DNC</no_translate></string>
+    <string name="help_bot_preset_dnc">
+    <![CDATA[
+        从 %s 的 <a href="%s">快照</a> 下载垃圾号码并导入本地数据库。 <br>
+        <br>
+        工作流每天运行，首次运行时下载完整的 90 天数据集，随后仅执行增量更新。 <br>
+        <br>
+        <warn><b>注意：</b></warn> <br>
+        <sample>&ensp; 该数据集通常在每个工作日大约美国东部时间中午更新。 </sample><br>
+        <br>
+        因此计划在 18:00 执行，因为预计届时数据集已可用。 <br>
+    ]]>
+    </string>
+    <string name="csv_missing_column">
+        缺少必需的列 %s。您可以将标头 %s 用作电话号码列，或者在“解析 CSV”中将现有标头映射到 %s。
+    </string>
+</resources>

@@ -1,0 +1,73 @@
+<resources>
+    <string name="emergency">緊急情況</string>
+    <string name="emergency_situation">緊急情況</string>
+    <string name="help_emergency_situation">
+        <![CDATA[
+        撥打緊急號碼後，在一段時間內允許所有來電。<br>
+        <br>
+        <h5><title>- 持續時間</title></h5>
+        預設設定 <highlight><b>120 分鐘</b></highlight> 表示撥打緊急號碼後的 120 分鐘內將允許所有來電。<br>
+        <br>
+        <h5><title>- 額外號碼</title></h5>
+        撥打此列表中的任何號碼也會觸發此功能。<br>
+        <br>
+        無需在此處明確新增 911 之類的號碼，因為 Android 為每個國家/地區內建了緊急號碼列表（例如：警察、消防、救護車）。<br>
+        <br>
+        使用逗號分隔號碼，例如：<br>
+        &ensp; <sample>111, 222, 3333</sample><br>
+        <br>
+        <h5><title>- 重設</title></h5>
+        如果此功能是因錯誤或在測試期間觸發的，請按此按鈕重設。<br>
+        <br>
+        <h5><title>- 測試</title></h5>
+        模擬撥出電話以測試該號碼是否為緊急號碼。<br>
+        <br>
+        <priority><b>預設優先順序：最高</b></priority> <br>
+        <warn>注意</warn> <br>
+        如果您希望一律封鎖未通過 STIR 驗證或符合特定規則的來電，請降低此優先順序，並相應提高那些規則的優先順序。
+        ]]>
+    </string>
+    <string name="reset">重設</string>
+    <string name="status">狀態</string>
+    <string name="inactive">停用</string>
+    <string name="confirm_to_reset">確認重設？</string>
+
+    <string name="additional_numbers">額外號碼</string>
+    <string name="call_to_number">目標號碼</string>
+    <string name="call_to">撥打給</string>
+    <string name="push_alert">推播提醒</string>
+    <string name="help_push_alert">
+        <![CDATA[
+        收到特定通知後，在設定的時間內允許所有來電。<br>
+        <br>
+        典型使用案例：<br>
+        &ensp; 當收到如下通知時：<br>
+        &emsp; 標題：<sample><translate>訂單更新：</translate></sample><br>
+        &emsp; 內容：<sample><translate>您的訂單已由外送員 …</translate></sample><br>
+        &ensp; 外送員可能會打電話給您確認詳細資訊。<br>
+        <br>
+        <b>需要權限：</b> <br>
+        1. 電池最佳化（無限制或已最佳化）<br>
+        2. 通知存取權<br>
+        <br>
+        選項：<br>
+        <br>
+        <h6><title>- 應用程式</title></h6>
+        只會檢查來自此應用程式的通知。<br>
+        <br>
+        <h6><title>- 通知內容</title></h6>
+        此正規表示式將符合<b>通知標題和內文</b>。<br>
+        上述使用案例的範例：<br>
+        &emsp; <highlight><translate>訂單更新.*已由外送員.*</translate></highlight><br>
+        <br>
+        <h6><title>- 持續時間</title></h6>
+        在此期間將允許來電，以分鐘為單位。<br>
+        <br>
+        <priority><b>優先順序：10</b></priority>
+        ]]>
+    </string>
+    <string name="notification_content">通知內容</string>
+    <string name="app">應用程式</string>
+    <string name="choose">選擇</string>
+    <string name="usage_statistics">使用統計</string>
+</resources>
