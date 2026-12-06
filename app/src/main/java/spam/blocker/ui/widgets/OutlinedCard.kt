@@ -15,7 +15,7 @@ import spam.blocker.ui.slightDiff
 fun OutlineCard(
     modifier: Modifier = Modifier,
     containerBg: Color = G.palette.background,
-    borderColor: Color = containerBg.slightDiff(),
+    borderColor: Color = containerBg.slightDiff(0.12f),
     borderWidth: Int = 1,
     content: @Composable () -> Unit,
 ) {
@@ -26,7 +26,7 @@ fun OutlineCard(
             containerColor = containerBg,
         ),
         border = BorderStroke(width = borderWidth.dp, color = borderColor),
-        shape = RoundedCornerShape(6.dp),
+        shape = RoundedCornerShape(14.dp),
         elevation = CardDefaults.cardElevation(defaultElevation = 0.dp),
     ) {
         content()

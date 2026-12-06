@@ -14,16 +14,17 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.unit.dp
 import spam.blocker.G
-import spam.blocker.ui.darken
+import spam.blocker.ui.contrastColor
+import androidx.compose.foundation.border
+import androidx.compose.ui.graphics.Color
 
 
-private const val Width = 40
-private const val Height = 30
-private const val ThumbRadius = 10
-private const val TrackWidth = Width / 2
-private const val TrackHeight = TrackWidth / 2
-private const val TrackRadius = TrackHeight
+private const val TrackW = 46
+private const val TrackH = 26
+private const val ThumbOn = 18
+private const val ThumbOff = 14
 
+// Dwarpal: Material 3 style switch (wide track, thumb inside, outlined when off).
 @Composable
 fun SwitchBox(
     checked: Boolean,
@@ -31,39 +32,37 @@ fun SwitchBox(
 ) {
     val C = G.palette
 
+    val travel = (TrackW - TrackH) / 2
     val thumbOffset by animateIntAsState(
-        targetValue = if (checked) ThumbRadius else -ThumbRadius,
+        targetValue = if (checked) travel else -travel,
         label = "",
     )
 
-    val trackColor = if (checked) C.teal200.darken() else C.disabled.darken()
-    val thumbColor = if (checked) C.teal200 else C.disabled
+    val trackColor = if (checked) C.teal200 else Color.Transparent
+    val thumbColor = if (checked) C.teal200.contrastColor() else C.disabled
+    val thumbSize = if (checked) ThumbOn else ThumbOff
 
     Box(
         modifier = Modifier
             .clickable { onCheckedChange(!checked) }
-            .size(width = Width.dp, height = Height.dp),
+            .size(width = (TrackW + 8).dp, height = (TrackH + 8).dp),
         contentAlignment = Alignment.Center
     ) {
-        // track
-        RowCenter {
+        Box(
+            modifier = Modifier
+                .size(TrackW.dp, TrackH.dp)
+                .clip(RoundedCornerShape((TrackH / 2).dp))
+                .background(trackColor)
+                .border(2.dp, if (checked) C.teal200 else C.disabled, RoundedCornerShape((TrackH / 2).dp)),
+            contentAlignment = Alignment.Center
+        ) {
             Box(
                 modifier = Modifier
-                    .size(TrackWidth.dp, TrackHeight.dp)
-                    .clip(RoundedCornerShape(TrackRadius.dp))
-                    .background(trackColor)
-            )
-        }
-        // round thumb
-        RowCenter {
-            Box(
-                modifier = Modifier
-                    .size((ThumbRadius*2).dp)
                     .offset(x = thumbOffset.dp)
-                    .clip(RoundedCornerShape(ThumbRadius.dp))
+                    .size(thumbSize.dp)
+                    .clip(RoundedCornerShape((thumbSize / 2).dp))
                     .background(thumbColor)
             )
         }
     }
 }
-

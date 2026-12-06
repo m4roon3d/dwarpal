@@ -207,6 +207,7 @@ fun SettingScreen() {
                 Section(
                     title = Str(R.string.quick_settings),
                     horizontalPadding = 8,
+                    filled = true,
                     isCollapsed = remember { mutableStateOf(spfSections.isQuickSettingsCollapsed) },
                     onToggle = {
                         spfSections.isQuickSettingsCollapsed = it
@@ -258,6 +259,7 @@ fun SettingScreen() {
                 Section(
                     title = Str(R.string.regex_settings),
                     horizontalPadding = 8,
+                    filled = true,
                     isCollapsed = remember { mutableStateOf(spfSections.isRegexSettingsCollapsed) },
                     onToggle = {
                         spfSections.isRegexSettingsCollapsed = it
@@ -314,6 +316,7 @@ fun SettingScreen() {
                 Section(
                     title = Str(R.string.instant_query),
                     horizontalPadding = 8,
+                    filled = true,
                     isCollapsed = remember { mutableStateOf(spfSections.isInstantQueryCollapsed) },
                     onToggle = {
                         spfSections.isInstantQueryCollapsed = it
@@ -337,6 +340,7 @@ fun SettingScreen() {
                 Section(
                     title = Str(R.string.report_number),
                     horizontalPadding = 8,
+                    filled = true,
                     isCollapsed = remember { mutableStateOf(spfSections.isReportNumberCollapsed) },
                     onToggle = {
                         spfSections.isReportNumberCollapsed = it
@@ -360,6 +364,7 @@ fun SettingScreen() {
                 Section(
                     title = Str(R.string.automation),
                     horizontalPadding = 8,
+                    filled = true,
                     isCollapsed = remember { mutableStateOf(spfSections.isAutomationCollapsed) },
                     content = {
                         Column {
@@ -383,6 +388,7 @@ fun SettingScreen() {
                 Section(
                     title = Str(R.string.miscellaneous),
                     horizontalPadding = 8,
+                    filled = true,
                     isCollapsed = remember { mutableStateOf(spfSections.isMiscCollapsed) },
                     onToggle = {
                         spfSections.isMiscCollapsed = it

@@ -131,6 +131,7 @@ fun GloballyEnabled() {
     Section(
         title = Str(R.string.screening),
         horizontalPadding = 8,
+        filled = true,
         isCollapsed = remember { mutableStateOf(spfSections.isScreeningSectionCollapsed) },
         onToggle = {
             spfSections.isScreeningSectionCollapsed = it

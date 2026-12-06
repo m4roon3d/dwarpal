@@ -1,5 +1,10 @@
 package spam.blocker.ui.widgets
 
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.text.font.FontWeight
+import spam.blocker.ui.theme.CardColor
+
 import androidx.compose.foundation.background
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
@@ -79,7 +84,7 @@ fun BottomBar(vm: BottomBarViewModel) {
         modifier = M
             .heightIn(min = BottomNavHeight.dp)
             .fillMaxWidth()
-            .background(C.background)
+            .background(CardColor.value)
             .onGloballyPositioned {
                 val totalWidthPx = min(it.size.width, MaxBottomBarWidth).toFloat()
 
@@ -106,7 +111,7 @@ fun BottomBar(vm: BottomBarViewModel) {
                         verticalArrangement = Arrangement.Center,
                         modifier = M
                             .width(itemWidth.dp)
-                            .background(C.background)
+                            .background(CardColor.value)
                             .padding(vertical = 4.dp)
                             .clickable {
                                 val currentRoute = vm.tabItems.firstOrNull { it.isSelected.value }?.route
@@ -146,18 +151,28 @@ fun BottomBar(vm: BottomBarViewModel) {
                                 }
                             }
                         ) {
-                            // icon
-                            ResIcon(
-                                iconId = tab.icon,
-                                modifier = M.size(24.dp),
-                                color = if (tab.isSelected.value) C.infoBlue else C.textGrey
-                            )
+                            // icon, with a Material 3 style pill behind the selected one
+                            Box(
+                                contentAlignment = Alignment.Center,
+                                modifier = M
+                                    .clip(RoundedCornerShape(16.dp))
+                                    .background(if (tab.isSelected.value) C.infoBlue.copy(alpha = 0.22f) else Color.Transparent)
+                                    .padding(horizontal = 20.dp, vertical = 4.dp)
+                            ) {
+                                ResIcon(
+                                    iconId = tab.icon,
+                                    modifier = M.size(24.dp),
+                                    color = if (tab.isSelected.value) C.infoBlue else C.textGrey
+                                )
+                            }
                         }
 
                         // label
                         Text(
+                            modifier = M.padding(top = 4.dp),
                             text = tab.label,
                             fontSize = 12.sp,
+                            fontWeight = if (tab.isSelected.value) FontWeight.SemiBold else FontWeight.Normal,
                             color = if (tab.isSelected.value) C.infoBlue else C.textGrey
                         )
                     }
