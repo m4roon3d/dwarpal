@@ -14,6 +14,35 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.platform.LocalContext
 import spam.blocker.G
+import spam.blocker.R
+import androidx.compose.material3.Typography
+import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.text.font.Font
+import androidx.compose.ui.text.font.FontFamily
+import androidx.compose.ui.text.font.FontVariation
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.sp
+
+// Dwarpal: Inter (SIL OFL 1.1, see Docs/Inter-OFL.txt) as the app-wide font.
+private fun inter(w: Int) = Font(
+    R.font.inter,
+    weight = FontWeight(w),
+    variationSettings = FontVariation.Settings(FontVariation.weight(w)),
+)
+val InterFamily = FontFamily(inter(400), inter(500), inter(600), inter(700))
+
+private fun TextStyle.inter(spacing: Float = 0f) =
+    copy(fontFamily = InterFamily, letterSpacing = spacing.sp)
+
+private val AppTypography = Typography().let { t ->
+    Typography(
+        displayLarge = t.displayLarge.inter(), displayMedium = t.displayMedium.inter(), displaySmall = t.displaySmall.inter(),
+        headlineLarge = t.headlineLarge.inter(), headlineMedium = t.headlineMedium.inter(), headlineSmall = t.headlineSmall.inter(),
+        titleLarge = t.titleLarge.inter(), titleMedium = t.titleMedium.inter(), titleSmall = t.titleSmall.inter(),
+        bodyLarge = t.bodyLarge.inter(0.1f), bodyMedium = t.bodyMedium.inter(0.1f), bodySmall = t.bodySmall.inter(0.2f),
+        labelLarge = t.labelLarge.inter(0.1f), labelMedium = t.labelMedium.inter(0.2f), labelSmall = t.labelSmall.inter(0.2f),
+    )
+}
 
 // Dwarpal: colour of the filled "card" sections, follows the dynamic scheme.
 val CardColor = mutableStateOf(Color(0xff2a2a2e))
@@ -81,6 +110,7 @@ fun AppTheme(
             background = scheme.surface,
             surfaceContainer = scheme.surfaceContainer,
         ),
+        typography = AppTypography,
         content = content,
     )
 }

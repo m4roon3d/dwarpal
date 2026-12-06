@@ -80,6 +80,8 @@ fun HtmlText(
             TextView(context).apply {
                 setTextColor(color.toArgb())
                 textSize = 15f
+                typeface = androidx.core.content.res.ResourcesCompat.getFont(context, spam.blocker.R.font.inter)
+                letterSpacing = 0.005f
 
                 // Handle link clicks, open in browser
                 movementMethod = LocalLinkMovementMethod(

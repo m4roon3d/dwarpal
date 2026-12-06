@@ -32,6 +32,7 @@ import androidx.compose.ui.res.vectorResource
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import spam.blocker.G
 import spam.blocker.R
 import spam.blocker.ui.M
@@ -46,9 +47,9 @@ import spam.blocker.util.Util.inRange
 import spam.blocker.util.hasFolderAccess
 import spam.blocker.util.toFolderDisplayName
 
-const val BUTTON_CORNER_RADIUS = 4
-const val BUTTON_H_PADDING = 12
-const val BUTTON_H = 26
+const val BUTTON_CORNER_RADIUS = 16
+const val BUTTON_H_PADDING = 14
+const val BUTTON_H = 32
 
 // The built-in Button is based on Surface, which has a minimal width as 48dp,
 //  as: minimumInteractiveComponentSize
@@ -72,13 +73,19 @@ fun Button(
     Box(
         modifier = modifier
             .heightIn(min = BUTTON_H.dp)
+            // Dwarpal: tonal pill buttons — soft tinted fill, faint outline
+            .clip(shape)
+            .background(
+                if (backgroundColor != Color.Unspecified) backgroundColor
+                else (if (enabled) borderColor else C.disabled).copy(alpha = 0.14f)
+            )
             .border(
                 width = borderWidth,
-                color = if (enabled) borderColor else C.disabled,
+                color = (if (enabled) borderColor else C.disabled).copy(
+                    alpha = if (borderWidth > 1.dp) 1f else 0.28f
+                ),
                 shape = shape
             )
-            .clip(RoundedCornerShape(BUTTON_CORNER_RADIUS.dp))
-            .background(backgroundColor)
 
             .thenIf(enabled) {
                 combinedClickable(
@@ -122,7 +129,9 @@ fun StrokeButton(
                 icon?.let { it() }
                 label?.let {
                     Text(
-                        text = label, color = color, maxLines = 1, overflow = TextOverflow.Ellipsis
+                        text = label, color = color, maxLines = 1, overflow = TextOverflow.Ellipsis,
+                        fontWeight = androidx.compose.ui.text.font.FontWeight.Medium,
+                        fontSize = 14.sp,
                     )
                 }
             }
