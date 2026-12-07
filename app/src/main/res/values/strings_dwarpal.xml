@@ -52,4 +52,16 @@
     <string name="dw_theme_dark">Dark</string>
     <string name="dw_allowed">Allowed</string>
     <string name="dw_blocked">Blocked</string>
+    <string name="dw_friends_list">Friends\' list</string>
+    <string name="dw_friends_url">Server URL</string>
+    <string name="dw_friends_key">Group key</string>
+    <string name="dw_friends_setup_desc">Enter your friends\' list server and the group key. This adds reporting, an instant lookup for incoming calls, and a nightly download of the shared list.</string>
+    <string name="help_dw_friends_list"><![CDATA[
+        A blocklist shared by you and your friends, on your own small server.<br>
+        - Report a call and its number is sent to the shared list.<br>
+        - A number goes on the list once enough different phones have reported it (2 by default).<br>
+        - Every phone looks up unknown callers on the list, and downloads the whole list each night.<br>
+        <br>
+        Only numbers and categories are shared, plus a random id per phone so each phone counts once.
+    ]]></string>
 </resources>

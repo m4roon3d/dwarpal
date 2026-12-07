@@ -71,6 +71,13 @@ object PhoneBlock {
 
 val ApiQueryPresets by lazy {
     listOf(
+        // Dwarpal: shared friends' list (same setup as in Report API)
+        ApiPreset(
+            desc = { ctx -> ctx.getString(R.string.dw_friends_list) },
+            leadingIconId = R.drawable.ic_dwarpal_shield,
+            tooltip = { ctx -> ctx.getString(R.string.help_dw_friends_list) },
+            setupDialog = FriendsListSetupDialog(),
+        ),
 
         // 1. PhoneBlock
         ApiPreset(
@@ -125,6 +132,13 @@ val ApiQueryPresets by lazy {
 
 val ApiReportPresets by lazy {
     listOf(
+        // Dwarpal: shared friends' list (Cloudflare Worker)
+        ApiPreset(
+            desc = { ctx -> ctx.getString(R.string.dw_friends_list) },
+            leadingIconId = R.drawable.ic_dwarpal_shield,
+            tooltip = { ctx -> ctx.getString(R.string.help_dw_friends_list) },
+            setupDialog = FriendsListSetupDialog(),
+        ),
         // PhoneBlock
         ApiPreset(
             desc = { ctx -> ctx.getString(R.string.api_preset_phoneblock) },
